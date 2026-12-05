@@ -1,0 +1,122 @@
+# Rhyperior (#464)
+
+> Gerado automaticamente em 2026-12-05 21:55 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+
+## Rhyperior
+
+- **Tipos:** Terra / Pedra (Ground / Rock)
+- **Stats base (PV/Atq/Def/AtqEsp/DefEsp/Vel):** 115 / 140 / 130 / 55 / 55 / 40 (total 535)
+- **No nível 50:** PV 190–222 · Velocidade: 54 (natureza −, 0 SP) · 60 (0 SP) · 92 (32 SP neutra) · **101** (32 SP, natureza +)
+- **Peso:** 282.8 kg (afeta Low Kick, Grass Knot, Heavy Slam, Heat Crash)
+- **Habilidades:**
+  - **Lightning Rod** (0): This Pokemon draws Electric moves to itself to raise Sp. Atk by 1; Electric immunity.
+  - **Solid Rock** (1): This Pokemon receives 3/4 damage from supereffective attacks.
+  - **Reckless** (oculta (Hidden)): This Pokemon's attacks with recoil or crash damage have 1.2x power; not Struggle.
+- **Efetividade dos tipos contra ele** (sem considerar habilidade):
+- **4x**: Grama, Água
+- **2x**: Lutador, Terra, Gelo, Aço
+- **½x**: Fogo, Voador, Normal, Pedra
+- **¼x**: Veneno
+- **0x**: Elétrico
+
+## Golpes que aprende no Champions (91)
+
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+|---|---|---|---|---|---|---|---|---|
+| Megahorn | Inseto | Físico | 120 | 85 | 12 | 0 | 1 alvo | No additional effect. _[contato]_ |
+| Brutal Swing | Sombrio | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) | No additional effect. Hits adjacent Pokemon. _[contato]_ |
+| Crunch | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Defense by 1. _[contato, mordida]_ |
+| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | Flings the user's item at the target. Power varies. |
+| Payback | Sombrio | Físico | 50 | 100 | 12 | 0 | 1 alvo | Power doubles if the user moves after the target. _[contato]_ |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
+| Breaking Swipe | Dragão | Físico | 60 | 100 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Attack by 1. _[contato]_ |
+| Dragon Pulse | Dragão | Especial | 85 | 100 | 12 | 0 | 1 alvo (qualquer) | No additional effect. |
+| Dragon Rush | Dragão | Físico | 100 | 75 | 12 | 0 | 1 alvo | 20% chance to make the target flinch. _[contato]_ |
+| Dragon Tail | Dragão | Físico | 60 | 90 | 12 | -6 | 1 alvo | Forces the target to switch to a random ally. _[contato]_ |
+| Outrage | Dragão | Físico | 120 | 100 | 12 | 0 | adversário aleatório | Lasts 2-3 turns. Confuses the user afterwards. _[contato]_ |
+| Supercell Slam | Elétrico | Físico | 100 | 95 | 16 | 0 | 1 alvo | User is hurt by 50% of its max HP if it misses. _[contato]_ |
+| Thunder | Elétrico | Especial | 110 | 70 | 12 | 0 | 1 alvo | 30% chance to paralyze. Can't miss in rain. |
+| Thunder Fang | Elétrico | Físico | 65 | 95 | 16 | 0 | 1 alvo | 10% chance to paralyze. 10% chance to flinch. _[contato, mordida]_ |
+| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. _[contato, soco]_ |
+| Thunderbolt | Elétrico | Especial | 90 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. |
+| Body Press | Lutador | Físico | 80 | 100 | 12 | 0 | 1 alvo | Uses user's Def stat as Atk in damage calculation. _[contato]_ |
+| Brick Break | Lutador | Físico | 75 | 100 | 16 | 0 | 1 alvo | Destroys screens, unless the target is immune. _[contato]_ |
+| Counter | Lutador | Físico | — | 100 | 20 | -5 | especial | If hit by physical attack, returns double damage. _[contato]_ |
+| Focus Blast | Lutador | Especial | 120 | 70 | 8 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
+| Focus Punch | Lutador | Físico | 150 | 100 | 20 | -3 | 1 alvo | Fails if the user takes damage before it hits. _[contato, soco]_ |
+| Hammer Arm | Lutador | Físico | 100 | 90 | 12 | 0 | 1 alvo | Lowers the user's Speed by 1. _[contato, soco]_ |
+| Reversal | Lutador | Físico | — | 100 | 16 | 0 | 1 alvo | More power the less HP the user has left. _[contato]_ |
+| Superpower | Lutador | Físico | 120 | 100 | 8 | 0 | 1 alvo | Lowers the user's Attack and Defense by 1. _[contato]_ |
+| Fire Blast | Fogo | Especial | 110 | 85 | 8 | 0 | 1 alvo | 10% chance to burn the target. |
+| Fire Fang | Fogo | Físico | 65 | 95 | 16 | 0 | 1 alvo | 10% chance to burn. 10% chance to flinch. _[contato, mordida]_ |
+| Fire Punch | Fogo | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to burn the target. _[contato, soco]_ |
+| Flamethrower | Fogo | Especial | 90 | 100 | 16 | 0 | 1 alvo | 10% chance to burn the target. |
+| Heat Crash | Fogo | Físico | — | 100 | 12 | 0 | 1 alvo | More power the heavier the user than the target. _[contato]_ |
+| Temper Flare | Fogo | Físico | 75 | 100 | 12 | 0 | 1 alvo | Power doubles if the user's last move failed. _[contato]_ |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
+| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | High critical hit ratio. _[contato, corte]_ |
+| Curse | Fantasma | Status | — | — | 12 | 0 | 1 alvo | Curses if Ghost, else -1 Spe, +1 Atk, +1 Def. |
+| Bulldoze | Terra | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) | 100% chance lower adjacent Pkmn Speed by 1. |
+| Dig | Terra | Físico | 80 | 100 | 12 | 0 | 1 alvo | Digs underground turn 1, strikes turn 2. _[contato]_ |
+| Drill Run | Terra | Físico | 80 | 95 | 12 | 0 | 1 alvo | High critical hit ratio. _[contato]_ |
+| Earth Power | Terra | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
+| Earthquake | Terra | Físico | 100 | 100 | 12 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. Double damage on Dig. |
+| High Horsepower | Terra | Físico | 95 | 95 | 12 | 0 | 1 alvo | No additional effect. _[contato]_ |
+| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
+| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo | 100% chance to lower the target's accuracy by 1. |
+| Scorching Sands | Terra | Especial | 70 | 100 | 12 | 0 | 1 alvo | 30% chance to burn the target. Thaws target. |
+| Stomping Tantrum | Terra | Físico | 75 | 100 | 12 | 0 | 1 alvo | Power doubles if the user's last move failed. _[contato]_ |
+| Avalanche | Gelo | Físico | 60 | 100 | 12 | -4 | 1 alvo | Power doubles if user is damaged by the target. _[contato]_ |
+| Blizzard | Gelo | Especial | 110 | 70 | 8 | 0 | 2 adversários (área) | 10% chance to freeze foe(s). Can't miss in Snow. |
+| Ice Beam | Gelo | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to freeze the target. |
+| Ice Fang | Gelo | Físico | 65 | 95 | 16 | 0 | 1 alvo | 10% chance to freeze. 10% chance to flinch. _[contato, mordida]_ |
+| Ice Punch | Gelo | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to freeze the target. _[contato, soco]_ |
+| Icy Wind | Gelo | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Speed by 1. |
+| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | 30% chance to paralyze the target. _[contato]_ |
+| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | Has 33% recoil. _[contato]_ |
+| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | Lowers the target's HP to the user's HP. _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
+| Horn Drill | Normal | Físico | — | 30 | 8 | 0 | 1 alvo | OHKOs the target. Fails if user is a lower level. _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
+| Mega Kick | Normal | Físico | 120 | 75 | 8 | 0 | 1 alvo | No additional effect. _[contato]_ |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
+| Uproar | Normal | Especial | 90 | 100 | 12 | 0 | adversário aleatório | Lasts 3 turns. Active Pokemon cannot fall asleep. _[som]_ |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
+| Roar | Normal | Status | — | — | 20 | -6 | 1 alvo | Forces the target to switch to a random ally. _[som]_ |
+| Scary Face | Normal | Status | — | 100 | 12 | 0 | 1 alvo | Lowers the target's Speed by 2. |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
+| Swords Dance | Normal | Status | — | — | 20 | 0 | si mesmo | Raises the user's Attack by 2. |
+| Poison Jab | Veneno | Físico | 80 | 100 | 20 | 0 | 1 alvo | 30% chance to poison the target. _[contato]_ |
+| Guard Split | Psíquico | Status | — | — | 12 | 0 | 1 alvo | Averages Defense and Sp. Def stats with target. |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
+| Meteor Beam | Pedra | Especial | 120 | 90 | 12 | 0 | 1 alvo | Raises user's Sp. Atk by 1 on turn 1. Hits turn 2. |
+| Rock Blast | Pedra | Físico | 25 | 90 | 12 | 0 | 1 alvo | Hits 2-5 times in one turn. |
+| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | 20% chance to make the foe(s) flinch. |
+| Rock Tomb | Pedra | Físico | 60 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
+| Rock Wrecker | Pedra | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
+| Smack Down | Pedra | Físico | 50 | 100 | 16 | 0 | 1 alvo | Removes the target's Ground immunity. |
+| Stone Edge | Pedra | Físico | 100 | 80 | 8 | 0 | 1 alvo | High critical hit ratio. |
+| Rock Polish | Pedra | Status | — | — | 20 | 0 | si mesmo | Raises the user's Speed by 2. |
+| Sandstorm | Pedra | Status | — | — | 8 | 0 | campo todo | For 5 turns, a sandstorm rages. Rock: 1.5x SpD. |
+| Stealth Rock | Pedra | Status | — | — | 20 | 0 | lado adversário | Hurts foes on switch-in. Factors Rock weakness. |
+| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
+| Heavy Slam | Aço | Físico | — | 100 | 12 | 0 | 1 alvo | More power the heavier the user than the target. _[contato]_ |
+| Iron Head | Aço | Físico | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to make the target flinch. _[contato]_ |
+| Iron Tail | Aço | Físico | 100 | 75 | 16 | 0 | 1 alvo | 30% chance to lower the target's Defense by 1. _[contato]_ |
+| Metal Burst | Aço | Físico | — | 100 | 12 | 0 | especial | If hit by an attack, returns 1.5x damage. |
+| Smart Strike | Aço | Físico | 70 | — | 12 | 0 | 1 alvo | This move does not check accuracy. _[contato]_ |
+| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo | Raises the user's Defense by 2. |
+| Hydro Pump | Água | Especial | 110 | 80 | 8 | 0 | 1 alvo | No additional effect. |
+| Surf | Água | Especial | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. Double damage on Dive. |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+
+## Golpes comuns em Doubles que ele NÃO aprende
+
+Fake Out, Detect, Follow Me, Rage Powder, Tailwind, Trick Room, Electroweb, Snarl, Parting Shot, U-turn, Volt Switch, Flip Turn, Knock Off, Will-O-Wisp, Thunder Wave, Nuzzle, Encore, Taunt, Wide Guard, Quick Guard, Ally Switch, Feint, Sucker Punch, Extreme Speed, Aqua Jet, Bullet Punch, Ice Shard, Grassy Glide, Mach Punch, Shadow Sneak, First Impression, Heat Wave, Hyper Voice, Dazzling Gleam, Muddy Water, Make It Rain, Eruption, Water Spout, Close Combat, Drain Punch, Low Kick, Spore, Sleep Powder, Yawn, Haze, Clear Smog, Perish Song, Recover, Roost, Slack Off, Nasty Plot, Calm Mind, Dragon Dance, Bulk Up, Quiver Dance, Shell Smash, Belly Drum, Coaching, Light Screen, Reflect, Aurora Veil, Skill Swap, Imprison, Life Dew, Pollen Puff, Beat Up, Decorate, Instruct, After You, Quash, Screech, Fake Tears, Psych Up

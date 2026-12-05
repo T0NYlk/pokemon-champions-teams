@@ -1,0 +1,892 @@
+{
+ "abomasite": {
+  "name": "Abomasite",
+  "description": "If held by an Abomasnow, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Abomasnow-Mega"
+ },
+ "absolite": {
+  "name": "Absolite",
+  "description": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol in battle.",
+  "mega_stone_for": "Absol-Mega"
+ },
+ "absolitez": {
+  "name": "Absolite Z",
+  "description": "If held by an Absol, this item allows it to Mega Evolve into Mega Absol Z in battle.",
+  "mega_stone_for": "Absol-Mega-Z"
+ },
+ "adrenalineorb": {
+  "name": "Adrenaline Orb",
+  "description": "Raises holder's Speed by 1 stage if it gets affected by Intimidate. Single use.",
+  "mega_stone_for": null
+ },
+ "aerodactylite": {
+  "name": "Aerodactylite",
+  "description": "If held by an Aerodactyl, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Aerodactyl-Mega"
+ },
+ "aggronite": {
+  "name": "Aggronite",
+  "description": "If held by an Aggron, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Aggron-Mega"
+ },
+ "airballoon": {
+  "name": "Air Balloon",
+  "description": "Holder is immune to Ground-type attacks. Pops when holder is hit.",
+  "mega_stone_for": null
+ },
+ "alakazite": {
+  "name": "Alakazite",
+  "description": "If held by an Alakazam, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Alakazam-Mega"
+ },
+ "altarianite": {
+  "name": "Altarianite",
+  "description": "If held by an Altaria, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Altaria-Mega"
+ },
+ "ampharosite": {
+  "name": "Ampharosite",
+  "description": "If held by an Ampharos, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Ampharos-Mega"
+ },
+ "aspearberry": {
+  "name": "Aspear Berry",
+  "description": "Holder is cured if it is frozen. Single use.",
+  "mega_stone_for": null
+ },
+ "assaultvest": {
+  "name": "Assault Vest",
+  "description": "Holder's Sp. Def is 1.5x, but it can only select damaging moves.",
+  "mega_stone_for": null
+ },
+ "audinite": {
+  "name": "Audinite",
+  "description": "If held by an Audino, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Audino-Mega"
+ },
+ "babiriberry": {
+  "name": "Babiri Berry",
+  "description": "Halves damage taken from a supereffective Steel-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "banettite": {
+  "name": "Banettite",
+  "description": "If held by a Banette, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Banette-Mega"
+ },
+ "barbaracite": {
+  "name": "Barbaracite",
+  "description": "If held by a Barbaracle, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Barbaracle-Mega"
+ },
+ "baxcalibrite": {
+  "name": "Baxcalibrite",
+  "description": "If held by a Baxcalibur, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Baxcalibur-Mega"
+ },
+ "beedrillite": {
+  "name": "Beedrillite",
+  "description": "If held by a Beedrill, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Beedrill-Mega"
+ },
+ "bigroot": {
+  "name": "Big Root",
+  "description": "Holder gains 1.3x HP from draining/Aqua Ring/Ingrain/Leech Seed/Strength Sap.",
+  "mega_stone_for": null
+ },
+ "bindingband": {
+  "name": "Binding Band",
+  "description": "Holder's partial-trapping moves deal 1/6 max HP per turn instead of 1/8.",
+  "mega_stone_for": null
+ },
+ "blackbelt": {
+  "name": "Black Belt",
+  "description": "Holder's Fighting-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "blackglasses": {
+  "name": "Black Glasses",
+  "description": "Holder's Dark-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "blastoisinite": {
+  "name": "Blastoisinite",
+  "description": "If held by a Blastoise, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Blastoise-Mega"
+ },
+ "blazikenite": {
+  "name": "Blazikenite",
+  "description": "If held by a Blaziken, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Blaziken-Mega"
+ },
+ "brightpowder": {
+  "name": "Bright Powder",
+  "description": "The accuracy of attacks against the holder is 0.9x.",
+  "mega_stone_for": null
+ },
+ "cameruptite": {
+  "name": "Cameruptite",
+  "description": "If held by a Camerupt, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Camerupt-Mega"
+ },
+ "chandelurite": {
+  "name": "Chandelurite",
+  "description": "If held by a Chandelure, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Chandelure-Mega"
+ },
+ "charcoal": {
+  "name": "Charcoal",
+  "description": "Holder's Fire-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "charizarditex": {
+  "name": "Charizardite X",
+  "description": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard X.",
+  "mega_stone_for": "Charizard-Mega-X"
+ },
+ "charizarditey": {
+  "name": "Charizardite Y",
+  "description": "If held by a Charizard, this item allows it to Mega Evolve into Mega Charizard Y.",
+  "mega_stone_for": "Charizard-Mega-Y"
+ },
+ "chartiberry": {
+  "name": "Charti Berry",
+  "description": "Halves damage taken from a supereffective Rock-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "cheriberry": {
+  "name": "Cheri Berry",
+  "description": "Holder cures itself if it is paralyzed. Single use.",
+  "mega_stone_for": null
+ },
+ "chesnaughtite": {
+  "name": "Chesnaughtite",
+  "description": "If held by a Chesnaught, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Chesnaught-Mega"
+ },
+ "chestoberry": {
+  "name": "Chesto Berry",
+  "description": "Holder wakes up if it is asleep. Single use.",
+  "mega_stone_for": null
+ },
+ "chilanberry": {
+  "name": "Chilan Berry",
+  "description": "Halves damage taken from a Normal-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "chimechite": {
+  "name": "Chimechite",
+  "description": "If held by a Chimecho, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Chimecho-Mega"
+ },
+ "choiceband": {
+  "name": "Choice Band",
+  "description": "Holder's Attack is 1.5x, but it can only select the first move it executes.",
+  "mega_stone_for": null
+ },
+ "choicescarf": {
+  "name": "Choice Scarf",
+  "description": "Holder's Speed is 1.5x, but it can only select the first move it executes.",
+  "mega_stone_for": null
+ },
+ "choicespecs": {
+  "name": "Choice Specs",
+  "description": "Holder's Sp. Atk is 1.5x, but it can only select the first move it executes.",
+  "mega_stone_for": null
+ },
+ "chopleberry": {
+  "name": "Chople Berry",
+  "description": "Halves damage taken from a supereffective Fighting-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "clefablite": {
+  "name": "Clefablite",
+  "description": "If held by a Clefable, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Clefable-Mega"
+ },
+ "cobaberry": {
+  "name": "Coba Berry",
+  "description": "Halves damage taken from a supereffective Flying-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "colburberry": {
+  "name": "Colbur Berry",
+  "description": "Halves damage taken from a supereffective Dark-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "crabominite": {
+  "name": "Crabominite",
+  "description": "If held by a Crabominable, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Crabominable-Mega"
+ },
+ "damprock": {
+  "name": "Damp Rock",
+  "description": "Holder's use of Rain Dance lasts 8 turns instead of 5.",
+  "mega_stone_for": null
+ },
+ "delphoxite": {
+  "name": "Delphoxite",
+  "description": "If held by a Delphox, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Delphox-Mega"
+ },
+ "dragalgite": {
+  "name": "Dragalgite",
+  "description": "If held by a Dragalge, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Dragalge-Mega"
+ },
+ "dragonfang": {
+  "name": "Dragon Fang",
+  "description": "Holder's Dragon-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "dragoninite": {
+  "name": "Dragoninite",
+  "description": "If held by a Dragonite, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Dragonite-Mega"
+ },
+ "drampanite": {
+  "name": "Drampanite",
+  "description": "If held by a Drampa, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Drampa-Mega"
+ },
+ "eelektrossite": {
+  "name": "Eelektrossite",
+  "description": "If held by an Eelektross, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Eelektross-Mega"
+ },
+ "ejectbutton": {
+  "name": "Eject Button",
+  "description": "If holder survives a hit, it immediately switches out to a chosen ally. Single use.",
+  "mega_stone_for": null
+ },
+ "electricseed": {
+  "name": "Electric Seed",
+  "description": "If the terrain is Electric Terrain, raises holder's Defense by 1 stage. Single use.",
+  "mega_stone_for": null
+ },
+ "emboarite": {
+  "name": "Emboarite",
+  "description": "If held by an Emboar, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Emboar-Mega"
+ },
+ "excadrite": {
+  "name": "Excadrite",
+  "description": "If held by an Excadrill, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Excadrill-Mega"
+ },
+ "expertbelt": {
+  "name": "Expert Belt",
+  "description": "Holder's attacks that are super effective against the target do 1.2x damage.",
+  "mega_stone_for": null
+ },
+ "fairyfeather": {
+  "name": "Fairy Feather",
+  "description": "Holder's Fairy-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "falinksite": {
+  "name": "Falinksite",
+  "description": "If held by a Falinks, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Falinks-Mega"
+ },
+ "feraligite": {
+  "name": "Feraligite",
+  "description": "If held by a Feraligatr, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Feraligatr-Mega"
+ },
+ "flameorb": {
+  "name": "Flame Orb",
+  "description": "At the end of every turn, this item attempts to burn the holder.",
+  "mega_stone_for": null
+ },
+ "floettite": {
+  "name": "Floettite",
+  "description": "If held by an Eternal Flower Floette, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Floette-Mega"
+ },
+ "focusband": {
+  "name": "Focus Band",
+  "description": "Holder has a 10% chance to survive an attack that would KO it with 1 HP.",
+  "mega_stone_for": null
+ },
+ "focussash": {
+  "name": "Focus Sash",
+  "description": "If holder's HP is full, will survive an attack that would KO it with 1 HP. Single use.",
+  "mega_stone_for": null
+ },
+ "froslassite": {
+  "name": "Froslassite",
+  "description": "If held by a Froslass, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Froslass-Mega"
+ },
+ "galladite": {
+  "name": "Galladite",
+  "description": "If held by a Gallade, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Gallade-Mega"
+ },
+ "garchompite": {
+  "name": "Garchompite",
+  "description": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp.",
+  "mega_stone_for": "Garchomp-Mega"
+ },
+ "garchompitez": {
+  "name": "Garchompite Z",
+  "description": "If held by a Garchomp, this item allows it to Mega Evolve into Mega Garchomp Z.",
+  "mega_stone_for": "Garchomp-Mega-Z"
+ },
+ "gardevoirite": {
+  "name": "Gardevoirite",
+  "description": "If held by a Gardevoir, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Gardevoir-Mega"
+ },
+ "gengarite": {
+  "name": "Gengarite",
+  "description": "If held by a Gengar, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Gengar-Mega"
+ },
+ "glalitite": {
+  "name": "Glalitite",
+  "description": "If held by a Glalie, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Glalie-Mega"
+ },
+ "glimmoranite": {
+  "name": "Glimmoranite",
+  "description": "If held by a Glimmora, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Glimmora-Mega"
+ },
+ "golisopite": {
+  "name": "Golisopite",
+  "description": "If held by a Golisopod, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Golisopod-Mega"
+ },
+ "golurkite": {
+  "name": "Golurkite",
+  "description": "If held by a Golurk, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Golurk-Mega"
+ },
+ "grassyseed": {
+  "name": "Grassy Seed",
+  "description": "If the terrain is Grassy Terrain, raises holder's Defense by 1 stage. Single use.",
+  "mega_stone_for": null
+ },
+ "greninjite": {
+  "name": "Greninjite",
+  "description": "If held by a Greninja, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Greninja-Mega"
+ },
+ "gyaradosite": {
+  "name": "Gyaradosite",
+  "description": "If held by a Gyarados, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Gyarados-Mega"
+ },
+ "habanberry": {
+  "name": "Haban Berry",
+  "description": "Halves damage taken from a supereffective Dragon-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "hardstone": {
+  "name": "Hard Stone",
+  "description": "Holder's Rock-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "hawluchanite": {
+  "name": "Hawluchanite",
+  "description": "If held by a Hawlucha, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Hawlucha-Mega"
+ },
+ "heatranite": {
+  "name": "Heatranite",
+  "description": "If held by a Heatran, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Heatran-Mega"
+ },
+ "heatrock": {
+  "name": "Heat Rock",
+  "description": "Holder's use of Sunny Day lasts 8 turns instead of 5.",
+  "mega_stone_for": null
+ },
+ "heracronite": {
+  "name": "Heracronite",
+  "description": "If held by a Heracross, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Heracross-Mega"
+ },
+ "houndoominite": {
+  "name": "Houndoominite",
+  "description": "If held by a Houndoom, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Houndoom-Mega"
+ },
+ "icyrock": {
+  "name": "Icy Rock",
+  "description": "Holder's use of Snowscape lasts 8 turns instead of 5.",
+  "mega_stone_for": null
+ },
+ "ironball": {
+  "name": "Iron Ball",
+  "description": "Holder is grounded, Speed halved. If Flying type, takes neutral Ground damage.",
+  "mega_stone_for": null
+ },
+ "kangaskhanite": {
+  "name": "Kangaskhanite",
+  "description": "If held by a Kangaskhan, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Kangaskhan-Mega"
+ },
+ "kasibberry": {
+  "name": "Kasib Berry",
+  "description": "Halves damage taken from a supereffective Ghost-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "kebiaberry": {
+  "name": "Kebia Berry",
+  "description": "Halves damage taken from a supereffective Poison-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "kingsrock": {
+  "name": "King's Rock",
+  "description": "Holder's attacks without a chance to flinch gain a 10% chance to flinch.",
+  "mega_stone_for": null
+ },
+ "latiasite": {
+  "name": "Latiasite",
+  "description": "If held by a Latias, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Latias-Mega"
+ },
+ "latiosite": {
+  "name": "Latiosite",
+  "description": "If held by a Latios, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Latios-Mega"
+ },
+ "leek": {
+  "name": "Leek",
+  "description": "If held by a Farfetch’d or Sirfetch’d, its critical hit ratio is raised by 2 stages.",
+  "mega_stone_for": null
+ },
+ "leftovers": {
+  "name": "Leftovers",
+  "description": "At the end of every turn, holder restores 1/16 of its max HP.",
+  "mega_stone_for": null
+ },
+ "leppaberry": {
+  "name": "Leppa Berry",
+  "description": "Restores 10 PP to the first of the holder's moves to reach 0 PP. Single use.",
+  "mega_stone_for": null
+ },
+ "lifeorb": {
+  "name": "Life Orb",
+  "description": "Holder's attacks do 1.3x damage, and it loses 1/10 its max HP after the attack.",
+  "mega_stone_for": null
+ },
+ "lightball": {
+  "name": "Light Ball",
+  "description": "If held by a Pikachu, its Attack and Sp. Atk are doubled.",
+  "mega_stone_for": null
+ },
+ "lightclay": {
+  "name": "Light Clay",
+  "description": "Holder's use of Aurora Veil, Light Screen, or Reflect lasts 8 turns instead of 5.",
+  "mega_stone_for": null
+ },
+ "lopunnite": {
+  "name": "Lopunnite",
+  "description": "If held by a Lopunny, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Lopunny-Mega"
+ },
+ "lucarionite": {
+  "name": "Lucarionite",
+  "description": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario in battle.",
+  "mega_stone_for": "Lucario-Mega"
+ },
+ "lucarionitez": {
+  "name": "Lucarionite Z",
+  "description": "If held by a Lucario, this item allows it to Mega Evolve into Mega Lucario Z in battle.",
+  "mega_stone_for": "Lucario-Mega-Z"
+ },
+ "lumberry": {
+  "name": "Lum Berry",
+  "description": "Holder cures itself if it has a non-volatile status or is confused. Single use.",
+  "mega_stone_for": null
+ },
+ "magnet": {
+  "name": "Magnet",
+  "description": "Holder's Electric-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "malamarite": {
+  "name": "Malamarite",
+  "description": "If held by a Malamar, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Malamar-Mega"
+ },
+ "manectite": {
+  "name": "Manectite",
+  "description": "If held by a Manectric, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Manectric-Mega"
+ },
+ "mawilite": {
+  "name": "Mawilite",
+  "description": "If held by a Mawile, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Mawile-Mega"
+ },
+ "medichamite": {
+  "name": "Medichamite",
+  "description": "If held by a Medicham, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Medicham-Mega"
+ },
+ "meganiumite": {
+  "name": "Meganiumite",
+  "description": "If held by a Meganium, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Meganium-Mega"
+ },
+ "mentalherb": {
+  "name": "Mental Herb",
+  "description": "Cures holder of Attract, Disable, Encore, Heal Block, Taunt, Torment. Single use.",
+  "mega_stone_for": null
+ },
+ "meowsticite": {
+  "name": "Meowsticite",
+  "description": "If held by a Meowstic, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Meowstic-F-Mega"
+ },
+ "metagrossite": {
+  "name": "Metagrossite",
+  "description": "If held by a Metagross, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Metagross-Mega"
+ },
+ "metalcoat": {
+  "name": "Metal Coat",
+  "description": "Holder's Steel-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "metronome": {
+  "name": "Metronome",
+  "description": "Damage of moves used on consecutive turns is increased. Max 2x after 5 turns.",
+  "mega_stone_for": null
+ },
+ "miracleseed": {
+  "name": "Miracle Seed",
+  "description": "Holder's Grass-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "mirrorherb": {
+  "name": "Mirror Herb",
+  "description": "When an opposing Pokemon raises a stat stage, the holder copies it. Single use.",
+  "mega_stone_for": null
+ },
+ "mistyseed": {
+  "name": "Misty Seed",
+  "description": "If the terrain is Misty Terrain, raises holder's Sp. Def by 1 stage. Single use.",
+  "mega_stone_for": null
+ },
+ "muscleband": {
+  "name": "Muscle Band",
+  "description": "Holder's physical attacks have 1.1x power.",
+  "mega_stone_for": null
+ },
+ "mysticwater": {
+  "name": "Mystic Water",
+  "description": "Holder's Water-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "nevermeltice": {
+  "name": "Never-Melt Ice",
+  "description": "Holder's Ice-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "normalgem": {
+  "name": "Normal Gem",
+  "description": "Holder's first successful Normal-type attack will have 1.3x power. Single use.",
+  "mega_stone_for": null
+ },
+ "occaberry": {
+  "name": "Occa Berry",
+  "description": "Halves damage taken from a supereffective Fire-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "oranberry": {
+  "name": "Oran Berry",
+  "description": "Restores 10 HP when at 1/2 max HP or less. Single use.",
+  "mega_stone_for": null
+ },
+ "passhoberry": {
+  "name": "Passho Berry",
+  "description": "Halves damage taken from a supereffective Water-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "payapaberry": {
+  "name": "Payapa Berry",
+  "description": "Halves damage taken from a supereffective Psychic-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "pechaberry": {
+  "name": "Pecha Berry",
+  "description": "Holder is cured if it is poisoned. Single use.",
+  "mega_stone_for": null
+ },
+ "persimberry": {
+  "name": "Persim Berry",
+  "description": "Holder is cured if it is confused. Single use.",
+  "mega_stone_for": null
+ },
+ "pidgeotite": {
+  "name": "Pidgeotite",
+  "description": "If held by a Pidgeot, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Pidgeot-Mega"
+ },
+ "pinsirite": {
+  "name": "Pinsirite",
+  "description": "If held by a Pinsir, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Pinsir-Mega"
+ },
+ "poisonbarb": {
+  "name": "Poison Barb",
+  "description": "Holder's Poison-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "psychicseed": {
+  "name": "Psychic Seed",
+  "description": "If the terrain is Psychic Terrain, raises holder's Sp. Def by 1 stage. Single use.",
+  "mega_stone_for": null
+ },
+ "pyroarite": {
+  "name": "Pyroarite",
+  "description": "If held by a Pyroar, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Pyroar-Mega"
+ },
+ "quickclaw": {
+  "name": "Quick Claw",
+  "description": "Each turn, holder has a 20% chance to move first in its priority bracket.",
+  "mega_stone_for": null
+ },
+ "raichunitex": {
+  "name": "Raichunite X",
+  "description": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu X in battle.",
+  "mega_stone_for": "Raichu-Mega-X"
+ },
+ "raichunitey": {
+  "name": "Raichunite Y",
+  "description": "If held by a Raichu, this item allows it to Mega Evolve into Mega Raichu Y in battle.",
+  "mega_stone_for": "Raichu-Mega-Y"
+ },
+ "rawstberry": {
+  "name": "Rawst Berry",
+  "description": "Holder is cured if it is burned. Single use.",
+  "mega_stone_for": null
+ },
+ "redcard": {
+  "name": "Red Card",
+  "description": "If holder survives a hit, attacker is forced to switch to a random ally. Single use.",
+  "mega_stone_for": null
+ },
+ "rindoberry": {
+  "name": "Rindo Berry",
+  "description": "Halves damage taken from a supereffective Grass-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "rockyhelmet": {
+  "name": "Rocky Helmet",
+  "description": "If holder is hit by a contact move, the attacker loses 1/6 of its max HP.",
+  "mega_stone_for": null
+ },
+ "roseliberry": {
+  "name": "Roseli Berry",
+  "description": "Halves damage taken from a supereffective Fairy-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "sablenite": {
+  "name": "Sablenite",
+  "description": "If held by a Sableye, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Sableye-Mega"
+ },
+ "salamencite": {
+  "name": "Salamencite",
+  "description": "If held by a Salamence, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Salamence-Mega"
+ },
+ "sceptilite": {
+  "name": "Sceptilite",
+  "description": "If held by a Sceptile, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Sceptile-Mega"
+ },
+ "scizorite": {
+  "name": "Scizorite",
+  "description": "If held by a Scizor, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Scizor-Mega"
+ },
+ "scolipite": {
+  "name": "Scolipite",
+  "description": "If held by a Scolipede, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Scolipede-Mega"
+ },
+ "scopelens": {
+  "name": "Scope Lens",
+  "description": "Holder's critical hit ratio is raised by 1 stage.",
+  "mega_stone_for": null
+ },
+ "scovillainite": {
+  "name": "Scovillainite",
+  "description": "If held by a Scovillain, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Scovillain-Mega"
+ },
+ "scraftinite": {
+  "name": "Scraftinite",
+  "description": "If held by a Scrafty, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Scrafty-Mega"
+ },
+ "sharpbeak": {
+  "name": "Sharp Beak",
+  "description": "Holder's Flying-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "sharpedonite": {
+  "name": "Sharpedonite",
+  "description": "If held by a Sharpedo, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Sharpedo-Mega"
+ },
+ "shedshell": {
+  "name": "Shed Shell",
+  "description": "Holder cannot be prevented from choosing to switch out by any effect.",
+  "mega_stone_for": null
+ },
+ "shellbell": {
+  "name": "Shell Bell",
+  "description": "After an attack, holder gains 1/8 of the damage in HP dealt to other Pokemon.",
+  "mega_stone_for": null
+ },
+ "shucaberry": {
+  "name": "Shuca Berry",
+  "description": "Halves damage taken from a supereffective Ground-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "silkscarf": {
+  "name": "Silk Scarf",
+  "description": "Holder's Normal-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "silverpowder": {
+  "name": "Silver Powder",
+  "description": "Holder's Bug-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "sitrusberry": {
+  "name": "Sitrus Berry",
+  "description": "Restores 1/4 max HP when at 1/2 max HP or less. Single use.",
+  "mega_stone_for": null
+ },
+ "skarmorite": {
+  "name": "Skarmorite",
+  "description": "If held by a Skarmory, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Skarmory-Mega"
+ },
+ "slowbronite": {
+  "name": "Slowbronite",
+  "description": "If held by a Slowbro (not Galarian Slowbro), this item allows it to Mega Evolve.",
+  "mega_stone_for": "Slowbro-Mega"
+ },
+ "smoothrock": {
+  "name": "Smooth Rock",
+  "description": "Holder's use of Sandstorm lasts 8 turns instead of 5.",
+  "mega_stone_for": null
+ },
+ "softsand": {
+  "name": "Soft Sand",
+  "description": "Holder's Ground-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "spelltag": {
+  "name": "Spell Tag",
+  "description": "Holder's Ghost-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "staraptite": {
+  "name": "Staraptite",
+  "description": "If held by a Staraptor, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Staraptor-Mega"
+ },
+ "starminite": {
+  "name": "Starminite",
+  "description": "If held by a Starmie, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Starmie-Mega"
+ },
+ "steelixite": {
+  "name": "Steelixite",
+  "description": "If held by a Steelix, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Steelix-Mega"
+ },
+ "swampertite": {
+  "name": "Swampertite",
+  "description": "If held by a Swampert, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Swampert-Mega"
+ },
+ "tangaberry": {
+  "name": "Tanga Berry",
+  "description": "Halves damage taken from a supereffective Bug-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "tatsugirinite": {
+  "name": "Tatsugirinite",
+  "description": "If held by a Tatsugiri, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Tatsugiri-Stretchy-Mega"
+ },
+ "terrainextender": {
+  "name": "Terrain Extender",
+  "description": "Holder's use of Electric/Grassy/Misty/Psychic Terrain lasts 8 turns instead of 5.",
+  "mega_stone_for": null
+ },
+ "toxicorb": {
+  "name": "Toxic Orb",
+  "description": "At the end of every turn, this item attempts to badly poison the holder.",
+  "mega_stone_for": null
+ },
+ "twistedspoon": {
+  "name": "Twisted Spoon",
+  "description": "Holder's Psychic-type attacks have 1.2x power.",
+  "mega_stone_for": null
+ },
+ "tyranitarite": {
+  "name": "Tyranitarite",
+  "description": "If held by a Tyranitar, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Tyranitar-Mega"
+ },
+ "venusaurite": {
+  "name": "Venusaurite",
+  "description": "If held by a Venusaur, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Venusaur-Mega"
+ },
+ "victreebelite": {
+  "name": "Victreebelite",
+  "description": "If held by a Victreebel, this item allows it to Mega Evolve in battle.",
+  "mega_stone_for": "Victreebel-Mega"
+ },
+ "wacanberry": {
+  "name": "Wacan Berry",
+  "description": "Halves damage taken from a supereffective Electric-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "weaknesspolicy": {
+  "name": "Weakness Policy",
+  "description": "If holder is hit super effectively, raises Attack, Sp. Atk by 2 stages. Single use.",
+  "mega_stone_for": null
+ },
+ "whiteherb": {
+  "name": "White Herb",
+  "description": "Restores all lowered stat stages to 0 when one is less than 0. Single use.",
+  "mega_stone_for": null
+ },
+ "widelens": {
+  "name": "Wide Lens",
+  "description": "The accuracy of attacks by the holder is 1.1x.",
+  "mega_stone_for": null
+ },
+ "wiseglasses": {
+  "name": "Wise Glasses",
+  "description": "Holder's special attacks have 1.1x power.",
+  "mega_stone_for": null
+ },
+ "yacheberry": {
+  "name": "Yache Berry",
+  "description": "Halves damage taken from a supereffective Ice-type attack. Single use.",
+  "mega_stone_for": null
+ },
+ "zoomlens": {
+  "name": "Zoom Lens",
+  "description": "The accuracy of attacks by the holder is 1.2x if it moves after its target.",
+  "mega_stone_for": null
+ }
+}

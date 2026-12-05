@@ -1,0 +1,45 @@
+name: Atualizar dados do Champions
+
+on:
+  schedule:
+    - cron: "0 9 * * 1"   # toda segunda-feira, 06:00 de Brasília
+  workflow_dispatch: {}   # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-dados
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Baixar dados do Pokémon Showdown
+        run: bash scripts/baixar_showdown.sh "$RUNNER_TEMP/ps"
+
+      - name: Gerar base (data/)
+        run: python scripts/build_data.py "$RUNNER_TEMP/ps" data "$(cat "$RUNNER_TEMP/ps/COMMIT")"
+
+      - name: Gerar uso mensal (meta/uso-showdown.md)
+        continue-on-error: true
+        run: python scripts/build_meta.py data/json/meta.json meta
+
+      - name: Commit se algo mudou
+        run: |
+          # ignora mudanças que são só a data de geração
+          git add -A data meta
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          REAL=$(git diff --cached -U0 | grep -E '^[+-][^+-]' | grep -vE 'Gerado automaticamente|"generated"|showdown_commit|commit `' | wc -l)
+          if [ "$REAL" -eq 0 ]; then echo "Só a data mudou; sem commit."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "dados: atualização automática $(date -u +%Y-%m-%d) (Reg $(python3 -c "import json;print(json.load(open('data/json/meta.json'))['regulation'])"))"
+          git push

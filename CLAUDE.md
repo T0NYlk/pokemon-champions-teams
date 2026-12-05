@@ -1,0 +1,29 @@
+# Pokémon Champions: base para montar times (instruções para o Claude)
+
+Para montar ou explicar times, siga `INSTRUCOES-DO-PROJETO.md` (as mesmas regras do Projeto no claude.ai).
+
+## Estrutura
+
+- `data/`: **gerado**, não edite à mão. Vem de `scripts/build_data.py`, que lê os arquivos do Pokémon Showdown (`data/` e `data/mods/champions/`) como texto, sem executar código.
+- `meta/uso-showdown.md`: **gerado** por `scripts/build_meta.py` a partir de smogon.com/stats (mensal).
+- `meta/meta-atual.md`, `meta/patches.md`: escritos à mão (pelo Claude), revisados todo mês.
+- `docs/`: regras, mecânicas, modelo de apresentação, tipos de pedido, fundamentos.
+- `.github/workflows/atualizar-dados.yml`: toda segunda-feira (e manualmente) baixa o Showdown, regenera `data/` e `meta/uso-showdown.md` e faz commit se algo mudou.
+
+## Rodar localmente
+
+```
+bash scripts/baixar_showdown.sh /tmp/ps        # baixa só os arquivos de dados
+python scripts/build_data.py /tmp/ps data "$(cat /tmp/ps/COMMIT)"
+python scripts/build_meta.py data/json/meta.json meta
+```
+
+## Revisão mensal do meta (tarefa agendada)
+
+Quando executado como revisão mensal:
+1. Leia `data/json/meta.json` (regulação atual) e `git log` das últimas semanas para ver o que o workflow mudou em `data/` (golpes, Pokémon, itens novos ou alterados).
+2. Pesquise: notas de patch oficiais e o Serebii (serebii.net/pokemonchampions/patch.shtml), uso e tier list atual (Pikalytics, pikalytics.com), times campeões recentes (Pikalytics, Victory Road), e se há regulação nova anunciada.
+3. Atualize `meta/patches.md` (novas versões) e reescreva `meta/meta-atual.md` com a data da revisão, os números atuais e o que mudou.
+4. Se a regulação mudou e o Showdown ainda não atualizou, registre isso em `meta/meta-atual.md` como aviso e não invente dados.
+5. Confira toda afirmação sobre golpes e habilidades contra `data/`.
+6. Faça commit em `main` com a mensagem `meta: revisão mensal AAAA-MM`.

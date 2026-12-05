@@ -1,0 +1,118 @@
+# Modelo de apresentação de time
+
+Todo time entregue segue este modelo, na ordem abaixo. A inspiração é o que o CybertronVGC faz antes da gameplay (o time inteiro explicado, Pokémon por Pokémon, com leads e plano de jogo) e os team reports do Wolfe Glick (como o time nasceu e cálculos que justificam cada spread). Escreva para quem vai jogar com o time amanhã: concreto, sem enrolação, com números.
+
+Regras de conteúdo:
+- **Todo golpe, habilidade e item foi conferido** em `data/pokemon/<nome>.md` e `data/items.md`. Nunca escreva "confira no jogo".
+- **Todo número de velocidade é calculado** pela fórmula do Champions (`docs/regras-e-mecanicas.md`) e comparado com o meta real (`meta/uso-showdown.md`, `meta/meta-atual.md`).
+- **Cálculos de dano**: se não houver calculadora disponível, marque como "estimativa" e diga como conferir (calculadora do Pikalytics, aba Champions). Nunca apresente estimativa como cálculo exato.
+- Item Clause e Species Clause verificados antes de entregar.
+
+---
+
+## 0. Cabeçalho
+
+```
+# Time "<Nome do time>" — <Tipo de pedido: Campeão / Criativo / Meme / ...> — Reg <X>
+Arquétipo: <ex.: Tailwind + Sol, Trick Room, Commander, Balance com Fake Out>
+Dificuldade: <Fácil / Média / Alta> · Mega: <Pokémon> (e Mega alternativa, se houver)
+```
+
+Abaixo, uma linha com os 6 Pokémon e seus itens (o "banner" do vídeo).
+
+## 1. A ideia do time (o "pitch")
+
+3 a 6 frases: qual é o plano de vitória, por que funciona **neste** meta e qual a surpresa. Responda:
+- Como esse time ganha um jogo?
+- O que o adversário vai ter dificuldade de fazer contra ele?
+- Como o time nasceu (o Pokémon ou combo de partida, e por que cada peça entrou). Este é o ponto do Wolfe.
+
+## 2. Os 6 Pokémon (um bloco para cada)
+
+Para cada Pokémon:
+
+```
+### <Pokémon> @ <Item>
+Habilidade: <habilidade> · Natureza: <natureza> · SP: <PV/Atq/Def/AtqEsp/DefEsp/Vel>
+Atributos finais (nível 50): <PV> PV / <Atq> / <Def> / <AtqEsp> / <DefEsp> / <Vel>
+Golpes: <1>, <2>, <3>, <4>
+```
+
+Depois:
+- **Função no time:** em uma frase.
+- **Por que cada golpe:** um item por golpe: alvo principal e situação de uso.
+- **Por que o item:** e qual seria a alternativa.
+- **Por que esse spread:** o que ele garante. Ex.: "32 de Vel. com Jolly = 169, passa Rillaboom (150) e Garchomp neutro (154)"; "PV + DefEsp para aguentar Heat Wave do Mega Charizard Y no sol (estimativa)".
+- **Dicas de uso:** quando trocar, quando dar Protect, quando Mega Evoluir.
+
+## 3. Paste para o Showdown
+
+Bloco pronto para importar no Showdown, calculadora ou team builder. O Showdown usa SP no campo de EVs no formato Champions:
+
+```
+Zangoose @ Toxic Orb
+Ability: Toxic Boost
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Fake Out
+- Facade
+- Close Combat
+- Knock Off
+```
+
+## 4. Checklist de montagem no jogo
+
+Tabela com o que o jogador precisa fazer no Champions: habilidade oculta a trocar, naturezas, golpes a ensinar, itens a comprar e custo aproximado em VP.
+
+## 5. Ordem de velocidade
+
+Tabela do time do mais rápido ao mais lento, com a velocidade final e o que cada um passa ou perde no meta. Depois, as mesmas velocidades sob o controle de velocidade do time (Tailwind ×2, Icy Wind/Electroweb ×2/3, Trick Room invertido).
+
+## 6. Aberturas (leads)
+
+| Abertura | No banco | Turno 1 | Turno 2 | Quando usar |
+|---|---|---|---|---|
+
+Pelo menos 3 aberturas: a principal, uma alternativa e uma contra o arquétipo que mais incomoda o time.
+
+## 7. Prévia do time: quem levar
+
+| Tipo de adversário | Leve estes 4 | Abertura |
+|---|---|---|
+
+Cubra no mínimo: ofensivo padrão, Trick Room, Tailwind, Commander, chuva, sol, times com muitas Fadas e o espelho do arquétipo.
+
+## 8. Matchups contra o meta
+
+Para cada um dos ~8 Pokémon ou núcleos mais usados (de `meta/uso-showdown.md` e `meta/meta-atual.md`): por que é perigoso, como jogar contra e quem do time responde.
+
+## 9. Cálculos-chave
+
+5 a 10 cálculos que provam que o time faz o que promete. Ex.: "Facade com Toxic Boost do Zangoose vs Incineroar 32 PV / 32 Def". Indique se é calculadora ou estimativa.
+
+## 10. Fraquezas do time
+
+| Tipo | Quem é fraco | Quem resiste ou é imune |
+|---|---|---|
+
+Depois, as 2 ou 3 fraquezas **estratégicas** (não só tipo): o que derrota o plano de jogo (ex.: Haze contra Commander, Taunt contra Trick Room, Fake Out no Pokémon com Focus Sash).
+
+## 11. Vantagens
+
+Lista curta do que o time faz melhor que os times comuns.
+
+## 12. Plano de jogo
+
+1. **Início:** o que precisa acontecer nos turnos 1 e 2.
+2. **Meio:** como manter o controle (troca, Intimidate, recolocar Tailwind, quando Mega Evoluir).
+3. **Fim:** quem fecha a partida e o que guardar para o final.
+
+## 13. Erros comuns e ajustes
+
+- 3 a 5 erros que um jogador novo com o time cometeria.
+- Trocas possíveis: "se você enfrenta muito X, troque Y por Z" (sempre com golpes já conferidos).
+
+---
+
+Se o pedido for só uma ideia rápida, entregue as seções 0, 1, 2 (resumida), 6 e 10 e pergunte se quer a apresentação completa.
