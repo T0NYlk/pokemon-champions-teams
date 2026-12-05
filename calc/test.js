@@ -43,13 +43,17 @@ const sp = cmdSpread({
   pokemon: {species: 'Incineroar', item: 'Sitrus Berry', ability: 'Intimidate'},
   naturezas: ['Careful', 'Adamant'],
   metas: [
-    {tipo: 'aguentar', atacante: {species: 'Sneasler', nature: 'Adamant', sp: '0/32/0/0/0/32', ability: 'Unburden'}, golpe: 'Close Combat'},
+    // Close Combat do Sneasler depois do Intimidate (-1 Atq)
+    {tipo: 'aguentar', atacante: {species: 'Sneasler', nature: 'Adamant', sp: '0/32/0/0/0/32', ability: 'Unburden', boosts: {atk: -1}}, golpe: 'Close Combat'},
     {tipo: 'aguentar', atacante: {species: 'Charizard-Mega-Y', nature: 'Modest', sp: '0/0/0/32/0/32'}, golpe: 'Heat Wave', campo: {weather: 'sol'}},
   ],
   sobra_em: ['atk', 'hp'],
 });
 const best = sp.find(r => r.possivel);
-ok(!!best, 'otimizador achou spread', best && best.sp);
+ok(!!best, 'otimizador achou spread', best ? best.sp : sp.map(r => `${r.natureza}: ${r.notas.join('; ')}`));
+// sem Intimidate, o mesmo Close Combat deve ser impossível de aguentar ou exigir muito: só mostra
+const cc = cmdDano({atacante: {species: 'Sneasler', nature: 'Adamant', sp: '0/32/0/0/0/32'}, defensor: {species: 'Incineroar', nature: 'Impish', sp: '32/0/32/0/2/0'}, golpe: 'Close Combat'});
+console.log('INFO ', cc[0].resumo);
 if (best) {
   const parts = best.sp.split('/').map(Number);
   ok(parts.reduce((a, b) => a + b, 0) <= 66 && parts.every(v => v <= 32), 'spread respeita 66/32', best.sp);
