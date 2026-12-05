@@ -1,6 +1,6 @@
 # Quem aprende cada golpe (índice reverso)
 
-> Gerado automaticamente em 2026-12-05 21:55 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-05 21:56 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 Use para responder "quem tem Fake Out / Tailwind / Trick Room...". A lista de cada golpe é completa.
 

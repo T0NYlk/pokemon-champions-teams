@@ -1,6 +1,6 @@
 # Ampharos (#181)
 
-> Gerado automaticamente em 2026-12-05 21:55 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-05 21:56 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Ampharos
 

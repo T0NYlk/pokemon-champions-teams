@@ -1,6 +1,6 @@
 # Speed tiers (nível 50, Champions)
 
-> Gerado automaticamente em 2026-12-05 21:55 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-05 21:56 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 Fórmula do Champions: Velocidade = base + 20 + SP; natureza + multiplica por 1,1 (arredonda para baixo). IVs são sempre 31. Tailwind dobra; Electroweb/Icy Wind = ×2/3 por uso; paralisia = ×0,5; Choice Scarf = ×1,5.
 

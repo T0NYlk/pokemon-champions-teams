@@ -1,6 +1,6 @@
 # Itens disponíveis no Champions
 
-> Gerado automaticamente em 2026-12-05 21:55 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-05 21:56 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 Lista dos itens que existem na Reg M-D. **Item Clause:** cada item só pode aparecer uma vez no time.
 
