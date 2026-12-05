@@ -585,14 +585,14 @@ write("regulation.md", "\n".join(regmd))
 json.dump({"generated": now, "regulation": REG, "showdown_commit": SHOWDOWN_COMMIT,
            "pokemon": [{**r, "forms": [{k: v for k, v in f.items() if k != "effectiveness"} for f in r["forms"]]}
                        for r in sorted(records.values(), key=lambda r: r["num"])]},
-          open(os.path.join(OUT, "json", "pokemon.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          open(os.path.join(OUT, "json", "pokemon.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 json.dump({m: {**move_row(m), "learned_by": sorted(learners[m])} for m in used_moves},
-          open(os.path.join(OUT, "json", "moves.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          open(os.path.join(OUT, "json", "moves.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 json.dump({iid: {"name": i["name"], "description": text_of(items_text, iid), "mega_stone_for": mega_of_item.get(iid)}
            for iid, i in legal_items.items()},
-          open(os.path.join(OUT, "json", "items.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          open(os.path.join(OUT, "json", "items.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 json.dump({"generated": now, "regulation": REG, "format_id": FORMAT_ID, "showdown_commit": SHOWDOWN_COMMIT,
            "species": len(records), "forms": len(legal), "moves": len(used_moves), "items": len(legal_items)},
-          open(os.path.join(OUT, "json", "meta.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          open(os.path.join(OUT, "json", "meta.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
 
 print(f"Reg {REG}: {len(records)} espécies, {len(legal)} formas, {len(used_moves)} golpes, {len(legal_items)} itens")
