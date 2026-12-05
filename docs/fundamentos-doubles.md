@@ -41,7 +41,7 @@ Checklist que todo time precisa passar antes de ser entregue.
 - [ ] Todos os golpes estão no learnset (`data/pokemon/<nome>.md`).
 - [ ] Habilidades e itens existem no Champions (`data/abilities.md`, `data/items.md`).
 - [ ] Nenhum item repetido. Nenhuma espécie repetida.
-- [ ] Spreads somam 66 SP, no máximo 32 por atributo.
+- [ ] Spreads saíram do otimizador (`node calc/calc.js spread`) com metas reais; somam até 66 SP, no máximo 32 por atributo.
 - [ ] Velocidades calculadas e comparadas com o meta real.
 - [ ] Existe resposta para Trick Room, Tailwind, Commander e Fadas.
 - [ ] Nenhum tipo acerta 3 ou mais com dano dobrado sem resistência no time.

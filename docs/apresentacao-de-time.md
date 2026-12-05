@@ -5,7 +5,7 @@ Todo time entregue segue este modelo, na ordem abaixo. A inspiração é o que o
 Regras de conteúdo:
 - **Todo golpe, habilidade e item foi conferido** em `data/pokemon/<nome>.md` e `data/items.md`. Nunca escreva "confira no jogo".
 - **Todo número de velocidade é calculado** pela fórmula do Champions (`docs/regras-e-mecanicas.md`) e comparado com o meta real (`meta/uso-showdown.md`, `meta/meta-atual.md`).
-- **Cálculos de dano**: se não houver calculadora disponível, marque como "estimativa" e diga como conferir (calculadora do Pikalytics, aba Champions). Nunca apresente estimativa como cálculo exato.
+- **Cálculos de dano e spreads** saem da calculadora do repositório (`node calc/calc.js dano|spread`, ver `calc/README.md`). Todo spread vem do otimizador, com as metas declaradas; nunca 32/32/2 por padrão. Se não der para rodar código, marque como "estimativa".
 - Item Clause e Species Clause verificados antes de entregar.
 
 ---
@@ -42,7 +42,7 @@ Depois:
 - **Função no time:** em uma frase.
 - **Por que cada golpe:** um item por golpe: alvo principal e situação de uso.
 - **Por que o item:** e qual seria a alternativa.
-- **Por que esse spread:** o que ele garante. Ex.: "32 de Vel. com Jolly = 169, passa Rillaboom (150) e Garchomp neutro (154)"; "PV + DefEsp para aguentar Heat Wave do Mega Charizard Y no sol (estimativa)".
+- **Por que esse spread:** as metas que o otimizador cumpriu, com os números da calculadora. Ex.: "25 SP de Vel. = 170, passa Garchomp Jolly (169)"; "18 PV / 16 Def aguentam Close Combat de Sneasler Adamant após Intimidate (76,6–90,4%) e Heat Wave de Mega Charizard Y no sol (30,3–36,2%)"; para onde foram os SP que sobraram e por quê.
 - **Dicas de uso:** quando trocar, quando dar Protect, quando Mega Evoluir.
 
 ## 3. Paste para o Showdown
@@ -89,7 +89,7 @@ Para cada um dos ~8 Pokémon ou núcleos mais usados (de `meta/uso-showdown.md` 
 
 ## 9. Cálculos-chave
 
-5 a 10 cálculos que provam que o time faz o que promete. Ex.: "Facade com Toxic Boost do Zangoose vs Incineroar 32 PV / 32 Def". Indique se é calculadora ou estimativa.
+5 a 10 cálculos rodados com `node calc/calc.js dano`, copiando o resumo do Showdown que ele devolve. Ex.: "Facade com Toxic Boost do Zangoose vs Incineroar 32 PV / 32 Def". Inclua os golpes que o time mais teme e os KOs que ele precisa garantir.
 
 ## 10. Fraquezas do time
 

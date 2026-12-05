@@ -8,6 +8,7 @@ Para montar ou explicar times, siga `INSTRUCOES-DO-PROJETO.md` (as mesmas regras
 - `meta/uso-showdown.md`: **gerado** por `scripts/build_meta.py` a partir de smogon.com/stats (mensal).
 - `meta/meta-atual.md`, `meta/patches.md`: escritos à mão (pelo Claude), revisados todo mês.
 - `times/`: documentos dos times finalizados (um por time, formato de `docs/apresentacao-de-time.md`, índice em `times/README.md`).
+- `calc/`: calculadora (`node calc/calc.js dano|spread|stats`, manual em `calc/README.md`). `calc/vendor/` é **gerado** pelo workflow `calculadora.yml` (motor @smogon/calc compilado); não edite.
 - `docs/`: regras, mecânicas, modelo de apresentação, tipos de pedido, fundamentos.
 - `.github/workflows/atualizar-dados.yml`: toda segunda-feira (e manualmente) baixa o Showdown, regenera `data/` e `meta/uso-showdown.md` e faz commit se algo mudou.
 
