@@ -1,0 +1,42 @@
+name: Calculadora (motor Smogon)
+
+on:
+  schedule:
+    - cron: "30 9 * * 1"   # toda segunda-feira, depois da atualização dos dados
+  push:
+    branches: [main]
+    paths: ["calc/calc.js", "calc/test.js", "calc/build_vendor.sh", ".github/workflows/calculadora.yml"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calculadora
+  cancel-in-progress: false
+
+jobs:
+  motor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+
+      - name: Compilar @smogon/calc (damage-calc master)
+        run: bash calc/build_vendor.sh
+
+      - name: Testar a calculadora
+        run: node calc/test.js
+
+      - name: Commit do motor se mudou
+        run: |
+          git add -A calc/vendor
+          if git diff --cached --quiet; then echo "Motor sem mudanças."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "calc: motor atualizado (damage-calc $(cut -c1-10 calc/vendor/smogon-calc/COMMIT))"
+          git pull --rebase
+          git push

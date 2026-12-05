@@ -1,0 +1,73 @@
+# Calculadora de dano e otimizador de spread (Champions)
+
+Motor: **@smogon/calc** ([smogon/damage-calc](https://github.com/smogon/damage-calc)) em modo Champions, o mesmo da calculadora do Showdown e do Pikalytics. Ele é compilado e testado pelo GitHub Actions toda segunda-feira (`calc/vendor/`). Para usar, basta ter Node.js: não há nada para instalar.
+
+```
+node calc/calc.js dano   '<json>'      # ou caminho de um arquivo .json
+node calc/calc.js spread '<json>'
+node calc/calc.js stats  '<json>'
+node calc/test.js                      # testes
+```
+
+## Como escrever um Pokémon (set)
+
+```json
+{"species": "Incineroar", "item": "Sitrus Berry", "ability": "Intimidate",
+ "nature": "Careful", "sp": "32/0/2/0/32/0",
+ "boosts": {"atk": -1}, "status": "psn", "hpPercent": 100}
+```
+
+- `sp`: `PV/Atq/Def/AtqEsp/DefEsp/Vel`, máximo 32 por atributo e 66 no total.
+- **Mega:** use o nome da forma Mega (`"Charizard-Mega-Y"`, `"Dragonite-Mega"`, `"Heatran-Mega"`), e a habilidade da Mega é aplicada.
+- `boosts`: estágios (ex.: Intimidate recebido = `{"atk": -1}`; Commander = `+2` em tudo).
+- `status`: `psn`, `tox`, `brn`, `par`, `slp`, `frz`.
+- Nomes em inglês, como no Showdown.
+
+## Campo
+
+```json
+{"weather": "sol|chuva|areia|neve", "terrain": "grassy|psychic|electric|misty",
+ "attackerSide": {"helpingHand": true, "tailwind": true},
+ "defenderSide": {"reflect": true, "lightScreen": true, "auroraVeil": true, "friendGuard": true},
+ "singles": false}
+```
+
+O padrão é Doubles: golpes em área já levam a redução de 0,75x.
+
+## `dano`
+
+```json
+{"atacante": {set}, "defensor": {set}, "golpe": "Facade", "campo": {campo}}
+```
+
+O golpe pode ser `{"name": "Draco Meteor", "crit": true, "hits": 3}`. Para vários cálculos de uma vez, use `{"calculos": [ {...}, {...} ]}`.
+
+A saída traz o resumo no formato do Showdown (formato: `<SP e habilidade do atacante> <golpe> vs. <SP do defensor>: <dano mín.>-<dano máx.> (<% mín.> - <% máx.>) -- <chance de KO>`), o dano mínimo e máximo, a porcentagem e as 16 rolagens.
+
+## `spread`: achar o **mínimo** de SP que cumpre os objetivos
+
+```json
+{
+  "pokemon": {"species": "Incineroar", "item": "Sitrus Berry", "ability": "Intimidate"},
+  "naturezas": ["Careful", "Impish", "Adamant"],
+  "metas": [
+    {"tipo": "aguentar", "atacante": {set}, "golpe": "Close Combat", "campo": {}, "golpes": 1},
+    {"tipo": "passar", "pokemon": {set}, "mod": "tailwind"},
+    {"tipo": "passar", "velocidade": 120},
+    {"tipo": "ficar_abaixo", "velocidade": 60},
+    {"tipo": "nocautear", "defensor": {set}, "golpe": "Flare Blitz", "golpes": 2, "chance_min": 1}
+  ],
+  "minimo": "0/0/0/0/0/0",
+  "sobra_em": ["atk", "hp"]
+}
+```
+
+- **aguentar:** nenhuma rolagem do golpe nocauteia (`"golpes": 2` = aguenta dois). `"permitir_rolagens": 1` aceita até 1 das 16 rolagens nocauteando.
+- **passar:** fica mais rápido que uma velocidade ou que um set. `mod` no alvo: `tailwind`, `scarf`, `+1`, `-1`, `electroweb`, `icywind`, `paralisia`. `meu_mod` aplica o mesmo no seu Pokémon. Choice Scarf no item já é considerado.
+- **ficar_abaixo:** para Trick Room.
+- **nocautear:** `chance_min` 1 = garantido; 0.5 = pelo menos 8 das 16 rolagens.
+- **sobra_em:** onde colocar os SP que sobrarem, em ordem.
+
+A saída traz, para cada natureza: se é possível, o spread final, o mínimo exigido pelas metas, os SP que sobraram, os atributos finais e a checagem de cada meta com o spread completo.
+
+**Regra do projeto:** antes de sugerir um spread, rode o `spread` com metas reais do meta atual (`meta/uso-showdown.md` traz os spreads mais usados de cada ameaça). Só use 32/32/2 quando os números mostrarem que é o melhor.

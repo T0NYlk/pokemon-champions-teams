@@ -1,0 +1,72 @@
+#!/usr/bin/env node
+// Testes da calculadora. Rodam no GitHub Actions a cada atualização do motor.
+'use strict';
+const {cmdDano, cmdSpread, statsOf, calc, damageRange} = require('./calc.js');
+
+let falhas = 0;
+function ok(cond, msg, extra) {
+  console.log(`${cond ? 'OK  ' : 'FALHA'} ${msg}${extra !== undefined ? ' -> ' + JSON.stringify(extra) : ''}`);
+  if (!cond) falhas++;
+}
+
+// 1. Fórmula de atributos do Champions
+const inc = statsOf({species: 'Incineroar', nature: 'Careful', sp: '32/0/2/0/32/0'});
+ok(inc.hp === 202 && inc.def === 112 && inc.spd === 156, 'Incineroar Careful 32/0/2/0/32/0 = 202 PV / 112 Def / 156 DefEsp', inc);
+const chomp = statsOf({species: 'Garchomp', nature: 'Jolly', sp: '0/32/0/0/0/32'});
+ok(chomp.spe === 169, 'Garchomp Jolly 32 Vel = 169', chomp.spe);
+const zang = statsOf({species: 'Zangoose', nature: 'Jolly', sp: '2/32/0/0/0/32'});
+ok(zang.spe === 156 && zang.hp === 150, 'Zangoose Jolly 2/32/0/0/0/32 = 150 PV / 156 Vel', zang);
+
+// 2. Toxic Boost 2x no Champions
+const def = {species: 'Incineroar', nature: 'Careful', sp: '32/0/2/0/32/0'};
+const tb = calc({species: 'Zangoose', ability: 'Toxic Boost', nature: 'Jolly', sp: '2/32/0/0/0/32', status: 'psn'}, def, 'Close Combat');
+const im = calc({species: 'Zangoose', ability: 'Immunity', nature: 'Jolly', sp: '2/32/0/0/0/32', status: 'psn'}, def, 'Close Combat');
+const ratio = damageRange(tb)[1] / damageRange(im)[1];
+ok(ratio > 1.9 && ratio < 2.1, 'Toxic Boost dobra o dano (Champions)', +ratio.toFixed(2));
+
+// 3. Comando dano
+const d = cmdDano({
+  atacante: {species: 'Charizard-Mega-Y', nature: 'Timid', sp: '0/0/0/32/2/32'},
+  defensor: def,
+  golpe: 'Heat Wave',
+  campo: {weather: 'sol'},
+});
+ok(d[0].porcentagem[1] > 0 && /Heat Wave/.test(d[0].resumo), 'dano: Mega Charizard Y Heat Wave no sol', d[0].resumo);
+
+// 4. Golpe e Pokémon inexistentes dão erro
+let erro = '';
+try { cmdDano({atacante: def, defensor: def, golpe: 'Golpe Que Nao Existe'}); } catch (e) { erro = e.message; }
+ok(/desconhecido/.test(erro), 'golpe inexistente gera erro', erro);
+
+// 5. Otimizador: aguentar + passar
+const sp = cmdSpread({
+  pokemon: {species: 'Incineroar', item: 'Sitrus Berry', ability: 'Intimidate'},
+  naturezas: ['Careful', 'Adamant'],
+  metas: [
+    {tipo: 'aguentar', atacante: {species: 'Sneasler', nature: 'Adamant', sp: '0/32/0/0/0/32', ability: 'Unburden'}, golpe: 'Close Combat'},
+    {tipo: 'aguentar', atacante: {species: 'Charizard-Mega-Y', nature: 'Modest', sp: '0/0/0/32/0/32'}, golpe: 'Heat Wave', campo: {weather: 'sol'}},
+  ],
+  sobra_em: ['atk', 'hp'],
+});
+const best = sp.find(r => r.possivel);
+ok(!!best, 'otimizador achou spread', best && best.sp);
+if (best) {
+  const parts = best.sp.split('/').map(Number);
+  ok(parts.reduce((a, b) => a + b, 0) <= 66 && parts.every(v => v <= 32), 'spread respeita 66/32', best.sp);
+  ok(best.checagem.every(c => c.dano[1] < c.pv_defensor), 'spread final realmente aguenta os golpes', best.checagem.map(c => c.porcentagem));
+}
+
+// 6. Otimizador: velocidade mínima para passar Garchomp Jolly
+const sp2 = cmdSpread({
+  pokemon: {species: 'Latios', nature: 'Timid'},
+  metas: [{tipo: 'passar', pokemon: {species: 'Garchomp', nature: 'Jolly', sp: '0/0/0/0/0/32'}}],
+  sobra_em: ['spa', 'hp'],
+});
+const lat = sp2[0];
+const latSpe = lat.atributos && lat.atributos.spe;
+ok(lat.possivel && latSpe > 169, 'Latios passa Garchomp Jolly (169)', `${lat.sp} -> ${latSpe}`);
+const menos = statsOf({species: 'Latios', nature: 'Timid', sp: {spe: Number(lat.sp_minimo_das_metas.split('/')[5]) - 1}});
+ok(menos.spe <= 169, 'e é o mínimo (1 SP a menos não passa)', menos.spe);
+
+console.log(falhas ? `\n${falhas} teste(s) falharam` : '\nTodos os testes passaram');
+process.exit(falhas ? 1 : 0);
