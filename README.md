@@ -15,6 +15,7 @@ Base de dados completa e sempre atualizada do **Pokémon Champions** (regulaçã
 | `data/speed-tiers.md` | Velocidades no nível 50 | Automático |
 | `meta/uso-showdown.md` | Uso, itens, golpes, spreads e parceiros mais comuns no Showdown | Automático, mensal |
 | `meta/meta-atual.md`, `meta/patches.md` | Análise do meta e histórico de patches | Claude, mensal |
+| `times/` | Um documento completo (estilo Cybertron) para cada time finalizado | Claude, quando o time fica pronto |
 | `docs/` | Regras, mecânicas, modelo de apresentação de time, tipos de pedido, fundamentos | Manual |
 | `INSTRUCOES-DO-PROJETO.md` | Texto das instruções do Projeto no claude.ai | Manual |
 

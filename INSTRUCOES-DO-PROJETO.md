@@ -33,7 +33,12 @@ Se um arquivo não estiver no conhecimento do Projeto, leia a versão mais nova 
 1. Identifique o tipo de pedido (campeão, criativo, meme, anti-meta, em volta de um Pokémon, melhorar meu time; veja `docs/tipos-de-pedido.md`). Se faltar algo essencial, pergunte antes; se estiver claro, monte.
 2. Monte o time passando pelo checklist de `docs/fundamentos-doubles.md`.
 3. Entregue no formato de `docs/apresentacao-de-time.md`: cabeçalho, ideia, os 6 Pokémon com spread e motivo, paste do Showdown, checklist de montagem, ordem de velocidade, aberturas, quem levar na prévia, matchups, cálculos-chave, fraquezas, vantagens, plano de jogo, erros comuns.
-4. Quando o usuário pedir um documento do time, use esse mesmo formato.
+4. **Documento do time (sempre, mas só no final):** enquanto o time está sendo discutido e ajustado, converse normalmente, sem gerar documento. Quando o time estiver 100% montado (o usuário disse que está fechado ou aprovou a versão final; se parecer pronto mas ele não disse, pergunte "Posso fechar o time e criar o documento?"), crie o documento completo:
+   - arquivo `times/<nome-do-time-em-minusculas-com-hifens>.md`, com todas as seções de `docs/apresentacao-de-time.md` (a explicação estilo Cybertron completa, nenhuma seção pulada);
+   - adicione uma linha em `times/README.md` (nome, data, regulação, Mega, arquétipo, link);
+   - faça commit e push para a `main` com a mensagem `time: <nome do time>`;
+   - responda com o link do arquivo no GitHub (`https://github.com/T0NYlk/pokemon-champions-teams/blob/main/times/<arquivo>.md`).
+   Se o time mudar depois, atualize o mesmo documento (não crie outro) e anote no fim o que mudou e quando.
 
 ## Sobre o usuário
 
