@@ -40,6 +40,8 @@ for reg, bold in (("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "/usr/shar
     if os.path.exists(reg) and os.path.exists(bold):
         pdfmetrics.registerFont(TTFont("Corpo", reg))
         pdfmetrics.registerFont(TTFont("Corpo-B", bold))
+        from reportlab.pdfbase.pdfmetrics import registerFontFamily
+        registerFontFamily("Corpo", normal="Corpo", bold="Corpo-B", italic="Corpo", boldItalic="Corpo-B")
         FONT, FONT_B = "Corpo", "Corpo-B"
         break
 
@@ -269,8 +271,8 @@ DESTAQUE = colors.HexColor("#F2B705")
 ss = {
     "capa_t": ParagraphStyle("capa_t", fontName=FONT_B, fontSize=30, leading=36, textColor=AZUL, alignment=TA_CENTER),
     "capa_s": ParagraphStyle("capa_s", fontName=FONT, fontSize=13, leading=18, textColor=CINZA, alignment=TA_CENTER),
-    "h1": ParagraphStyle("h1", fontName=FONT_B, fontSize=18, leading=23, textColor=AZUL, spaceBefore=6, spaceAfter=8),
-    "h2": ParagraphStyle("h2", fontName=FONT_B, fontSize=13.5, leading=18, textColor=AZUL, spaceBefore=8, spaceAfter=4),
+    "h1": ParagraphStyle("h1", fontName=FONT_B, fontSize=18, leading=23, textColor=AZUL, spaceBefore=10, spaceAfter=8, keepWithNext=1),
+    "h2": ParagraphStyle("h2", fontName=FONT_B, fontSize=13.5, leading=18, textColor=AZUL, spaceBefore=8, spaceAfter=4, keepWithNext=1),
     "p": ParagraphStyle("p", fontName=FONT, fontSize=10.5, leading=15, spaceAfter=5),
     "pequeno": ParagraphStyle("pequeno", fontName=FONT, fontSize=8.5, leading=11.5, textColor=CINZA),
     "cel": ParagraphStyle("cel", fontName=FONT, fontSize=9, leading=12),
@@ -339,6 +341,45 @@ def grafico_velocidade(linhas, w=480):
                    strokeColor=None))
         d.add(String(170 + (w - 210) * v / mx + 4, y + 2, str(v), fontName=FONT_B, fontSize=7.5))
     return d
+
+
+KO_PT = [
+    (r"guaranteed OHKO", "nocaute garantido com 1 golpe"),
+    (r"([\d.]+)% chance to OHKO", r"\1% de chance de nocaute com 1 golpe"),
+    (r"guaranteed (\d)HKO", r"nocaute garantido com \1 golpes"),
+    (r"([\d.]+)% chance to (\d)HKO", r"\1% de chance de nocaute com \2 golpes"),
+    (r"possible (\d)HKO", r"pode precisar de \1 golpes"),
+    (r"after Leftovers recovery", "(contando a recuperação do Leftovers)"),
+    (r"after Grassy Terrain recovery", "(contando a cura do Grassy Terrain)"),
+    (r"after ([A-Za-z ]+?) recovery", r"(contando a recuperação de \1)"),
+]
+
+
+def ko_pt(t):
+    for a, b in KO_PT:
+        t = re.sub(a, b, t)
+    return t
+
+
+def barra_dano(lo, hi, w=300, h=16):
+    d = Drawing(w, h + 10)
+    d.add(Rect(0, 8, w, h, fillColor=colors.HexColor("#E9EDF3"), strokeColor=colors.HexColor("#C9D2E0")))
+    x0, x1 = w * min(lo, 100) / 100, w * min(hi, 100) / 100
+    cor = "#27AE60" if hi < 100 else "#C0392B" if lo >= 100 else "#E67E22"
+    d.add(Rect(0, 8, x0, h, fillColor=colors.HexColor(cor), strokeColor=None))
+    d.add(Rect(x0, 8, max(x1 - x0, 1), h, fillColor=colors.HexColor(cor), fillOpacity=0.45, strokeColor=None))
+    d.add(String(w / 2, 12.5, f"{lo:.1f}% – {hi:.1f}% da vida", fontName=FONT_B, fontSize=8.5, textAnchor="middle"))
+    for pct in (25, 50, 75):
+        d.add(String(w * pct / 100, 0, f"{pct}%", fontName=FONT, fontSize=6, fillColor=CINZA, textAnchor="middle"))
+    return d
+
+
+def veredito(lo, hi):
+    if hi < 100:
+        return '<font color="#1E8449"><b>✔ AGUENTA</b></font>'
+    if lo >= 100:
+        return '<font color="#C0392B"><b>✘ NOCAUTE GARANTIDO</b></font>'
+    return '<font color="#D35400"><b>⚠ PODE NOCAUTEAR</b></font>'
 
 
 def tabela(cab, linhas, larg, cor=AZUL):
@@ -425,7 +466,7 @@ def gerar(time, saida):
                  str(MOVES[tid(m)]["power"] or "—"), str(MOVES[tid(m)]["accuracy"]),
                  p.get("golpes_explicacao", {}).get(m, "")] for m in p["moves"]]
         bloco.append(tabela(["Golpe", "Tipo", "Cat.", "Poder", "Prec.", "Para que serve"], gtab,
-                            [27 * mm, 16 * mm, 16 * mm, 12 * mm, 12 * mm, W - 83 * mm]))
+                            [27 * mm, 17 * mm, 17 * mm, 15 * mm, 14 * mm, W - 90 * mm]))
         for rot, chave in (("Por que esse item", "item_motivo"), ("Por que esse spread", "spread_motivo"),
                            ("Dicas de uso", "dicas")):
             if p.get(chave):
@@ -453,7 +494,7 @@ def gerar(time, saida):
                          [32 * mm, W - 62 * mm, 30 * mm])]
 
     # ---------- velocidade
-    story += [PageBreak(), P("5. Ordem de velocidade", "h1"),
+    story += [P("5. Ordem de velocidade", "h1"),
               P("Barras azuis = seu time. Barras cinza = velocidade máxima (natureza +, 32 SP) das ameaças do meta.", "pequeno")]
     linhas_v = []
     for p in pokes:
@@ -518,10 +559,25 @@ def gerar(time, saida):
                     "(Aurora Veil, boosts, clima, forma Mega...), o resultado sem ela aparece logo abaixo.", "pequeno")]
         for c in calcs:
             x = c["_res"]
-            linhas_c = [P(f"<b>{md(c.get('titulo', ''))}</b>", "p"), P(esc(x["resumo"]), "cel"),
-                        P("<b>Para o time:</b> " + esc(x["texto_para_o_time"]), "cel")]
+            lo, hi = x["porcentagem"]
+            ko = re.search(r"--\s*(.*)$", x["resumo"])
+            linhas_c = [P(f"<b>{md(c.get('titulo', ''))}</b> &nbsp; {veredito(lo, hi)}", "p"),
+                        barra_dano(lo, hi),
+                        P(f"<b>Resultado:</b> {lo}–{hi}% da vida" + (f" · {esc(ko_pt(ko.group(1)))}" if ko else ""), "cel"),
+                        P("<b>Condições:</b> " + esc("; ".join(x.get("condicoes", []))), "cel")]
+            if x.get("sem_condicoes"):
+                s0 = x["sem_condicoes"]
+                k0 = re.search(r"--\s*(.*)$", s0["resumo"])
+                linhas_c.append(P(f"<b>Sem essas condições:</b> {s0['porcentagem'][0]}–{s0['porcentagem'][1]}%"
+                                  + (f" · {esc(ko_pt(k0.group(1)))}" if k0 else "") + " " + veredito(*s0["porcentagem"]), "cel"))
+            if x.get("outra_forma_defensor"):
+                o = x["outra_forma_defensor"]
+                k1 = re.search(r"--\s*(.*)$", o["resumo"])
+                linhas_c.append(P(f"<b>Contra {esc(o['forma'])}:</b> {o['porcentagem'][0]}–{o['porcentagem'][1]}%"
+                                  + (f" · {esc(ko_pt(k1.group(1)))}" if k1 else "") + " " + veredito(*o["porcentagem"]), "cel"))
             if c.get("comentario"):
-                linhas_c.append(P(md(c["comentario"]), "cel"))
+                linhas_c.append(P("<b>O que isso quer dizer:</b> " + md(c["comentario"]), "cel"))
+            linhas_c.append(P("Linha do Showdown: " + esc(x["resumo"]), "pequeno"))
             story += [Table([[linhas_c]], colWidths=[W], style=[("BOX", (0, 0), (-1, -1), 0.4, CINZA),
                                                                ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#FAFBFD"))]),
                       Spacer(1, 5)]
