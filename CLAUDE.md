@@ -13,7 +13,7 @@ Para montar ou explicar times, siga `INSTRUCOES-DO-PROJETO.md` (as mesmas regras
 - `data/`: **gerado**, não edite à mão. Vem de `scripts/build_data.py`, que lê os arquivos do Pokémon Showdown (`data/` e `data/mods/champions/`) como texto, sem executar código.
 - `meta/uso-showdown.md`: **gerado** por `scripts/build_meta.py` a partir de smogon.com/stats (mensal).
 - `meta/meta-atual.md`, `meta/patches.md`: escritos à mão (pelo Claude), revisados todo mês.
-- `times/`: documentos dos times finalizados (um por time, formato de `docs/apresentacao-de-time.md`, índice em `times/README.md`).
+- `times/`: times finalizados: `<nome>.json` (conteúdo) e `<nome>.pdf` (gerado por `scripts/gerar_pdf_time.py`, ver `docs/pdf-do-time.md`). O PDF também vai para `/mnt/project-files` (aba Contexto do Projeto). Índice em `times/README.md`.
 - `calc/`: calculadora (`node calc/calc.js dano|spread|stats`, manual em `calc/README.md`). `calc/vendor/` é **gerado** pelo workflow `calculadora.yml` (motor @smogon/calc compilado); não edite.
 - `docs/`: regras, mecânicas, modelo de apresentação, tipos de pedido, fundamentos.
 - `.github/workflows/atualizar-dados.yml`: toda segunda-feira (e manualmente) baixa o Showdown, regenera `data/` e `meta/uso-showdown.md` e faz commit se algo mudou.

@@ -1,6 +1,6 @@
 # Times montados
 
-Cada time finalizado ganha um documento completo nesta pasta, no formato de `docs/apresentacao-de-time.md` (explicação estilo CybertronVGC). O documento só é criado depois que o time está 100% montado.
+Cada time finalizado ganha um **PDF** completo (explicação estilo CybertronVGC, com imagens, exemplos e cálculos), gerado a partir de um `.json` nesta pasta (veja `docs/pdf-do-time.md`). O PDF também fica na aba Contexto do Projeto no claude.ai. Só é criado depois que o time está 100% montado.
 
 | Time | Data | Regulação | Mega | Arquétipo | Documento |
 |---|---|---|---|---|---|

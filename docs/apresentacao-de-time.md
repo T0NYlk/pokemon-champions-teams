@@ -118,5 +118,5 @@ Lista curta do que o time faz melhor que os times comuns.
 ## Quando usar este modelo
 
 - **Durante a montagem** (propostas, ajustes, dúvidas): responda na conversa, de forma enxuta (seções 0, 1, 2 resumida, 6 e 10), sem criar documento.
-- **Quando o time estiver 100% montado** (o usuário confirmou a versão final): crie o documento `times/<nome-do-time>.md` com **todas** as seções acima, atualize `times/README.md`, faça commit e push e envie o link. Veja `INSTRUCOES-DO-PROJETO.md`, "Como trabalhar", item 4.
-- **Se o time mudar depois:** atualize o mesmo documento e adicione no fim uma seção "Histórico de mudanças" com data e motivo.
+- **Quando o time estiver 100% montado** (o usuário confirmou a versão final): gere o **PDF** do time com todas as seções acima, seguindo `docs/pdf-do-time.md` (JSON + `scripts/gerar_pdf_time.py`, salvo em `/mnt/project-files` para aparecer na aba Contexto).
+- **Se o time mudar depois:** edite o mesmo JSON, anote em `historico` e gere o PDF de novo com o mesmo nome.

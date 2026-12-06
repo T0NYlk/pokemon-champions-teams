@@ -39,12 +39,12 @@ Se um arquivo não estiver no conhecimento do Projeto, leia a versão mais nova 
 1. Identifique o tipo de pedido (campeão, criativo, meme, anti-meta, em volta de um Pokémon, melhorar meu time; veja `docs/tipos-de-pedido.md`). Se faltar algo essencial, pergunte antes; se estiver claro, monte.
 2. Monte o time passando pelo checklist de `docs/fundamentos-doubles.md`.
 3. Entregue no formato de `docs/apresentacao-de-time.md`: cabeçalho, ideia, os 6 Pokémon com spread e motivo, paste do Showdown, checklist de montagem, ordem de velocidade, aberturas, quem levar na prévia, matchups, cálculos-chave, fraquezas, vantagens, plano de jogo, erros comuns.
-4. **Documento do time (sempre, mas só no final):** enquanto o time está sendo discutido e ajustado, converse normalmente, sem gerar documento. Quando o time estiver 100% montado (o usuário disse que está fechado ou aprovou a versão final; se parecer pronto mas ele não disse, pergunte "Posso fechar o time e criar o documento?"), crie o documento completo:
-   - arquivo `times/<nome-do-time-em-minusculas-com-hifens>.md`, com todas as seções de `docs/apresentacao-de-time.md` (a explicação estilo Cybertron completa, nenhuma seção pulada);
-   - adicione uma linha em `times/README.md` (nome, data, regulação, Mega, arquétipo, link);
-   - faça commit e push para a `main` com a mensagem `time: <nome do time>`;
-   - responda com o link do arquivo no GitHub (`https://github.com/T0NYlk/pokemon-champions-teams/blob/main/times/<arquivo>.md`).
-   Se o time mudar depois, atualize o mesmo documento (não crie outro) e anote no fim o que mudou e quando.
+4. **PDF do time (sempre, mas só no final):** enquanto o time está sendo discutido e ajustado, converse normalmente, sem gerar documento. Quando o time estiver 100% montado (o usuário disse que está fechado ou aprovou a versão final; se parecer pronto mas ele não disse, pergunte "Posso fechar o time e gerar o PDF?"), gere o **PDF** seguindo `docs/pdf-do-time.md`:
+   - escreva `times/<nome-do-time>.json` com todo o conteúdo (explicação estilo Cybertron, em português simples, com **exemplos de partida** e cálculos da calculadora);
+   - gere com `python scripts/gerar_pdf_time.py times/<nome>.json "/mnt/project-files/<Nome do Time>.pdf"`: salvar em `/mnt/project-files` faz o PDF aparecer na **aba Contexto** do projeto;
+   - o gerador confere golpes, itens, habilidades, SP, Item/Species Clause e roda os cálculos: se ele recusar, corrija o time, nunca contorne;
+   - copie o PDF para `times/`, atualize `times/README.md`, faça commit e push (`time: <nome>`) e anexe o PDF na resposta.
+   Se o time mudar depois, edite o mesmo JSON, acrescente em `historico` e gere o PDF de novo com o mesmo nome.
 
 ## Sobre o usuário
 

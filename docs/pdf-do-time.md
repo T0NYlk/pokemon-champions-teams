@@ -1,0 +1,64 @@
+# PDF do time
+
+Todo time finalizado vira um **PDF** bem explicado, com sprites, tipos coloridos, barras de atributos, gráfico de velocidade, tabelas, exemplos de partida e cálculos com veredito. O PDF é gerado por `scripts/gerar_pdf_time.py` a partir de um arquivo JSON com o conteúdo do time.
+
+## Passo a passo (quando o time estiver 100% montado)
+
+1. Escreva `times/<nome-do-time>.json` no formato abaixo (exemplo completo: `scripts/exemplos/time-exemplo.json`).
+2. Gere o PDF direto na pasta do projeto, para ele aparecer na aba **Contexto**:
+   ```
+   pip install -q reportlab
+   git pull
+   python scripts/gerar_pdf_time.py times/<nome-do-time>.json "/mnt/project-files/<Nome do Time>.pdf"
+   cp "/mnt/project-files/<Nome do Time>.pdf" times/<nome-do-time>.pdf
+   ```
+3. Se o gerador recusar (golpe que o Pokémon não aprende, item repetido, SP inválido, cálculo inválido), **corrija o time** e gere de novo. Nunca contorne a validação.
+4. Atualize `times/README.md`, faça commit (`time: <nome>`) com o `.json` e o `.pdf` e dê push.
+5. Na resposta, anexe o PDF (em `post_message`, use `attached_outputs` com `kind: "file"` e o caminho em `/mnt/project-files`) e diga que ele está na aba Contexto.
+6. Se o time mudar depois, edite o mesmo JSON, acrescente uma linha em `historico` e gere o PDF de novo **com o mesmo nome** (substitui o antigo).
+
+## O que escrever (qualidade)
+
+O PDF é para alguém ler e entender o time **sem ter visto a conversa**. Então:
+- Português simples e direto. Explique termos na primeira vez (ex.: "Fake Out (golpe com prioridade que impede o alvo de agir no turno 1)").
+- Cada campo de texto responde "o quê" e "por quê". Nada de "bom golpe": diga contra quem e quando usar.
+- **Exemplos são obrigatórios:** pelo menos 2 em `exemplos`, cada um com uma situação real (o que o adversário trouxe), 2 a 4 turnos explicados e uma lição.
+- Todos os números de dano vêm de `calculos`, que o gerador roda na calculadora. Em cada cálculo, escreva o `comentario` explicando em uma frase o que o número significa para o jogo.
+- Spreads justificados com as metas do otimizador (`node calc/calc.js spread`).
+
+## Formato do JSON
+
+| Campo | Obrigatório | Conteúdo |
+|---|---|---|
+| `nome` | sim | Nome do time |
+| `tipo` | sim | Campeão / Criativo / Meme / Anti-meta... |
+| `arquetipo`, `dificuldade` | sim | Ex.: "Commander + Aurora Veil", "Média" |
+| `resumo_rapido` | sim | O plano em uma frase |
+| `ideia` | sim | Lista de parágrafos: o plano e por que funciona no meta |
+| `como_nasceu`, `como_vence` | sim | Parágrafos |
+| `pokemon` | sim | 6 objetos (abaixo) |
+| `montagem` | sim | `[{pokemon, passos, custo}]`: o que fazer no jogo e custo em VP |
+| `velocidade_referencias` | sim | Nomes das ameaças para o gráfico de velocidade |
+| `velocidade_texto` | não | Comentário sobre a ordem de velocidade |
+| `aberturas` | sim | `[{dupla, banco, turno1, turno2, quando}]`, mínimo 3 |
+| `exemplos` | sim | `[{titulo, situacao, turnos: [...], licao}]`, mínimo 2 |
+| `previa` | sim | `[{adversario, leve, abertura}]` |
+| `matchups` | sim | `[{ameaca, perigo, como}]`, as ~6–8 maiores ameaças |
+| `calculos` | sim | `[{titulo, entrada: <JSON do comando dano>, comentario}]`, 5–10 cálculos |
+| `fraquezas_estrategicas` | sim | O que derrota o plano de jogo |
+| `vantagens`, `erros_comuns`, `ajustes` | sim | Listas |
+| `plano` | sim | `{inicio, meio, fim}` |
+| `historico` | não | Lista de mudanças com data |
+
+Cada Pokémon:
+
+```json
+{"species": "Ninetales-Alola", "item": "Light Clay", "ability": "Snow Warning", "nature": "Timid",
+ "sp": "32/0/0/8/0/26", "moves": ["Aurora Veil", "Blizzard", "Moonblast", "Protect"],
+ "funcao": "...", "golpes_explicacao": {"Aurora Veil": "...", "Blizzard": "...", "Moonblast": "...", "Protect": "..."},
+ "item_motivo": "...", "spread_motivo": "...", "dicas": "..."}
+```
+
+Pokémon que Mega Evolui: use a forma normal em `species` e a Mega Stone em `item`. O PDF mostra os atributos da Mega sozinho.
+
+Texto aceita `**negrito**` e `*itálico*`.
