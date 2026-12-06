@@ -4,7 +4,12 @@ on:
   push:
     branches: [main]
     paths: ["scripts/gerar_pdf_time.py", "scripts/exemplos/**", ".github/workflows/pdf-teste.yml", "calc/calc.js"]
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      arquivo:
+        description: "JSON do time para gerar (padrão: exemplo)"
+        required: false
+        default: "scripts/exemplos/time-exemplo.json"
 
 jobs:
   pdf:
@@ -19,7 +24,7 @@ jobs:
           node-version: "22"
       - run: pip install reportlab
       - name: Gerar o PDF do time de exemplo
-        run: python scripts/gerar_pdf_time.py scripts/exemplos/time-exemplo.json "$RUNNER_TEMP/time-exemplo.pdf"
+        run: python scripts/gerar_pdf_time.py "${{ github.event.inputs.arquivo || 'scripts/exemplos/time-exemplo.json' }}" "$RUNNER_TEMP/time-exemplo.pdf"
       - name: Time inválido tem de ser recusado
         run: |
           if python scripts/gerar_pdf_time.py scripts/exemplos/time-invalido.json "$RUNNER_TEMP/x.pdf" > out.txt; then
