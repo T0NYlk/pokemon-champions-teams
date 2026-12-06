@@ -361,11 +361,14 @@ def ko_pt(t):
     return t
 
 
-def barra_dano(lo, hi, w=300, h=16):
+def barra_dano(lo, hi, w=300, h=16, lado="defesa"):
     d = Drawing(w, h + 10)
     d.add(Rect(0, 8, w, h, fillColor=colors.HexColor("#E9EDF3"), strokeColor=colors.HexColor("#C9D2E0")))
     x0, x1 = w * min(lo, 100) / 100, w * min(hi, 100) / 100
-    cor = "#27AE60" if hi < 100 else "#C0392B" if lo >= 100 else "#E67E22"
+    if lado == "ataque":
+        cor = "#27AE60" if lo >= 100 else "#E67E22" if hi >= 100 else "#8E99A8"
+    else:
+        cor = "#27AE60" if hi < 100 else "#C0392B" if lo >= 100 else "#E67E22"
     d.add(Rect(0, 8, x0, h, fillColor=colors.HexColor(cor), strokeColor=None))
     d.add(Rect(x0, 8, max(x1 - x0, 1), h, fillColor=colors.HexColor(cor), fillOpacity=0.45, strokeColor=None))
     d.add(String(w / 2, 12.5, f"{lo:.1f}% – {hi:.1f}% da vida", fontName=FONT_B, fontSize=8.5, textAnchor="middle"))
@@ -374,12 +377,30 @@ def barra_dano(lo, hi, w=300, h=16):
     return d
 
 
-def veredito(lo, hi):
+def veredito(lo, hi, lado="defesa"):
+    """lado="defesa": o defensor é do seu time (verde = aguenta).
+    lado="ataque": o atacante é do seu time (verde = nocauteia)."""
+    verde, laranja, vermelho, cinza = "#1E8449", "#D35400", "#C0392B", "#5B6472"
+    if lado == "ataque":
+        if lo >= 100:
+            return f'<font color="{verde}"><b>✔ NOCAUTEIA SEMPRE</b></font>'
+        if hi >= 100:
+            return f'<font color="{laranja}"><b>⚠ PODE NOCAUTEAR</b></font>'
+        return f'<font color="{cinza}"><b>✘ NÃO NOCAUTEIA DE UMA VEZ</b></font>'
     if hi < 100:
-        return '<font color="#1E8449"><b>✔ AGUENTA</b></font>'
+        return f'<font color="{verde}"><b>✔ AGUENTA</b></font>'
     if lo >= 100:
-        return '<font color="#C0392B"><b>✘ NOCAUTE GARANTIDO</b></font>'
-    return '<font color="#D35400"><b>⚠ PODE NOCAUTEAR</b></font>'
+        return f'<font color="{vermelho}"><b>✘ CAI DE UMA VEZ</b></font>'
+    return f'<font color="{laranja}"><b>⚠ PODE CAIR</b></font>'
+
+
+def lado_do_calc(entrada, nomes_time):
+    a = tid(entrada["atacante"]["species"])
+    d = tid(entrada["defensor"]["species"])
+    em_time = lambda x: any(x == n or x.startswith(n) for n in nomes_time)
+    if em_time(a) and not em_time(d):
+        return "ataque"
+    return "defesa"
 
 
 def tabela(cab, linhas, larg, cor=AZUL):
@@ -557,24 +578,26 @@ def gerar(time, saida):
         story += [PageBreak(), P("10. Cálculos de dano (calculadora, modo Champions)", "h1"),
                   P("Todos rodados agora pela calculadora do projeto. Quando um número depende de alguma condição "
                     "(Aurora Veil, boosts, clima, forma Mega...), o resultado sem ela aparece logo abaixo.", "pequeno")]
+        nomes_time = {tid(p["species"]) for p in pokes} | {tid(p["_rec"]["name"]) for p in pokes}
         for c in calcs:
             x = c["_res"]
+            lado = lado_do_calc(c["entrada"], nomes_time)
             lo, hi = x["porcentagem"]
             ko = re.search(r"--\s*(.*)$", x["resumo"])
-            linhas_c = [P(f"<b>{md(c.get('titulo', ''))}</b> &nbsp; {veredito(lo, hi)}", "p"),
-                        barra_dano(lo, hi),
+            linhas_c = [P(f"<b>{md(c.get('titulo', ''))}</b> &nbsp; {veredito(lo, hi, lado)}", "p"),
+                        barra_dano(lo, hi, lado=lado),
                         P(f"<b>Resultado:</b> {lo}–{hi}% da vida" + (f" · {esc(ko_pt(ko.group(1)))}" if ko else ""), "cel"),
                         P("<b>Condições:</b> " + esc("; ".join(x.get("condicoes", []))), "cel")]
             if x.get("sem_condicoes"):
                 s0 = x["sem_condicoes"]
                 k0 = re.search(r"--\s*(.*)$", s0["resumo"])
                 linhas_c.append(P(f"<b>Sem essas condições:</b> {s0['porcentagem'][0]}–{s0['porcentagem'][1]}%"
-                                  + (f" · {esc(ko_pt(k0.group(1)))}" if k0 else "") + " " + veredito(*s0["porcentagem"]), "cel"))
+                                  + (f" · {esc(ko_pt(k0.group(1)))}" if k0 else "") + " " + veredito(*s0["porcentagem"], lado), "cel"))
             if x.get("outra_forma_defensor"):
                 o = x["outra_forma_defensor"]
                 k1 = re.search(r"--\s*(.*)$", o["resumo"])
                 linhas_c.append(P(f"<b>Contra {esc(o['forma'])}:</b> {o['porcentagem'][0]}–{o['porcentagem'][1]}%"
-                                  + (f" · {esc(ko_pt(k1.group(1)))}" if k1 else "") + " " + veredito(*o["porcentagem"]), "cel"))
+                                  + (f" · {esc(ko_pt(k1.group(1)))}" if k1 else "") + " " + veredito(*o["porcentagem"], lado), "cel"))
             if c.get("comentario"):
                 linhas_c.append(P("<b>O que isso quer dizer:</b> " + md(c["comentario"]), "cel"))
             linhas_c.append(P("Linha do Showdown: " + esc(x["resumo"]), "pequeno"))
