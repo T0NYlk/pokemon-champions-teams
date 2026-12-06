@@ -29,7 +29,14 @@ jobs:
           for t in "NÃO aprende Knock Off" "NÃO aprende U-turn" "NÃO aprende Nasty Plot" "Amoonguss" "Item Clause" "SP acima de 32"; do
             grep -q "$t" out.txt || { echo "faltou detectar: $t"; exit 1; }
           done
+      - name: Páginas em imagem (para revisão)
+        run: |
+          sudo apt-get install -y -q poppler-utils > /dev/null
+          mkdir -p "$RUNNER_TEMP/paginas"
+          pdftoppm -r 55 -png "$RUNNER_TEMP/time-exemplo.pdf" "$RUNNER_TEMP/paginas/p"
       - uses: actions/upload-artifact@v4
         with:
           name: pdf-exemplo
-          path: ${{ runner.temp }}/time-exemplo.pdf
+          path: |
+            ${{ runner.temp }}/time-exemplo.pdf
+            ${{ runner.temp }}/paginas/
