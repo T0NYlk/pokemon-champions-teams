@@ -4,3 +4,4 @@ Cada time finalizado ganha um documento completo nesta pasta, no formato de `doc
 
 | Time | Data | Regulação | Mega | Arquétipo | Documento |
 |---|---|---|---|---|---|
+| Comando na Neve | 2026-12-05 | M-D | Tatsugiri (alternativa: Heatran) | Commander + Aurora Veil com Fake Out | [comando-na-neve.md](comando-na-neve.md) |
