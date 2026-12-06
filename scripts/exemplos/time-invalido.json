@@ -1,0 +1,14 @@
+{
+  "nome": "Time inválido (teste)",
+  "ideia": "Este time existe só para testar que o gerador recusa erros.",
+  "pokemon": [
+    {"species": "Incineroar", "item": "Sitrus Berry", "ability": "Intimidate", "nature": "Careful", "sp": "32/0/2/0/32/0",
+     "moves": ["Fake Out", "Knock Off", "U-turn", "Parting Shot"]},
+    {"species": "Garchomp", "item": "Sitrus Berry", "ability": "Rough Skin", "nature": "Jolly", "sp": "2/32/0/0/0/33",
+     "moves": ["Earthquake", "Dragon Claw", "Nasty Plot", "Protect"]},
+    {"species": "Amoonguss", "item": "Rocky Helmet", "ability": "Regenerator", "nature": "Bold", "sp": "32/0/32/0/2/0",
+     "moves": ["Spore", "Rage Powder", "Pollen Puff", "Protect"]},
+    {"species": "Gholdengo", "item": "Life Orb", "ability": "Good as Gold", "nature": "Modest", "sp": "2/0/0/32/0/32",
+     "moves": ["Make It Rain", "Shadow Ball", "Nasty Plot", "Protect"]}
+  ]
+}

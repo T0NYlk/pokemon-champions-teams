@@ -1,0 +1,35 @@
+name: Teste do PDF de time
+
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/gerar_pdf_time.py", "scripts/exemplos/**", ".github/workflows/pdf-teste.yml", "calc/calc.js"]
+  workflow_dispatch: {}
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - run: pip install reportlab
+      - name: Gerar o PDF do time de exemplo
+        run: python scripts/gerar_pdf_time.py scripts/exemplos/time-exemplo.json "$RUNNER_TEMP/time-exemplo.pdf"
+      - name: Time inválido tem de ser recusado
+        run: |
+          if python scripts/gerar_pdf_time.py scripts/exemplos/time-invalido.json "$RUNNER_TEMP/x.pdf" > out.txt; then
+            echo "ERRO: o time inválido foi aceito"; exit 1
+          fi
+          cat out.txt
+          for t in "NÃO aprende Knock Off" "NÃO aprende U-turn" "NÃO aprende Nasty Plot" "Amoonguss" "Item Clause" "SP acima de 32"; do
+            grep -q "$t" out.txt || { echo "faltou detectar: $t"; exit 1; }
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pdf-exemplo
+          path: ${{ runner.temp }}/time-exemplo.pdf
