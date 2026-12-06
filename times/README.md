@@ -4,4 +4,4 @@ Cada time finalizado ganha um **PDF** completo (explicação estilo CybertronVGC
 
 | Time | Data | Regulação | Mega | Arquétipo | Documento |
 |---|---|---|---|---|---|
-| Comando na Neve | 2026-12-05 | M-D | Tatsugiri (alternativa: Heatran) | Commander + Aurora Veil com Fake Out | [comando-na-neve.md](comando-na-neve.md) |
+| Comando na Neve | 2026-12-05 | M-D | Tatsugiri (alternativa: Heatran) | Commander + Aurora Veil com Fake Out | [comando-na-neve.md](comando-na-neve.md) · [PDF](comando-na-neve.pdf) |

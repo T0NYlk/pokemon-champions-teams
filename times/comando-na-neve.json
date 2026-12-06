@@ -1,0 +1,621 @@
+{
+ "nome": "Comando na Neve",
+ "tipo": "Criativo",
+ "arquetipo": "Commander (Dondozo + Tatsugiri) com Aurora Veil e Fake Out",
+ "dificuldade": "Média",
+ "resumo_rapido": "Ligue a neve e o Aurora Veil, use o Fake Out para ganhar tempo, ative o Commander para o Dondozo ficar com +2 em tudo e, quando ele cair, Mega Evolua o Tatsugiri para fechar o jogo.",
+ "ideia": [
+  "O coração do time é o **Commander**: quando o Tatsugiri entra ao lado do Dondozo, ele pula para dentro da boca do peixe e o Dondozo ganha **+2 em todos os atributos**. O Tatsugiri fica protegido lá dentro (não pode ser atingido, mas também não age nem troca).",
+  "O plano tem três buracos conhecidos: **Haze e Perish Song** (desfazem o +2), golpes fortes de Grama e Elétrico (o Dondozo é fraco a eles) e o **Regidrago**, que mata o Heatran. O resto do time existe para tapar esses buracos e para dar controle antes de o Commander ligar.",
+  "Reg M-D (02/12/2026 a 03/03/2027). Os números de uso do Pikalytics são de 05/12/2026, com só três dias de formato, então tudo pode mudar com a primeira tier list (prevista para 09/12)."
+ ],
+ "como_nasceu": "Partimos do núcleo pedido: Dondozo, Tatsugiri, Ninetales-Alola e Heatran. A Ninetales-Alola liga a neve (Snow Warning) e o Aurora Veil de 8 turnos com Light Clay. O Heatran dá dano especial, mas é fraco a Terra (4x) e Água (2x), e o Dondozo é Água; por isso entrou o **Rillaboom** (resiste a Terra, Água, Grama e Elétrico, e tem Fake Out). O sexto é o **Whimsicott**, que usa Taunt com prioridade (Prankster) contra Haze, Perish Song e Trick Room. Tailwind só ficou porque o time é lento; se preferir, troque por Helping Hand.",
+ "como_vence": "Turno 1: Aurora Veil e Fake Out. Depois: traga Dondozo e Tatsugiri juntos para o Commander ligar, e ataque com Order Up e Wave Crash atrás do Veil. Quando o Dondozo cair, o Tatsugiri fica livre, Mega Evolui (Special Order: +1 de Atq. Esp.) e usa Draco Meteor. O adversário tem dificuldade de matar o Tatsugiri (não pode ser atingido dentro do Dondozo) e o Dondozo +2 sem Haze, Perish Song, Grama ou Elétrico forte.",
+ "pokemon": [
+  {
+   "species": "Dondozo",
+   "item": "Leftovers",
+   "ability": "Oblivious",
+   "nature": "Adamant",
+   "sp": "32/32/0/0/0/2",
+   "moves": [
+    "Order Up",
+    "Wave Crash",
+    "Earthquake",
+    "Protect"
+   ],
+   "funcao": "O tanque e o atacante principal. Com o Commander ele fica com +2 em tudo (Velocidade 57 vira 114).",
+   "golpes_explicacao": {
+    "Order Up": "Golpe de Dragão (superefetivo no Regidrago). Com o Tatsugiri Droopy dentro, ainda dá +1 de Defesa. Não dá boost se o Tatsugiri já desmaiou.",
+    "Wave Crash": "Água 120, com 33% de recuo que o Leftovers ajuda a pagar. É o golpe principal contra quase todo o resto.",
+    "Earthquake": "Terra 100: mata Heatran adversário e machuca Aço. **Acerta o seu aliado**: nunca use com o seu Heatran ao lado (4x de Terra). O Tatsugiri dentro dele não é atingido.",
+    "Protect": "Protege no turno 1 do Commander e evita Fake Out."
+   },
+   "item_motivo": "O Leftovers cura 1/16 por turno e paga o recuo do Wave Crash. Alternativas: Sitrus Berry ou Chople Berry.",
+   "spread_motivo": "32 PV e 32 Atq. Testei trocar Atq por Def. Esp. (32/20/0/0/12/2): o Dondozo não aguenta mais Thunderbolts do Regieleki, mas o Wave Crash no Gholdengo cai de 69% para 25% de chance de matar e o 2HKO no Primarina cai de 85% para 18%.",
+   "dicas": "O Oblivious faz ele ignorar Intimidate e Taunt. Haze zera o +2: contra Primarina, Milotic e Froslass (que têm Haze ou Perish Song), deixe o Dondozo em casa ou use o Taunt do Whimsicott primeiro."
+  },
+  {
+   "species": "Tatsugiri-Droopy",
+   "item": "Tatsugirinite",
+   "ability": "Commander",
+   "nature": "Timid",
+   "sp": "8/0/0/32/0/26",
+   "moves": [
+    "Draco Meteor",
+    "Muddy Water",
+    "Icy Wind",
+    "Protect"
+   ],
+   "funcao": "Ativa o Commander e, depois que o Dondozo cai, vira a Mega e fecha o jogo.",
+   "golpes_explicacao": {
+    "Draco Meteor": "Dragão 130 (90% de precisão, baixa o AtqEsp em 2). O dano de fim de jogo: com o +1 da Special Order, mata Regidrago, Garchomp e Mega Salamence de um golpe.",
+    "Muddy Water": "Água em área (85% de precisão). Se não gostar da imprecisão, troque por Dragon Pulse (100%).",
+    "Icy Wind": "Baixa a Velocidade dos dois adversários. Útil quando ele está fora do Commander.",
+    "Protect": "Proteção básica."
+   },
+   "item_motivo": "A Tatsugirinite não faz nada enquanto ele está dentro do Dondozo, mas permite a Mega no fim do jogo. A Mega **não tem Commander**.",
+   "spread_motivo": "26 SP em Velocidade deixam a Mega com 151, passando Rillaboom e Archaludon (150) e o Regidrago (145). Os 8 PV fazem a **Mega** aguentar o Close Combat do Sneasler (82–97%); o Tatsugiri normal não aguenta (112–133%).",
+   "dicas": "Nunca Mega Evolua antes do Dondozo cair. Fora do Commander ele morre de qualquer golpe de Dragão. A forma Droopy dá +1 de Defesa no Order Up; Curly dá +1 de Ataque e Stretchy +1 de Velocidade (trocar de forma não custa nada)."
+  },
+  {
+   "species": "Ninetales-Alola",
+   "item": "Light Clay",
+   "ability": "Snow Warning",
+   "nature": "Timid",
+   "sp": "32/0/0/8/0/26",
+   "moves": [
+    "Aurora Veil",
+    "Blizzard",
+    "Moonblast",
+    "Protect"
+   ],
+   "funcao": "Liga a neve e o Aurora Veil (8 turnos com Light Clay). É o suporte do Commander.",
+   "golpes_explicacao": {
+    "Aurora Veil": "Reduz o dano que o seu time leva por 8 turnos. **Só funciona na neve.**",
+    "Blizzard": "Gelo 110, em área. Na neve **não erra** (fora dela tem 70% de precisão). Mata Garchomp e Mega Salamence de um golpe.",
+    "Moonblast": "Fada 95 (100% de precisão): para Dragões como o Regidrago (53–63%).",
+    "Protect": "Evita Fake Out e dá tempo para o Veil."
+   },
+   "item_motivo": "Light Clay dá 8 turnos de Veil em vez de 5. Alternativa: Focus Sash.",
+   "spread_motivo": "32 PV e 26 em Velocidade (170): passa Garchomp (169) e Mega Charizard Y (167). Com a neve ela aguenta o Heat Wave do Heatran (74–88%) e o Dire Claw do Sneasler (71–84%).",
+   "dicas": "**A neve é o que protege a Ninetales** (o Gelo ganha 1,5x de Defesa na neve). Se sol ou chuva trocarem o clima, o Veil falha e ela volta a cair de um golpe (Dire Claw 107–127%; Heat Wave do Mega Charizard Y 128–151%). Ela é imune a Dragão."
+  },
+  {
+   "species": "Heatran",
+   "item": "Heatranite",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "sp": "16/0/0/32/0/18",
+   "moves": [
+    "Heat Wave",
+    "Earth Power",
+    "Flash Cannon",
+    "Protect"
+   ],
+   "funcao": "O atacante especial do time. É imune a Fogo (Flash Fire).",
+   "golpes_explicacao": {
+    "Heat Wave": "Fogo 95 (90%), em área: derruba Rillaboom, Whimsicott e Kingambit.",
+    "Earth Power": "Terra 90 em um alvo (não acerta o aliado). Mata Heatran e Regieleki de um golpe.",
+    "Flash Cannon": "Aço 80 (100%): para Fadas, como o Mega Floette (60–71%, ou 74–87% se o seu Heatran estiver Mega).",
+    "Protect": "Proteção básica."
+   },
+   "item_motivo": "A Heatranite permite a Mega (AtqEsp de 200 para 249, mas Velocidade de 115 para 105). Só uma Mega por batalha: normalmente a Mega é do Tatsugiri.",
+   "spread_motivo": "Velocidade 115 passa Incineroar e Primarina sem natureza de Velocidade (112) e Kingambit (112), mas **não** os que têm natureza de Velocidade (123). Aguenta o Hyper Voice do Primarina com Life Orb (83–100%).",
+   "dicas": "O Earthquake do Garchomp com Life Orb tem 75% de chance de matá-lo no Grassy Terrain (e é OHKO sem o terreno). **O Regidrago mata o Heatran com Earth Power (150–176% com Choice Specs)**: não abra com o Heatran contra ele."
+  },
+  {
+   "species": "Rillaboom",
+   "item": "Assault Vest",
+   "ability": "Grassy Surge",
+   "nature": "Adamant",
+   "sp": "32/20/0/0/14/0",
+   "moves": [
+    "Fake Out",
+    "Grassy Glide",
+    "High Horsepower",
+    "U-turn"
+   ],
+   "funcao": "Controla o turno 1 com Fake Out, ativa o Grassy Terrain e traz o Tatsugiri com segurança.",
+   "golpes_explicacao": {
+    "Fake Out": "Prioridade que impede o alvo de agir no 1º turno em campo: use na maior ameaça ou em quem vai atacar o seu suporte.",
+    "Grassy Glide": "Prioridade no Grassy Terrain: tira 62–75% de um Primarina.",
+    "High Horsepower": "Terra 95: mata Heatran (103–123%) e Regieleki (119–140%) de um golpe.",
+    "U-turn": "Ataca e troca. Como o Rillaboom é lento, serve para trazer o Tatsugiri."
+   },
+   "item_motivo": "Assault Vest dá 1,5x de Defesa Especial. Todos os golpes dele são de dano, então não atrapalha.",
+   "spread_motivo": "32 PV, 20 Atq e 14 Def. Esp.: o Heat Wave do Mega Charizard Y no sol tem só 19% de chance de matá-lo (com 32/32/0/0/2/0 eram 87,5%).",
+   "dicas": "Fraco a Incineroar (Flare Blitz mata, 108–129%), Mega Charizard Y e Gelo."
+  },
+  {
+   "species": "Whimsicott",
+   "item": "Focus Sash",
+   "ability": "Prankster",
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "moves": [
+    "Tailwind",
+    "Encore",
+    "Taunt",
+    "Moonblast"
+   ],
+   "funcao": "O plano B: Taunt (com prioridade) em quem tem Haze, Perish Song ou Trick Room.",
+   "golpes_explicacao": {
+    "Tailwind": "Dobra a Velocidade do time por 4 turnos; só quando a velocidade decidir o jogo.",
+    "Encore": "Prende o adversário no último golpe (ótimo contra Protect e golpes de status).",
+    "Taunt": "Impede golpes de status por 3 turnos. Prankster passa na frente, mas não funciona em Sombrios nem contra Armor Tail do Farigiraf.",
+    "Moonblast": "Fada 95: 62–74% no Regidrago e 72–85% no Garchomp."
+   },
+   "item_motivo": "Focus Sash garante que ele sobreviva a um golpe com a vida cheia.",
+   "spread_motivo": "Velocidade máxima (184) para o Taunt e o Tailwind saírem primeiro; AtqEsp no resto.",
+   "dicas": "Imune a Dragão. Morre fácil a Fogo e Aço: só use o Tailwind se for necessário."
+  }
+ ],
+ "montagem": [
+  {
+   "pokemon": "Dondozo",
+   "passos": "Habilidade Oblivious, natureza Adamant, 32 SP em PV e 32 em Atq, 2 em Vel. Leftovers.",
+   "custo": "cerca de 330 VP em SP + 500 VP se precisar mudar a natureza"
+  },
+  {
+   "pokemon": "Tatsugiri",
+   "passos": "Forma Droopy, natureza Timid. Comprar a Tatsugirinite.",
+   "custo": "cerca de 2.000 VP (pedra) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Ninetales-Alola",
+   "passos": "Trocar para a habilidade oculta Snow Warning, natureza Timid, ensinar Aurora Veil. Comprar Light Clay.",
+   "custo": "cerca de 500 VP (habilidade) + 250 VP (golpe) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Heatran",
+   "passos": "Natureza Modest. Comprar a Heatranite.",
+   "custo": "cerca de 2.000 VP (pedra) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Rillaboom",
+   "passos": "Trocar para a habilidade oculta Grassy Surge, natureza Adamant. Comprar Assault Vest.",
+   "custo": "cerca de 500 VP (habilidade) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Whimsicott",
+   "passos": "Natureza Timid, ensinar Taunt se faltar. Comprar Focus Sash.",
+   "custo": "cerca de 330 VP em SP + 250 VP por golpe trocado"
+  }
+ ],
+ "velocidade_referencias": [
+  "Sneasler",
+  "Garchomp",
+  "Incineroar",
+  "Rillaboom",
+  "Regieleki",
+  "Regidrago"
+ ],
+ "velocidade_texto": "Velocidades do time: Whimsicott 184, Ninetales 170, Mega Tatsugiri 151, Tatsugiri 140, Heatran 115, Rillaboom 105 e Dondozo 57 (114 com o Commander). No Tailwind: Whimsicott 368, Ninetales 340, Mega Tatsugiri 302, Heatran 230, Dondozo 228. O Regieleki (277) passa todo mundo, e o Sneasler e o Mega Salamence (189) passam todos menos o Whimsicott com Tailwind.",
+ "aberturas": [
+  {
+   "dupla": "**Ninetales + Rillaboom** (principal)",
+   "banco": "Dondozo, Tatsugiri",
+   "turno1": "Aurora Veil na Ninetales e Fake Out na maior ameaça.",
+   "turno2": "U-turn traz o Tatsugiri; depois troque a Ninetales pelo Dondozo.",
+   "quando": "Quase sempre, em especial contra times ofensivos e Tailwind."
+  },
+  {
+   "dupla": "**Dondozo + Tatsugiri**",
+   "banco": "Ninetales, Rillaboom",
+   "turno1": "O Commander liga sozinho; o Dondozo usa Protect.",
+   "turno2": "Order Up ou Wave Crash com +2.",
+   "quando": "Contra times sem Haze, Perish Song, Elétrico ou Grama fortes."
+  },
+  {
+   "dupla": "**Whimsicott + Heatran**",
+   "banco": "Dondozo, Tatsugiri ou Rillaboom",
+   "turno1": "Taunt em quem tem Haze, Perish Song ou Trick Room, e Heat Wave.",
+   "turno2": "Tailwind se a velocidade decidir; ou traga o Commander.",
+   "quando": "Contra Primarina, Milotic, Froslass e Trick Room."
+  },
+  {
+   "dupla": "**Ninetales + Whimsicott**",
+   "banco": "Dondozo, Tatsugiri",
+   "turno1": "Aurora Veil e Taunt ou Encore.",
+   "turno2": "Traga o Dondozo e o Tatsugiri.",
+   "quando": "Contra Regidrago: os dois são imunes aos golpes de Dragão dele."
+  }
+ ],
+ "exemplos": [
+  {
+   "titulo": "Contra Sneasler + Rillaboom (o par mais comum)",
+   "situacao": "Você abre com Ninetales + Rillaboom; o adversário abre com Sneasler + Rillaboom, com Dondozo e Tatsugiri no seu banco.",
+   "turnos": [
+    "Turno 1: Rillaboom usa **Fake Out no Sneasler** (ele é quem mais ameaça o seu time) e a Ninetales usa Aurora Veil. O Fake Out do Rillaboom adversário pode sair antes do seu e fazer a Ninetales perder o turno; se você desconfiar disso, dê Protect na Ninetales e use o Veil no turno 2.",
+    "Turno 2: com a neve e o Veil no campo, a Ninetales aguenta bem o Dire Claw do Sneasler (47–56% com Veil). Rillaboom usa U-turn e traz o Tatsugiri; a Ninetales usa Blizzard em área.",
+    "Turno 3: troque a Ninetales pelo Dondozo. O Commander liga e o Dondozo fica +2 atrás do Veil (restam 6 turnos)."
+   ],
+   "licao": "A neve já protege a Ninetales; o Veil deixa ela ainda mais segura. O Fake Out vai no Sneasler no turno em que o Veil sobe."
+  },
+  {
+   "titulo": "Contra Regidrago + Incineroar: a Mega Tatsugiri fecha",
+   "situacao": "O adversário abre com Regidrago (Choice Specs) e Incineroar. Você abre com Dondozo + Tatsugiri; o Veil já está no campo.",
+   "turnos": [
+    "Turno 1: o Dondozo usa **Order Up** no Regidrago (Dragão, superefetivo: 93–110%, 56% de chance de derrubar). O Regidrago é mais rápido e usa Draco Meteor antes: o Dondozo leva 63–75% e sobrevive. O Intimidate do Incineroar não afeta o Dondozo (Oblivious).",
+    "Turno 2: se o Regidrago ainda estiver de pé, outro Order Up termina. Se o Dondozo cair (por exemplo, por Draco Meteor e Flare Blitz juntos), o **Tatsugiri fica livre**.",
+    "Turno 3: o Tatsugiri **Mega Evolui** (Special Order: +1 de Atq. Esp.) e usa Draco Meteor (mata Regidrago, Garchomp e Mega Salamence de um golpe). Ele é mais rápido que o Regidrago (151 contra 145)."
+   ],
+   "licao": "Contra Regidrago o Order Up é melhor que o Wave Crash (93–110% contra 52–62%). Não abra com o Heatran: o Earth Power dele mata o Heatran de um golpe."
+  },
+  {
+   "titulo": "Contra Primarina (Haze e Perish Song)",
+   "situacao": "O adversário tem Primarina e Gholdengo. Você abre com Whimsicott + Heatran e deixa o Dondozo em casa.",
+   "turnos": [
+    "Turno 1: Whimsicott usa **Taunt** no Primarina (Prankster passa na frente): sem Haze e sem Perish Song. O Heatran usa Flash Cannon ou Protect (Flash Cannon só tira 36–42% do Primarina).",
+    "Turno 2: o Rillaboom entra no lugar do Heatran (se o Gholdengo for um risco) e o Grassy Glide tira 62–75% do Primarina.",
+    "Turno 3: o Whimsicott usa Moonblast ou Tailwind, e o Primarina cai."
+   ],
+   "licao": "Quando o adversário tiver Haze ou Perish Song, o Taunt do Whimsicott vem antes de tudo e o Dondozo fica no banco."
+  }
+ ],
+ "previa": [
+  {
+   "adversario": "Ofensivo padrão",
+   "leve": "Ninetales, Rillaboom, Dondozo, Tatsugiri",
+   "abertura": "Ninetales + Rillaboom"
+  },
+  {
+   "adversario": "Trick Room",
+   "leve": "Whimsicott, Heatran, Rillaboom, Ninetales",
+   "abertura": "Whimsicott + Heatran"
+  },
+  {
+   "adversario": "Tailwind",
+   "leve": "Ninetales, Rillaboom, Dondozo, Tatsugiri",
+   "abertura": "Ninetales + Rillaboom"
+  },
+  {
+   "adversario": "Commander adversário",
+   "leve": "Heatran, Rillaboom, Ninetales, Whimsicott",
+   "abertura": "Heatran + Rillaboom (Earth Power e Grama no Dondozo)"
+  },
+  {
+   "adversario": "Chuva",
+   "leve": "Rillaboom, Ninetales, Heatran, Dondozo",
+   "abertura": "Rillaboom + Heatran (sem contar com o Veil, a chuva troca a neve)"
+  },
+  {
+   "adversario": "Sol",
+   "leve": "Rillaboom, Dondozo, Tatsugiri, Whimsicott",
+   "abertura": "Dondozo + Tatsugiri (evite a Ninetales)"
+  },
+  {
+   "adversario": "Regidrago (ou Incineroar + Regidrago)",
+   "leve": "Ninetales, Whimsicott, Dondozo, Tatsugiri",
+   "abertura": "Ninetales + Whimsicott, Heatran em casa"
+  },
+  {
+   "adversario": "Muitas Fadas",
+   "leve": "Heatran, Ninetales, Dondozo, Tatsugiri",
+   "abertura": "Ninetales + Heatran"
+  },
+  {
+   "adversario": "Primarina, Milotic ou Froslass",
+   "leve": "Whimsicott, Heatran, Rillaboom, Ninetales",
+   "abertura": "Whimsicott + Heatran, Dondozo em casa"
+  }
+ ],
+ "matchups": [
+  {
+   "ameaca": "Rillaboom (42,6% de uso)",
+   "perigo": "Fake Out e Grassy Glide. O Grassy Glide dele no Dondozo +2 tira 28–33%.",
+   "como": "Wave Crash do Dondozo (51–61% num Rillaboom com Assault Vest), Heat Wave do Heatran (58–69%) e Blizzard da Ninetales (36–43%)."
+  },
+  {
+   "ameaca": "Heatran (30,6%)",
+   "perigo": "Earth Power e Heat Wave. Pode ser mais rápido que o seu (até 141).",
+   "como": "Earth Power do Heatran (109–129%), High Horsepower do Rillaboom (103–123%), Earthquake do Dondozo +2 (148–176%)."
+  },
+  {
+   "ameaca": "Sneasler (28,2%)",
+   "perigo": "Fake Out e Close Combat: mata o Heatran (119–140%) e quase mata a Mega Tatsugiri (82–97%).",
+   "como": "Fake Out do Rillaboom (22–26%). O Dire Claw tira só 71–84% da Ninetales com neve."
+  },
+  {
+   "ameaca": "Regidrago (55% de vitória, o melhor do top 10)",
+   "perigo": "Mata o Heatran com Earth Power e o Tatsugiri fora do Commander. Draco Meteor com Specs tira 63–75% do Dondozo +2.",
+   "como": "Abra com Ninetales + Whimsicott (imunes a Dragão). Order Up do Dondozo +2 (93–110%) e Mega Tatsugiri (186–219%). Sets do Regidrago assumidos (Specs e Life Orb)."
+  },
+  {
+   "ameaca": "Primarina, Milotic e Froslass",
+   "perigo": "Haze e Perish Song desfazem o Commander (o Dondozo vence só 34%, 35% e 42% contra eles no Pikalytics).",
+   "como": "Taunt do Whimsicott primeiro, depois Heatran e Rillaboom. Não leve o Tatsugiri."
+  },
+  {
+   "ameaca": "Mega Charizard Y (50,9%)",
+   "perigo": "O sol troca a neve; o Heat Wave mata a Ninetales (128–151%) e quase mata o Rillaboom (88–104%).",
+   "como": "Fake Out e Wave Crash do Dondozo."
+  },
+  {
+   "ameaca": "Regieleki (51,5%)",
+   "perigo": "Thunderbolt com Specs tira 75–89% do Dondozo +2 (e mata sem o Commander).",
+   "como": "Earth Power do Heatran (124–147%) e High Horsepower do Rillaboom (119–140%) dão OHKO."
+  },
+  {
+   "ameaca": "Garchomp (48%)",
+   "perigo": "Earthquake com Life Orb mata o Heatran (75% de chance no Grassy Terrain).",
+   "como": "Blizzard da Ninetales (106–125%, OHKO) e Draco Meteor da Mega Tatsugiri."
+  }
+ ],
+ "calculos": [
+  {
+   "titulo": "Dire Claw do Sneasler na Ninetales (neve)",
+   "entrada": {
+    "atacante": {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32"
+    },
+    "defensor": {
+     "species": "Ninetales-Alola",
+     "item": "Light Clay",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "sp": "32/0/0/8/0/26"
+    },
+    "golpe": "Dire Claw",
+    "campo": {
+     "weather": "neve"
+    }
+   },
+   "comentario": "Com a neve (Snow Warning dela) a Ninetales aguenta um Dire Claw. Sem a neve ele dá OHKO (107–127%): se o clima for trocado, ela cai."
+  },
+  {
+   "titulo": "Dire Claw do Sneasler na Ninetales (neve + Aurora Veil)",
+   "entrada": {
+    "atacante": {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32"
+    },
+    "defensor": {
+     "species": "Ninetales-Alola",
+     "item": "Light Clay",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "sp": "32/0/0/8/0/26"
+    },
+    "golpe": "Dire Claw",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "Com o Veil o dano cai para cerca de metade (47–56%): ela aguenta um Dire Claw com folga e só cai em dois golpes."
+  },
+  {
+   "titulo": "Close Combat do Sneasler na Mega Tatsugiri",
+   "entrada": {
+    "atacante": {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32"
+    },
+    "defensor": {
+     "species": "Tatsugiri-Droopy-Mega",
+     "item": "Tatsugirinite",
+     "nature": "Timid",
+     "sp": "8/0/0/32/0/26"
+    },
+    "golpe": "Close Combat"
+   },
+   "comentario": "Só a forma **Mega** aguenta. O Tatsugiri normal (fora do Commander) cai de um golpe (112–133%)."
+  },
+  {
+   "titulo": "Earthquake do Garchomp (Life Orb) no Heatran, no Grassy Terrain",
+   "entrada": {
+    "atacante": {
+     "species": "Garchomp",
+     "item": "Life Orb",
+     "ability": "Rough Skin",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32"
+    },
+    "defensor": {
+     "species": "Heatran",
+     "item": "Heatranite",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "sp": "16/0/0/32/0/18"
+    },
+    "golpe": "Earthquake",
+    "campo": {
+     "terrain": "grassy"
+    }
+   },
+   "comentario": "O terreno reduz o Earthquake à metade e o Heatran só morre em 75% das vezes. Sem o terreno é OHKO garantido."
+  },
+  {
+   "titulo": "Thunderbolt do Regieleki (Specs) no Dondozo com Commander (+2)",
+   "entrada": {
+    "atacante": {
+     "species": "Regieleki",
+     "item": "Choice Specs",
+     "ability": "Transistor",
+     "nature": "Modest",
+     "sp": "2/0/0/32/0/32"
+    },
+    "defensor": {
+     "species": "Dondozo",
+     "item": "Leftovers",
+     "ability": "Oblivious",
+     "nature": "Adamant",
+     "sp": "32/32/0/0/0/2",
+     "boosts": {
+      "atk": 2,
+      "def": 2,
+      "spa": 2,
+      "spd": 2,
+      "spe": 2
+     }
+    },
+    "golpe": "Thunderbolt"
+   },
+   "comentario": "Com o +2 do Commander o Dondozo aguenta um Thunderbolt (2HKO). Sem o Commander seria OHKO (152–178%)."
+  },
+  {
+   "titulo": "Wave Crash do Dondozo +2 no Gholdengo",
+   "entrada": {
+    "atacante": {
+     "species": "Dondozo",
+     "item": "Leftovers",
+     "ability": "Oblivious",
+     "nature": "Adamant",
+     "sp": "32/32/0/0/0/2",
+     "boosts": {
+      "atk": 2,
+      "def": 2,
+      "spa": 2,
+      "spd": 2,
+      "spe": 2
+     }
+    },
+    "defensor": {
+     "species": "Gholdengo",
+     "ability": "Good as Gold",
+     "nature": "Modest",
+     "sp": "27/0/12/0/17/10"
+    },
+    "golpe": "Wave Crash"
+   },
+   "comentario": "Com o +2 o Wave Crash mata o Gholdengo em 69% dos casos; sem o Commander só tira cerca de metade."
+  },
+  {
+   "titulo": "Draco Meteor da Mega Tatsugiri no Regidrago",
+   "entrada": {
+    "atacante": {
+     "species": "Tatsugiri-Droopy-Mega",
+     "item": "Tatsugirinite",
+     "nature": "Timid",
+     "sp": "8/0/0/32/0/26"
+    },
+    "defensor": {
+     "species": "Regidrago",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0"
+    },
+    "golpe": "Draco Meteor"
+   },
+   "comentario": "Com a Mega (+1 de Atq. Esp. da Special Order) é OHKO com enorme folga; a Mega ainda é mais rápida que o Regidrago (151 contra 145)."
+  },
+  {
+   "titulo": "Earth Power do Regidrago (Specs) no Heatran",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "sp": "2/0/0/32/0/32"
+    },
+    "defensor": {
+     "species": "Heatran",
+     "item": "Heatranite",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "sp": "16/0/0/32/0/18"
+    },
+    "golpe": "Earth Power"
+   },
+   "comentario": "O Heatran morre de um golpe (também na Mega: 117–139%). Por isso, não abra com o Heatran contra Regidrago."
+  },
+  {
+   "titulo": "Order Up do Dondozo +2 no Regidrago",
+   "entrada": {
+    "atacante": {
+     "species": "Dondozo",
+     "item": "Leftovers",
+     "ability": "Oblivious",
+     "nature": "Adamant",
+     "sp": "32/32/0/0/0/2",
+     "boosts": {
+      "atk": 2,
+      "def": 2,
+      "spa": 2,
+      "spd": 2,
+      "spe": 2
+     }
+    },
+    "defensor": {
+     "species": "Regidrago",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0"
+    },
+    "golpe": "Order Up"
+   },
+   "comentario": "Dragão é superefetivo no Regidrago: 56% de chance de OHKO e, se não matar, deixa quase nada. É melhor que o Wave Crash (52–62%). Sem o Commander tira só 47–55%."
+  },
+  {
+   "titulo": "Blizzard da Ninetales no Garchomp (neve)",
+   "entrada": {
+    "atacante": {
+     "species": "Ninetales-Alola",
+     "item": "Light Clay",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "sp": "32/0/0/8/0/26"
+    },
+    "defensor": {
+     "species": "Garchomp",
+     "ability": "Rough Skin",
+     "nature": "Jolly",
+     "sp": "2/32/0/0/0/32"
+    },
+    "golpe": "Blizzard",
+    "campo": {
+     "weather": "neve"
+    }
+   },
+   "comentario": "Na neve o Blizzard não erra e mata o Garchomp de um golpe. Sem neve a precisão cairia para 70%."
+  }
+ ],
+ "fraquezas_estrategicas": "**1. Haze e Perish Song** (Primarina, Milotic, Froslass) desmontam o Commander: o Taunt do Whimsicott tem de sair antes ou o Dondozo fica em casa. **2. Troca de clima** (sol, chuva) desliga a neve e o Veil e deixa a Ninetales vulnerável. **3. Regidrago**: mata o Heatran e o Tatsugiri fora do Commander; as respostas são Ninetales e Whimsicott (imunes a Dragão) e o Order Up do Dondozo. **4. Armor Tail do Farigiraf** bloqueia Fake Out e Prankster. **5. Dondozo e Tatsugiri presos**: nenhum dos dois pode trocar e o Perish Song acerta os dois. **Tipos:** Veneno e Fogo atingem três do time cada (só o Heatran é imune aos dois).",
+ "vantagens": [
+  "O Dondozo com Commander fica +2 em tudo, e o Tatsugiri dentro dele não pode ser atingido.",
+  "Aurora Veil de 8 turnos ligado pela Snow Warning da própria Ninetales.",
+  "Cobertura de Fada (Flash Cannon, Moonblast), Gelo (Blizzard), Terra (Earth Power) e Dragão (Draco Meteor).",
+  "Ninetales e Whimsicott são imunes a Dragão, o que ajuda contra o Regidrago.",
+  "Surpresa: o adversário não vê a Mega Tatsugiri nem o Light Clay no ranked sem team sheet."
+ ],
+ "plano": {
+  "inicio": "Ligue a neve e o Aurora Veil com a Ninetales e use o Fake Out do Rillaboom na maior ameaça. Se o adversário tem Haze, Perish Song ou Trick Room, comece com Whimsicott + Heatran e use o Taunt primeiro.",
+  "meio": "Traga Dondozo e Tatsugiri com U-turn ou troca: o Commander liga sozinho. O Dondozo ataca (nunca com Earthquake e o Heatran ao lado). Mantenha o Veil e o terreno.",
+  "fim": "Quando o Dondozo cair, o Tatsugiri fica livre: no turno seguinte, Mega Evolua e use Draco Meteor. Se o Dondozo nem entrou, o fechador é a Mega do Heatran. Só uma Mega por batalha."
+ },
+ "erros_comuns": [
+  "Usar Earthquake com o Heatran ao lado do Dondozo: o Heatran leva 4x e morre.",
+  "Mega Evoluir o Tatsugiri antes do Dondozo cair: ele perde o Commander.",
+  "Confiar no Aurora Veil depois que o clima mudou: o Veil precisa de neve.",
+  "Tentar trocar Dondozo e Tatsugiri com o Commander ligado: os dois ficam presos.",
+  "Abrir com o Heatran contra Regidrago.",
+  "Esquecer que o Perish Song atinge o Tatsugiri mesmo dentro do Dondozo."
+ ],
+ "ajustes": [
+  "Muito Haze ou Perish Song no seu ranked? Troque o Rillaboom por Incineroar (Fake Out e Parting Shot) ou deixe o Dondozo em casa.",
+  "Não gosta do Tailwind? Troque por Helping Hand no Whimsicott.",
+  "Não gosta dos 85% do Muddy Water? Use Dragon Pulse no Tatsugiri.",
+  "Muito Primarina e Milotic? Coloque Taunt no Heatran no lugar do Flash Cannon.",
+  "Muito Garchomp? Use Heatran 32/0/0/32/0/2 (Vel 99); o Earthquake dele ainda tem 25% de chance de matar no Grassy Terrain.",
+  "Muito Regidrago? Evite o Heatran na prévia e leve Ninetales e Whimsicott."
+ ],
+ "historico": [
+  "**2026-12-05:** criação do time (Heatran com Flash Cannon no lugar de Taunt).",
+  "**2026-12-05:** cálculos do Regidrago atacando o time adicionados (Choice Specs e Life Orb assumidos, sem dados de uso da M-D)."
+ ]
+}
