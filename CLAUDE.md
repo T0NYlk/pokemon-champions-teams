@@ -2,6 +2,12 @@
 
 Para montar ou explicar times, siga `INSTRUCOES-DO-PROJETO.md` (as mesmas regras do Projeto no claude.ai).
 
+## Regras obrigatórias de cálculo
+
+- Dano, spreads e velocidades: **somente** `node calc/calc.js` (manual em `calc/README.md`). **Nunca** instale `@smogon/calc` do npm nem use outra calculadora ou as mecânicas de Scarlet/Violet.
+- Toda afirmação de dano usa o `texto_para_o_time` que a calculadora devolve: número **com as condições** (Veil, telas, boosts, clima, terreno, Helping Hand, forma normal ou Mega) e o resultado **sem** elas quando existirem.
+- Velocidade de adversário é sempre uma faixa (`node calc/calc.js velocidade "Nome"`), nunca um número único.
+
 ## Estrutura
 
 - `data/`: **gerado**, não edite à mão. Vem de `scripts/build_data.py`, que lê os arquivos do Pokémon Showdown (`data/` e `data/mods/champions/`) como texto, sem executar código.

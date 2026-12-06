@@ -6,6 +6,7 @@ Motor: **@smogon/calc** ([smogon/damage-calc](https://github.com/smogon/damage-c
 node calc/calc.js dano   '<json>'      # ou caminho de um arquivo .json
 node calc/calc.js spread '<json>'
 node calc/calc.js stats  '<json>'
+node calc/calc.js velocidade "Incineroar, Primarina"   # faixa de velocidade, forma normal e Mega
 node calc/test.js                      # testes
 ```
 
@@ -42,7 +43,15 @@ O padrão é Doubles: golpes em área já levam a redução de 0,75x.
 
 O golpe pode ser `{"name": "Draco Meteor", "crit": true, "hits": 3}`. Para vários cálculos de uma vez, use `{"calculos": [ {...}, {...} ]}`.
 
-A saída traz o resumo no formato do Showdown (formato: `<SP e habilidade do atacante> <golpe> vs. <SP do defensor>: <dano mín.>-<dano máx.> (<% mín.> - <% máx.>) -- <chance de KO>`), o dano mínimo e máximo, a porcentagem e as 16 rolagens.
+Além do resumo, a saída traz:
+- `condicoes`: tudo de que o número depende (forma normal ou **Mega**, itens, Doubles, clima, terreno, Veil, telas, Helping Hand, boosts, status, crítico);
+- `sem_condicoes`: o mesmo cálculo **sem** as condições situacionais (Veil, telas, boosts, clima, terreno...), sempre que houver alguma;
+- `outra_forma_defensor`: o mesmo cálculo contra a **outra forma** do defensor (normal se ele é Mega, Mega se ele é normal);
+- `texto_para_o_time`: uma frase pronta com o número, as condições e as variações. **Use essa frase no time e no documento.**
+
+Habilidades de entrada da própria Mega (ex.: Special Order da Mega Tatsugiri, +1 AtqEsp) já são aplicadas pelo motor; **não** some de novo em `boosts`. Intimidate recebido precisa ser posto em `boosts` (`{"atk": -1}`).
+
+O resumo vem no formato do Showdown (formato: `<SP e habilidade do atacante> <golpe> vs. <SP do defensor>: <dano mín.>-<dano máx.> (<% mín.> - <% máx.>) -- <chance de KO>`), o dano mínimo e máximo, a porcentagem e as 16 rolagens.
 
 ## `spread`: achar o **mínimo** de SP que cumpre os objetivos
 
@@ -69,5 +78,12 @@ A saída traz o resumo no formato do Showdown (formato: `<SP e habilidade do ata
 - **sobra_em:** onde colocar os SP que sobrarem, em ordem.
 
 A saída traz, para cada natureza: se é possível, o spread final, o mínimo exigido pelas metas, os SP que sobraram, os atributos finais e a checagem de cada meta com o spread completo.
+
+## Regras para não errar
+
+1. Use **somente** `node calc/calc.js`. Não instale `@smogon/calc` do npm nem use outra calculadora: a versão do npm não tem a M-D nem todas as mudanças do Champions.
+2. Toda afirmação de dano no time vem do `texto_para_o_time` (com as condições). Nunca escreva "aguenta X" sem dizer em quais condições, e diga também o que acontece sem elas.
+3. Pokémon que pode Mega Evoluir: deixe claro se o número é da forma normal ou da Mega.
+4. Velocidade de adversários: use `velocidade` e cite a faixa (ex.: Incineroar 112 neutro / 123 máximo), não um número só.
 
 **Regra do projeto:** antes de sugerir um spread, rode o `spread` com metas reais do meta atual (`meta/uso-showdown.md` traz os spreads mais usados de cada ameaça). Só use 32/32/2 quando os números mostrarem que é o melhor.

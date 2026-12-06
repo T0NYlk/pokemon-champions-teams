@@ -72,5 +72,33 @@ ok(lat.possivel && latSpe > 169, 'Latios passa Garchomp Jolly (169)', `${lat.sp}
 const menos = statsOf({species: 'Latios', nature: 'Timid', sp: {spe: Number(lat.sp_minimo_das_metas.split('/')[5]) - 1}});
 ok(menos.spe <= 169, 'e é o mínimo (1 SP a menos não passa)', menos.spe);
 
-console.log(falhas ? `\n${falhas} teste(s) falharam` : '\nTodos os testes passaram');
+// 7. Condições sempre explícitas (erros reais que aconteceram)
+const veil = cmdDano({
+  atacante: {species: 'Sneasler', nature: 'Adamant', sp: '2/32/0/0/0/32'},
+  defensor: {species: 'Ninetales-Alola', nature: 'Timid', sp: '32/0/0/8/0/26'},
+  golpe: 'Dire Claw', campo: {defenderSide: {auroraVeil: true}},
+})[0];
+ok(veil.condicoes.some(c => /Aurora Veil/.test(c)), 'condição Aurora Veil listada', veil.condicoes);
+ok(veil.sem_condicoes && veil.sem_condicoes.porcentagem[0] > 100, 'mostra o resultado SEM Veil (OHKO)', veil.sem_condicoes);
+ok(/SEM Aurora Veil/.test(veil.texto_para_o_time), 'frase pronta cita o caso sem Veil', veil.texto_para_o_time);
+
+const mega = cmdDano({
+  atacante: {species: 'Sneasler', nature: 'Adamant', sp: '2/32/0/0/0/32'},
+  defensor: {species: 'Tatsugiri-Droopy-Mega', nature: 'Timid', sp: '8/0/0/32/0/26'},
+  golpe: 'Close Combat',
+})[0];
+ok(mega.condicoes.some(c => /forma Mega/.test(c)), 'forma Mega identificada', mega.condicoes);
+ok(mega.outra_forma_defensor && /NÃO Mega/.test(mega.outra_forma_defensor.forma) &&
+  mega.outra_forma_defensor.porcentagem[0] > 100, 'mostra a forma normal (OHKO)', mega.outra_forma_defensor);
+
+const semNada = cmdDano({atacante: {species: 'Garchomp', nature: 'Jolly', sp: '2/32/0/0/0/32'},
+  defensor: {species: 'Rillaboom', nature: 'Adamant', sp: '32/32/0/0/2/0'}, golpe: 'Dragon Claw'})[0];
+ok(!semNada.sem_condicoes, 'sem condições situacionais, não duplica o cálculo');
+
+// 8. Faixa de velocidade
+const {cmdVelocidade} = require('./calc.js');
+const vel = cmdVelocidade(['Incineroar'])[0];
+ok(vel['neutra, 32 SP'] === 112 && vel['natureza +, 32 SP (máximo)'] === 123, 'Incineroar: 112 neutro / 123 máximo', vel);
+
+console.log(falhas ?`\n${falhas} teste(s) falharam` : '\nTodos os testes passaram');
 process.exit(falhas ? 1 : 0);

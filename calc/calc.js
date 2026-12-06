@@ -164,13 +164,135 @@ function statsOf(set) {
   return Object.fromEntries(STATS.map(s => [s, s === 'hp' ? p.maxHP() : p.rawStats[s]]));
 }
 
+// ---------------------------------------------------------------- formas (normal x Mega)
+function speciesName(name) {
+  const s = gen.species.get(toId(name));
+  return s ? s.name : name;
+}
+
+function isMega(name) {
+  return /-Mega(-[XYZ])?$/.test(speciesName(name));
+}
+
+function otherForm(name) {
+  // Mega -> forma normal; forma normal -> Mega (se existir)
+  const n = speciesName(name);
+  if (isMega(n)) return n.replace(/-Mega(-[XYZ])?$/, '');
+  const megas = ['-Mega', '-Mega-X', '-Mega-Y', '-Mega-Z'].map(s => n + s).filter(x => gen.species.get(toId(x)));
+  return megas.length === 1 ? megas[0] : (megas.length ? megas : null);
+}
+
+function formLabel(name) {
+  const n = speciesName(name);
+  if (isMega(n)) return `${n} (forma Mega)`;
+  return otherForm(n) ? `${n} (forma normal, NÃO Mega)` : n;
+}
+
+// ---------------------------------------------------------------- condições
+const SIDE_PT = {
+  helpingHand: 'Helping Hand', reflect: 'Reflect', lightScreen: 'Light Screen', auroraVeil: 'Aurora Veil',
+  friendGuard: 'Friend Guard', tailwind: 'Tailwind', battery: 'Battery', powerSpot: 'Power Spot', flowerGift: 'Flower Gift',
+};
+
+function boostText(b) {
+  return Object.entries(b || {}).filter(([, v]) => v).map(([k, v]) => `${v > 0 ? '+' : ''}${v} ${STAT_PT[k] || k}`).join(', ');
+}
+
+function conditions(c) {
+  const a = c.atacante || c.attacker, d = c.defensor || c.defender, f = c.campo || c.field || {};
+  const m = typeof (c.golpe || c.move) === 'string' ? {name: c.golpe || c.move} : (c.golpe || c.move);
+  const situ = []; // condições que podem não estar presentes na partida
+  if (f.weather) situ.push(`clima: ${f.weather}`);
+  if (f.terrain) situ.push(`terreno: ${f.terrain}`);
+  for (const [k, lbl] of Object.entries(SIDE_PT)) {
+    if (f.attackerSide && f.attackerSide[k]) situ.push(`${lbl} do lado do atacante`);
+    if (f.defenderSide && f.defenderSide[k]) situ.push(`${lbl} do lado do defensor`);
+  }
+  if (boostText(a.boosts)) situ.push(`atacante com ${boostText(a.boosts)}`);
+  if (boostText(d.boosts)) situ.push(`defensor com ${boostText(d.boosts)}`);
+  if (m.crit) situ.push('crítico');
+  if (a.status) situ.push(`atacante com status ${a.status}`);
+  if (d.status) situ.push(`defensor com status ${d.status}`);
+  if (d.hpPercent !== undefined && d.hpPercent < 100) situ.push(`defensor com ${d.hpPercent}% de PV`);
+  const fixo = [
+    `atacante: ${formLabel(a.species)}${a.item ? ` @ ${a.item}` : ' sem item'}`,
+    `defensor: ${formLabel(d.species)}${d.item ? ` @ ${d.item}` : ' sem item'}`,
+    f.singles ? 'Singles' : 'Doubles',
+  ];
+  return {situ, fixo};
+}
+
+function stripSituational(c) {
+  const a = {...(c.atacante || c.attacker)}, d = {...(c.defensor || c.defender)};
+  delete a.boosts; delete d.boosts; delete d.hpPercent;
+  const f = c.campo || c.field || {};
+  const m = typeof (c.golpe || c.move) === 'string' ? c.golpe || c.move : {...(c.golpe || c.move), crit: false};
+  return {atacante: a, defensor: d, golpe: m, campo: {singles: f.singles}};
+}
+
+function koText(x) {
+  const m = /--\s*(.*)$/.exec(x.resumo || '');
+  return `${x.porcentagem[0]}–${x.porcentagem[1]}%${m ? ` (${m[1]})` : ''}`;
+}
+
 // ---------------------------------------------------------------- dano
 function cmdDano(input) {
   const list = Array.isArray(input) ? input : (input.calculos || [input]);
   const out = [];
   for (const c of list) {
     const r = calc(c.atacante || c.attacker, c.defensor || c.defender, c.golpe || c.move, c.campo || c.field);
-    out.push(describe(r));
+    const res = describe(r);
+    const {situ, fixo} = conditions(c);
+    res.condicoes = [...fixo, ...situ];
+    // sem as condições situacionais (Veil, telas, boosts, clima, terreno, Helping Hand...)
+    if (situ.length) {
+      const base = describe(calc(...Object.values(stripSituational(c))));
+      res.sem_condicoes = {resumo: base.resumo, porcentagem: base.porcentagem};
+    }
+    // a outra forma do defensor (normal x Mega)
+    const d = c.defensor || c.defender;
+    const alt = otherForm(d.species);
+    if (alt && !Array.isArray(alt)) {
+      try {
+        const altRes = describe(calc(c.atacante || c.attacker, {...d, species: alt, ability: undefined, item: undefined},
+          c.golpe || c.move, c.campo || c.field));
+        res.outra_forma_defensor = {forma: formLabel(alt), resumo: altRes.resumo, porcentagem: altRes.porcentagem};
+      } catch (e) { /* forma sem dados */ }
+    }
+    // frase pronta para o documento, com as condições
+    let txt = `${koText(res)} — condições: ${res.condicoes.join('; ')}.`;
+    if (res.sem_condicoes) txt += ` SEM ${situ.join(', ')}: ${koText(res.sem_condicoes)}.`;
+    if (res.outra_forma_defensor) txt += ` Contra ${res.outra_forma_defensor.forma}: ${koText(res.outra_forma_defensor)}.`;
+    res.texto_para_o_time = txt;
+    out.push(res);
+  }
+  return out;
+}
+
+// ---------------------------------------------------------------- velocidade
+function cmdVelocidade(input) {
+  const list = Array.isArray(input) ? input : (input.pokemon ? [].concat(input.pokemon) : [input]);
+  const out = [];
+  for (const item of list) {
+    const name = typeof item === 'string' ? item : item.species;
+    const forms = [speciesName(name)];
+    const alt = otherForm(name);
+    if (alt) forms.push(...[].concat(alt));
+    for (const sp of forms) {
+      const v = (nat, s) => statsOf({species: sp, nature: nat, sp: {spe: s}}).spe;
+      const max = v('Timid', 32);
+      out.push({
+        pokemon: formLabel(sp),
+        base: gen.species.get(toId(sp)).baseStats.spe,
+        'natureza -, 0 SP': v('Brave', 0),
+        'neutra, 0 SP': v('Hardy', 0),
+        'neutra, 32 SP': v('Hardy', 32),
+        'natureza +, 32 SP (máximo)': max,
+        'máximo com Choice Scarf': Math.floor(max * 1.5),
+        'máximo no Tailwind': max * 2,
+        'máximo após Icy Wind/Electroweb': Math.floor(max * 2 / 3),
+      });
+    }
   }
   return out;
 }
@@ -335,8 +457,9 @@ function main() {
     if (cmd === 'dano') out = cmdDano(readInput(arg));
     else if (cmd === 'spread') out = cmdSpread(readInput(arg));
     else if (cmd === 'stats') out = statsOf(readInput(arg));
+    else if (cmd === 'velocidade') out = cmdVelocidade(arg && !arg.trim().startsWith('{') && !arg.trim().startsWith('[') && !fs.existsSync(arg) ? arg.split(',').map(s => s.trim()) : readInput(arg));
     else {
-      console.log('Uso: node calc/calc.js <dano|spread|stats> <arquivo.json | json>. Veja calc/README.md');
+      console.log('Uso: node calc/calc.js <dano|spread|stats|velocidade> <arquivo.json | json>. Veja calc/README.md');
       process.exit(1);
     }
     console.log(JSON.stringify(out, null, 2));
@@ -347,4 +470,4 @@ function main() {
 }
 
 if (require.main === module) main();
-module.exports = {cmdDano, cmdSpread, statsOf, calc, describe, damageRange};
+module.exports = {cmdDano, cmdSpread, cmdVelocidade, statsOf, calc, describe, damageRange};

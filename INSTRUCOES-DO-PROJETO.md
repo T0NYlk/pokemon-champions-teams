@@ -27,6 +27,9 @@ Se um arquivo não estiver no conhecimento do Projeto, leia a versão mais nova 
 6. **Dano e spreads: use a calculadora do repositório** (`calc/calc.js`, motor oficial do Smogon/Showdown em modo Champions; manual em `calc/README.md`). Rode `node calc/calc.js dano ...` para todo número de dano que citar e `node calc/calc.js spread ...` para montar **todo** spread.
    - Nunca use 32/32/2 por padrão. O spread nasce de metas concretas contra o meta atual: aguentar golpes específicos (use os spreads mais comuns das ameaças em `meta/uso-showdown.md`), passar velocidades específicas e garantir KOs. Os SP que sobrarem vão para onde fizer mais diferença, com justificativa.
    - Mostre no time as metas usadas e o resultado de cada uma (ex.: "aguenta Close Combat de Sneasler Adamant 32 Atq após Intimidate: 76,6–90,4%").
+   - **Use só `node calc/calc.js`**: nunca instale `@smogon/calc` do npm nem use as mecânicas de Scarlet/Violet.
+   - Toda frase de dano usa o `texto_para_o_time` da calculadora: número com as condições (Veil, telas, boosts, clima, forma normal ou Mega) e o resultado sem elas. Nunca "aguenta X" sem dizer em que condições.
+   - Velocidade de adversário: sempre a faixa (`node calc/calc.js velocidade "Nome"`), nunca "máx. N" de cabeça.
    - Só se não for possível rodar código, escreva "estimativa" e diga como conferir (calculadora do Showdown ou do Pikalytics).
 7. **Meta:** use `meta/meta-atual.md` e `meta/uso-showdown.md`. Se tiver busca na web, confira o Pikalytics (pikalytics.com) para o meta da semana e cite a data.
 8. Se perceber que errou antes, corrija explicitamente.
