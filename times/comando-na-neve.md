@@ -254,6 +254,7 @@ Se a Ninetales sofrer Fake Out no turno 1, o Veil só sai no turno 2. Por isso o
 | Commander adversário | Heatran, Rillaboom, Ninetales, Whimsicott | Heatran + Rillaboom (Earth Power em Heatran, Grama no Dondozo) |
 | Chuva | Rillaboom, Ninetales, Heatran, Dondozo | Rillaboom + Heatran, **sem confiar no Veil** (a chuva troca a neve) |
 | Sol | Rillaboom, Dondozo, Tatsugiri, Whimsicott | Dondozo + Tatsugiri (evite a Ninetales) |
+| Regidrago (ou Incineroar + Regidrago) | Ninetales, Whimsicott, Dondozo, Tatsugiri | Ninetales + Whimsicott (imunes a Dragão), Heatran em casa |
 | Muitas Fadas | Heatran, Ninetales, Dondozo, Tatsugiri | Ninetales + Heatran |
 | Espelho (Commander) | Whimsicott, Heatran, Rillaboom, Ninetales | Whimsicott + Rillaboom (Haze e Taunt) |
 | Primarina, Milotic ou Froslass | Whimsicott, Heatran, Rillaboom, Ninetales | Whimsicott + Heatran, deixe o Dondozo em casa |
@@ -270,7 +271,15 @@ Usos do Pikalytics de 05/12/2026 (9.056 jogos). Spreads adversários dos mais us
 2. **Heatran (30,6%).** O adversário tem os mesmos pontos fracos que o seu. **Responda com:** Earth Power do Heatran (mata, 109–129%), High Horsepower do Rillaboom (103–123%), Earthquake do Dondozo +2 (148–176%) e Wave Crash do Dondozo +2 (179–210%). Cuidado com a Vel: o seu é 115, o dele pode ser 141.
 3. **Sneasler (28,2%).** Fake Out e Close Combat. O Close Combat mata o Heatran (119–140%) e quase mata a Mega Tatsugiri (82–97%). O Dire Claw com neve tira 71–84% da Ninetales (47–56% com Veil). **Responda com:** Fake Out do Rillaboom (22–26%) e o Dondozo (o Close Combat tira só 20–24% do Dondozo com Commander).
 4. **Whimsicott (77% levado).** Prankster Tailwind, Taunt e Encore. Seu Whimsicott empata na Vel (184), então o Taunt vem do mais rápido. O Heat Wave do Heatran mata (123–146%).
-5. **Regidrago (55% de vitória, o melhor do top 10).** Dragão forte. **Responda com:** o Moonblast da Ninetales (53–63%) e do Whimsicott (62–74%), o Draco Meteor da Mega Tatsugiri (186–219%, OHKO) e o Wave Crash do Dondozo (52–62%). O Heatran resiste a Dragão, mas o Regidrago aprende Earth Power e Earthquake (que acertam o Heatran); não calculei o Regidrago atacando o seu time.
+5. **Regidrago (55% de vitória, o melhor do top 10).** O Pikalytics ainda não mostra os sets dele; calculei dois: **Choice Specs** (Modest 2/0/0/32/0/32: Dragon Energy, Draco Meteor, Earth Power) e **Life Orb físico** (Adamant 2/32/0/0/0/32: Dragon Claw, Earthquake, Ice Fang, Hammer Arm). É suposição minha. Vel dele: 132 neutro e 145 com natureza de Velocidade.
+   - **Contra o seu time (todos de calc.js):**
+     - **Ninetales e Whimsicott são imunes a Dragão** (Fada). Dragon Energy, Draco Meteor, Dragon Claw e Outrage não fazem nada neles. Ele só os pressiona com golpes de cobertura: Earth Power (Ninetales 39–47%, Whimsicott 33–39%), Hammer Arm (Ninetales 32–38%, Whimsicott 29–33%) e Ice Fang no Whimsicott (74–89%).
+     - **Dondozo com Commander (+2)** aguenta: Dragon Energy 54–64%, Draco Meteor 63–75% (os dois com Specs, 2HKO após o Leftovers), Dragon Claw 21–26%. **Sem o Commander** o Draco Meteor e o Dragon Energy dão OHKO (126–149% e 109–128%). Ele é mais rápido que o Dondozo (114), então ataca primeiro.
+     - **Heatran é o ponto fraco:** Earth Power com Specs dá OHKO (150–176% na forma normal, 117–139% na Mega) e o Earthquake com Life Orb também (109–129%). Ele passa o Heatran em velocidade (132 ou 145 contra 115). **Não abra com o Heatran contra Regidrago.**
+     - **Rillaboom:** Draco Meteor com Specs tira 86–101% (6% de chance de matar), Dragon Energy 74–87%, Dragon Claw 65–77%. O Earth Power e o Earthquake mal o machucam (7–16%, Grassy Terrain).
+     - **Tatsugiri fora do Commander morre de qualquer Dragão** (Dragon Claw 244–289% na forma normal, 178–212% na Mega). Mantenha-o dentro do Dondozo.
+   - **Suas respostas:** o **Order Up do Dondozo +2** (Dragão, superefetivo) tira 93–110% (56% de chance de matar; sem o Commander 47–55%) e é melhor que o Wave Crash (52–62%). O Moonblast da Ninetales tira 53–63% e o do Whimsicott 62–74% (os dois 2HKO). O Blizzard da Ninetales tira 46–55%. A Mega Tatsugiri mata em um golpe (186–219%) e é mais rápida que ele (151 contra 145). Heatran e Rillaboom causam pouco nele (Earth Power 31–36%, Flash Cannon 41–48%, High Horsepower 30–36%), então não confie neles para derrubá-lo.
+   - **Plano:** contra Regidrago, abra com **Ninetales + Whimsicott** (os dois imunes aos golpes principais dele) e leve Dondozo + Tatsugiri; deixe o Heatran em casa se puder.
 6. **Gholdengo (50,7%).** Make It Rain e Shadow Ball. O Make It Rain +2 no Dondozo tira só 15–18% (Aço é resistido por Água) e o Shadow Ball tira 28–34%. **Responda com:** Earth Power do Heatran (56–67%) e Wave Crash do Dondozo (94–111%, 69% de chance de matar).
 7. **Incineroar (46,9%).** Intimidate. O Dondozo tem Oblivious e é imune ao Intimidate, mas o Rillaboom e os outros perdem Atq. Flare Blitz mata o Rillaboom (108–129%) e o Wave Crash +2 mata o Incineroar (193–229%). **Responda com:** Dondozo e Earth Power do Heatran (55–64%).
 8. **Garchomp (48%).** Earthquake com Life Orb: 75% de chance de matar o Heatran no Grassy Terrain (94–114%), sem terreno dá OHKO. A Ninetales aguenta o Earthquake com neve (42–51%). **Responda com:** Blizzard (106–125%, OHKO) e Draco Meteor da Mega Tatsugiri.
@@ -303,6 +312,11 @@ Todos de `node calc/calc.js dano`, com as condições indicadas.
 | 12 | Heat Wave do Mega Charizard Y no Rillaboom (32/20/0/0/14/0) | 87,9–104,3% (19% de chance de OHKO) | Sol e Grassy Terrain. Sem sol e sem terreno: 58–69,6% |
 | 13 | Earth Power do Heatran no Regieleki | 123,6–146,5% (OHKO) | Heatran forma normal |
 | 14 | High Horsepower do Rillaboom no Heatran (32/0/2/32/0/0) | 103–123,2% (OHKO) | Grassy Terrain; igual com ou sem |
+| 15 | Earth Power do Regidrago (Choice Specs, Modest 2/0/0/32/0/32) no Heatran | 149,5–175,8% (OHKO) | Heatran forma normal. Na forma Mega: 116,5–138,5% (OHKO) |
+| 16 | Draco Meteor do Regidrago (Choice Specs) no Dondozo | 63–74,7% (2HKO após o Leftovers) | Dondozo +2 (Commander). **Sem o Commander: 126,1–148,6% (OHKO)** |
+| 17 | Draco Meteor do Regidrago (Choice Specs) no Rillaboom | 85,5–100,5% (6,3% de chance de OHKO) | Grassy Terrain (igual sem terreno) |
+| 18 | Order Up do Dondozo no Regidrago (Modest 32/0/0/32/2/0) | 93,2–110,1% (56,3% de chance de OHKO) | Dondozo +2 (Commander). Sem o Commander: 46,9–55,4% |
+| 19 | Dragon Claw do Regidrago (Life Orb, Adamant 2/32/0/0/0/32) na Ninetales ou no Whimsicott | 0% (imunes) | Earth Power com Specs: Ninetales 39,4–46,7% (neve), Whimsicott 32,8–38,7% |
 
 ---
 
@@ -329,8 +343,9 @@ Todos de `node calc/calc.js dano`, com as condições indicadas.
 **Fraquezas estratégicas:**
 1. **Haze e Perish Song** (Primarina, Milotic, Froslass) desmontam o Commander. Resposta: Taunt do Whimsicott ou não levar o Dondozo.
 2. **Troca de clima** (sol, chuva) desliga a neve e o Aurora Veil e deixa a Ninetales vulnerável (Heat Wave de Mega Charizard Y, 128–151%).
-3. **Armor Tail do Farigiraf** bloqueia Fake Out e Prankster, e quebra o plano do turno 1.
-4. **Dondozo e Tatsugiri presos:** enquanto o Commander está ligado nenhum dos dois pode trocar, e o Perish Song atinge os dois. Se o adversário matar o Dondozo antes da hora, o Tatsugiri fica livre, mas ainda sem Mega e sem o +2.
+3. **Regidrago** (o de melhor taxa de vitória): mata o Heatran com Earth Power ou Earthquake e mata o Tatsugiri fora do Commander. Resposta: Ninetales e Whimsicott (imunes a Dragão) e o Order Up do Dondozo.
+4. **Armor Tail do Farigiraf** bloqueia Fake Out e Prankster, e quebra o plano do turno 1.
+5. **Dondozo e Tatsugiri presos:** enquanto o Commander está ligado nenhum dos dois pode trocar, e o Perish Song atinge os dois. Se o adversário matar o Dondozo antes da hora, o Tatsugiri fica livre, mas ainda sem Mega e sem o +2.
 
 ---
 
@@ -340,6 +355,7 @@ Todos de `node calc/calc.js dano`, com as condições indicadas.
 - Aurora Veil de 8 turnos (Light Clay) ligado pela própria Snow Warning da Ninetales, sem precisar de um segundo Pokémon de Gelo.
 - Cobertura de Fada (Flash Cannon), Gelo (Blizzard), Terra (Earth Power) e Dragão (Moonblast, Draco Meteor).
 - Dois fechadores diferentes: Mega Tatsugiri (Dragão e Água) e Mega Heatran (Fogo e Aço).
+- A Ninetales e o Whimsicott são imunes a Dragão, o que ajuda contra o Regidrago.
 - Surpresa: o adversário não vê a Mega Tatsugiri nem o Light Clay no ranked sem team sheet.
 
 ---
@@ -374,6 +390,13 @@ Todos de `node calc/calc.js dano`, com as condições indicadas.
 
 ## Veredito honesto
 
-É um time **jogável e bom, mas médio (nota B)** para o ranked da M-D. Os números do Pikalytics (05/12) não ajudam o Commander: o Dondozo vence 50,6% e o Tatsugiri 50%, e a dupla vence só 47,6% quando joga junta, abaixo da média. O Heatran (50,1%) e o Rillaboom (51,2%) são os dois mais usados e estão na média. Os pontos fortes são o Aurora Veil e o Taunt, que cobrem o ponto fraco clássico do Commander. Os pontos fracos são Haze e Perish Song, a troca de clima (sol, chuva) e o Heatran lento (115) contra os Incineroar e Primarina com natureza de Velocidade (123). A amostra é de apenas três dias de formato, então tudo isso pode mudar com a primeira tier list (prevista para 09/12/2026).
+É um time **jogável e bom, mas médio (nota B)** para o ranked da M-D. Os números do Pikalytics (05/12) não ajudam o Commander: o Dondozo vence 50,6% e o Tatsugiri 50%, e a dupla vence só 47,6% quando joga junta, abaixo da média. O Heatran (50,1%) e o Rillaboom (51,2%) são os dois mais usados e estão na média. Os pontos fortes são o Aurora Veil e o Taunt, que cobrem o ponto fraco clássico do Commander. Os pontos fracos são o Regidrago (mata o Heatran e o Tatsugiri fora do Commander), Haze e Perish Song, a troca de clima (sol, chuva) e o Heatran lento (115) contra os Incineroar e Primarina com natureza de Velocidade (123). A amostra é de apenas três dias de formato, então tudo isso pode mudar com a primeira tier list (prevista para 09/12/2026).
 
 Cálculos de `node calc/calc.js` em 2026-12-05. Spreads adversários da regulação anterior e suposições para Heatran, Regieleki e Regidrago.
+
+---
+
+## Histórico de mudanças
+
+- **2026-12-05:** criação do documento (Heatran com Flash Cannon no lugar de Taunt).
+- **2026-12-05:** adicionados os cálculos do Regidrago atacando o time (seção 8, item 5; seção 9, linhas 15 a 19; seção 7 e seção 10). Sets do Regidrago assumidos (Specs e Life Orb físico), porque ainda não há estatísticas da M-D.
