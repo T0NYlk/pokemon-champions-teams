@@ -269,6 +269,91 @@ function cmdDano(input) {
   return out;
 }
 
+// ---------------------------------------------------------------- contra o meta
+function metaSets(top) {
+  const p = path.join(__dirname, '..', 'meta', 'meta-sets.json');
+  if (!fs.existsSync(p)) throw new Error('meta/meta-sets.json não encontrado (rode scripts/build_meta.py)');
+  const d = JSON.parse(fs.readFileSync(p, 'utf8'));
+  // os N mais usados dos dados reais + todos os sets assumidos (Pokémon novos sem estatística ainda)
+  const reais = d.sets.filter(s => !/^assumido|^manual/.test(s.fonte || ''));
+  const assumidos = d.sets.filter(s => /^assumido|^manual/.test(s.fonte || ''));
+  return {info: d, sets: [...reais.slice(0, top || 70), ...assumidos]};
+}
+
+function metaSetToPokemon(s) {
+  const set = {species: s.species, nature: s.nature, sp: s.sp, ability: s.ability || undefined};
+  if (s.item && gen.items.get(toId(s.item))) set.item = s.item;
+  return set;
+}
+
+function faixa(lo, hi) {
+  if (lo === 0 && hi === 0) return 'imune ou sem dano';
+  if (lo >= 100) return 'OHKO garantido';
+  if (hi >= 100) return 'OHKO possível';
+  if (lo * 2 >= 100) return '2HKO garantido';
+  if (hi * 2 >= 100) return '2HKO possível';
+  if (hi * 3 >= 100) return '3HKO';
+  return '4HKO ou mais';
+}
+const ORDEM_FAIXAS = ['OHKO garantido', 'OHKO possível', '2HKO garantido', '2HKO possível', '3HKO', '4HKO ou mais',
+  'imune ou sem dano'];
+
+function cmdMeta(input) {
+  const modo = input.modo || 'defesa';
+  const {info, sets} = metaSets(input.top);
+  const eu = input.pokemon;
+  makePokemon(eu, 'pokemon');
+  const grupos = Object.fromEntries(ORDEM_FAIXAS.map(f => [f, []]));
+  const sugestoes = [];
+  const erros = [];
+  for (const s of sets) {
+    const outro = metaSetToPokemon(s);
+    if (modo === 'ataque') {
+      const golpes = [].concat(input.golpe || input.golpes);
+      for (const g of golpes) {
+        try {
+          const r = describe(calc(eu, outro, g, input.campo));
+          const [lo, hi] = r.porcentagem;
+          const f = faixa(lo, hi);
+          grupos[f].push({alvo: `${s.species} (${s.nature} ${s.sp}${outro.item ? ' @ ' + outro.item : ''})`, golpe: g,
+            porcentagem: r.porcentagem, uso: s.uso, fonte: s.fonte});
+          if (f === 'OHKO possível' || (f === '2HKO garantido' && lo >= 80)) {
+            sugestoes.push({tipo: 'nocautear', defensor: outro, golpe: g, campo: input.campo || {},
+              motivo: `${s.species}: ${lo}–${hi}% hoje`});
+          }
+        } catch (e) { erros.push(`${s.species}/${g}: ${e.message}`); }
+      }
+    } else {
+      let pior = null;
+      for (const g of (s.golpes_de_ataque || [])) {
+        try {
+          const r = describe(calc(outro, eu, g, input.campo));
+          if (!pior || r.porcentagem[1] > pior.porcentagem[1]) pior = {...r, golpe: g};
+        } catch (e) { erros.push(`${s.species}/${g}: ${e.message}`); }
+      }
+      if (!pior) continue;
+      const [lo, hi] = pior.porcentagem;
+      const f = faixa(lo, hi);
+      grupos[f].push({ameaca: `${s.species} (${s.nature} ${s.sp}${outro.item ? ' @ ' + outro.item : ''})`,
+        pior_golpe: pior.golpe, porcentagem: pior.porcentagem, uso: s.uso, fonte: s.fonte});
+      // "quase aguenta": bons alvos para o otimizador de spread
+      if ((f === 'OHKO possível') || (f === 'OHKO garantido' && lo < 115) || (f === '2HKO garantido' && lo < 60)) {
+        sugestoes.push({tipo: 'aguentar', atacante: outro, golpe: pior.golpe, campo: input.campo || {},
+          golpes: f.startsWith('2HKO') ? 2 : 1, motivo: `${s.species} ${pior.golpe}: ${lo}–${hi}% hoje`});
+      }
+    }
+  }
+  const resumo = Object.fromEntries(ORDEM_FAIXAS.map(f => [f, grupos[f].length]).filter(([, n]) => n));
+  return {
+    modo, pokemon: `${formLabel(eu.species)} (${eu.nature || 'Hardy'} ${typeof eu.sp === 'string' ? eu.sp : JSON.stringify(eu.sp || {})})`,
+    base_do_meta: `${sets.length} sets de meta/meta-sets.json (${info.formato}, ${info.mes})` +
+      (info.aviso ? ' — ATENÇÃO: ' + info.aviso : ''),
+    resumo, grupos,
+    metas_sugeridas_para_spread: sugestoes.slice(0, 12),
+    erros: erros.length ? erros : undefined,
+  };
+}
+
 // ---------------------------------------------------------------- velocidade
 function cmdVelocidade(input) {
   const list = Array.isArray(input) ? input : (input.pokemon ? [].concat(input.pokemon) : [input]);
@@ -457,9 +542,10 @@ function main() {
     if (cmd === 'dano') out = cmdDano(readInput(arg));
     else if (cmd === 'spread') out = cmdSpread(readInput(arg));
     else if (cmd === 'stats') out = statsOf(readInput(arg));
+    else if (cmd === 'meta') out = cmdMeta(readInput(arg));
     else if (cmd === 'velocidade') out = cmdVelocidade(arg && !arg.trim().startsWith('{') && !arg.trim().startsWith('[') && !fs.existsSync(arg) ? arg.split(',').map(s => s.trim()) : readInput(arg));
     else {
-      console.log('Uso: node calc/calc.js <dano|spread|stats|velocidade> <arquivo.json | json>. Veja calc/README.md');
+      console.log('Uso: node calc/calc.js <dano|spread|stats|velocidade|meta> <arquivo.json | json>. Veja calc/README.md');
       process.exit(1);
     }
     console.log(JSON.stringify(out, null, 2));
@@ -470,4 +556,4 @@ function main() {
 }
 
 if (require.main === module) main();
-module.exports = {cmdDano, cmdSpread, cmdVelocidade, statsOf, calc, describe, damageRange};
+module.exports = {cmdDano, cmdSpread, cmdVelocidade, cmdMeta, statsOf, calc, describe, damageRange};

@@ -1,6 +1,6 @@
 # Uso no Showdown — gen9championsvgc2026regmc (2026-11, rating ≥ 1760)
 
-> Gerado automaticamente em 2026-12-05 a partir de smogon.com/stats/2026-11/. 1,063,949 batalhas. Atualiza sozinho todo mês. Porcentagens de golpes/itens/parceiros são sobre os times que usaram o Pokémon.
+> Gerado automaticamente em 2026-12-07 a partir de smogon.com/stats/2026-11/. 1,063,949 batalhas. Atualiza sozinho todo mês. Porcentagens de golpes/itens/parceiros são sobre os times que usaram o Pokémon.
 
 ⚠️ **A Reg M-D ainda não tem um mês completo de estatísticas.** Os números abaixo são da regulação anterior (gen9championsvgc2026regmc) e servem só como ponto de partida. Para o meta desta semana, consulte Pikalytics (pikalytics.com) na hora de montar o time.
 

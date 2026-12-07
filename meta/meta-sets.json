@@ -1,0 +1,1263 @@
+{
+ "gerado": "2026-12-07",
+ "formato": "gen9championsvgc2026regmc",
+ "mes": "2026-11",
+ "aviso": "⚠️ A Reg M-D ainda não tem um mês completo de estatísticas. Os números abaixo são da regulação anterior (gen9championsvgc2026regmc) e servem só como ponto de partida. Para o meta desta semana, consulte Pikalytics (pikalytics.com) na hora de montar o time.",
+ "sets": [
+  {
+   "species": "Sneasler",
+   "uso": 49.4,
+   "nature": "Adamant",
+   "sp": "2/32/0/0/0/32",
+   "item": "White Herb",
+   "ability": "Unburden",
+   "golpes_de_ataque": [
+    "Close Combat",
+    "Dire Claw",
+    "Fake Out",
+    "Rock Slide"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Kingambit",
+   "uso": 35.0,
+   "nature": "Adamant",
+   "sp": "32/25/9/0/0/0",
+   "item": "Chople Berry",
+   "ability": "Defiant",
+   "golpes_de_ataque": [
+    "Kowtow Cleave",
+    "Sucker Punch",
+    "Iron Head",
+    "Low Kick"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Rillaboom",
+   "uso": 34.5,
+   "nature": "Adamant",
+   "sp": "24/32/0/0/4/6",
+   "item": "Miracle Seed",
+   "ability": "Grassy Surge",
+   "golpes_de_ataque": [
+    "Grassy Glide",
+    "Fake Out",
+    "Wood Hammer",
+    "High Horsepower"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Incineroar",
+   "uso": 32.4,
+   "nature": "Careful",
+   "sp": "32/0/6/0/3/25",
+   "item": "Sitrus Berry",
+   "ability": "Intimidate",
+   "golpes_de_ataque": [
+    "Fake Out",
+    "Flare Blitz",
+    "Throat Chop",
+    "Darkest Lariat"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Basculegion",
+   "uso": 23.2,
+   "nature": "Adamant",
+   "sp": "2/32/0/0/0/32",
+   "item": "Life Orb",
+   "ability": "Adaptability",
+   "golpes_de_ataque": [
+    "Last Respects",
+    "Aqua Jet",
+    "Wave Crash",
+    "Flip Turn"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Charizard-Mega-Y",
+   "uso": 22.9,
+   "nature": "Modest",
+   "sp": "32/0/2/32/0/0",
+   "item": "Charizardite Y",
+   "ability": "Drought",
+   "golpes_de_ataque": [
+    "Heat Wave",
+    "Weather Ball",
+    "Solar Beam",
+    "Ancient Power"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Salamence-Mega",
+   "uso": 19.1,
+   "nature": "Modest",
+   "sp": "2/0/0/32/0/32",
+   "item": "Salamencite",
+   "ability": "Aerilate",
+   "golpes_de_ataque": [
+    "Hyper Voice",
+    "Draco Meteor",
+    "Flamethrower"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Floette-Mega",
+   "uso": 18.3,
+   "nature": "Modest",
+   "sp": "32/0/32/0/2/0",
+   "item": "Floettite",
+   "ability": "Fairy Aura",
+   "golpes_de_ataque": [
+    "Dazzling Gleam",
+    "Moonblast",
+    "Draining Kiss",
+    "Light of Ruin"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Indeedee-F",
+   "uso": 18.0,
+   "nature": "Bold",
+   "sp": "32/0/32/0/2/0",
+   "item": "Rocky Helmet",
+   "ability": "Psychic Surge",
+   "golpes_de_ataque": [
+    "Psychic"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Garchomp",
+   "uso": 17.5,
+   "nature": "Adamant",
+   "sp": "2/32/0/0/0/32",
+   "item": "Choice Scarf",
+   "ability": "Rough Skin",
+   "golpes_de_ataque": [
+    "Dragon Claw",
+    "Rock Slide",
+    "Earthquake",
+    "Stomping Tantrum"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Archaludon",
+   "uso": 14.7,
+   "nature": "Bold",
+   "sp": "29/0/1/1/19/16",
+   "item": "Leftovers",
+   "ability": "Stamina",
+   "golpes_de_ataque": [
+    "Electro Shot",
+    "Dragon Pulse",
+    "Flash Cannon",
+    "Snarl"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Whimsicott",
+   "uso": 14.4,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Focus Sash",
+   "ability": "Prankster",
+   "golpes_de_ataque": [
+    "Moonblast"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Farigiraf",
+   "uso": 12.7,
+   "nature": "Calm",
+   "sp": "31/0/15/0/20/0",
+   "item": "Sitrus Berry",
+   "ability": "Armor Tail",
+   "golpes_de_ataque": [
+    "Psychic",
+    "Thunderbolt",
+    "Hyper Voice",
+    "Expanding Force"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Pelipper",
+   "uso": 11.9,
+   "nature": "Timid",
+   "sp": "0/0/0/32/2/32",
+   "item": "Sitrus Berry",
+   "ability": "Drizzle",
+   "golpes_de_ataque": [
+    "Hurricane",
+    "Weather Ball",
+    "Muddy Water"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Raichu-Mega-Y",
+   "uso": 11.1,
+   "nature": "Timid",
+   "sp": "32/0/11/0/0/23",
+   "item": "Raichunite Y",
+   "ability": "No Guard",
+   "golpes_de_ataque": [
+    "Zap Cannon",
+    "Focus Blast",
+    "Fake Out"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Gardevoir-Mega",
+   "uso": 10.0,
+   "nature": "Modest",
+   "sp": "0/0/2/32/0/32",
+   "item": "Gardevoirite",
+   "ability": "Pixilate",
+   "golpes_de_ataque": [
+    "Hyper Voice",
+    "Expanding Force",
+    "Psychic",
+    "Shadow Ball"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Gholdengo",
+   "uso": 9.6,
+   "nature": "Modest",
+   "sp": "2/0/0/32/0/32",
+   "item": "Life Orb",
+   "ability": "Good as Gold",
+   "golpes_de_ataque": [
+    "Make It Rain",
+    "Shadow Ball"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Armarouge",
+   "uso": 9.4,
+   "nature": "Modest",
+   "sp": "0/0/0/32/2/32",
+   "item": "Focus Sash",
+   "ability": "Weak Armor",
+   "golpes_de_ataque": [
+    "Expanding Force",
+    "Armor Cannon"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Garchomp-Mega-Z",
+   "uso": 8.9,
+   "nature": "Modest",
+   "sp": "2/0/0/32/0/32",
+   "item": "Garchompite Z",
+   "ability": "Levitate",
+   "golpes_de_ataque": [
+    "Power Gem",
+    "Earth Power",
+    "Draco Meteor",
+    "Dragon Pulse"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Staraptor-Mega",
+   "uso": 8.7,
+   "nature": "Jolly",
+   "sp": "29/1/0/0/4/32",
+   "item": "Staraptite",
+   "ability": "Contrary",
+   "golpes_de_ataque": [
+    "Close Combat",
+    "Brave Bird"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Sylveon",
+   "uso": 8.7,
+   "nature": "Modest",
+   "sp": "19/0/1/30/0/16",
+   "item": "Fairy Feather",
+   "ability": "Pixilate",
+   "golpes_de_ataque": [
+    "Hyper Voice",
+    "Hyper Beam",
+    "Quick Attack",
+    "Moonblast"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Volcarona",
+   "uso": 8.5,
+   "nature": "Timid",
+   "sp": "32/0/31/0/0/3",
+   "item": "Grassy Seed",
+   "ability": "Flame Body",
+   "golpes_de_ataque": [
+    "Struggle Bug",
+    "Overheat",
+    "Heat Wave"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Kommo-o",
+   "uso": 8.3,
+   "nature": "Modest",
+   "sp": "27/0/0/32/0/7",
+   "item": "Life Orb",
+   "ability": "Soundproof",
+   "golpes_de_ataque": [
+    "Clanging Scales",
+    "Aura Sphere",
+    "Flamethrower"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Milotic",
+   "uso": 8.1,
+   "nature": "Calm",
+   "sp": "32/0/17/8/5/4",
+   "item": "Leftovers",
+   "ability": "Competitive",
+   "golpes_de_ataque": [
+    "Scald",
+    "Ice Beam",
+    "Muddy Water",
+    "Icy Wind"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Sinistcha",
+   "uso": 8.0,
+   "nature": "Bold",
+   "sp": "32/0/14/0/19/1",
+   "item": "Colbur Berry",
+   "ability": "Hospitality",
+   "golpes_de_ataque": [
+    "Matcha Gotcha"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Froslass-Mega",
+   "uso": 7.7,
+   "nature": "Timid",
+   "sp": "32/0/0/2/0/32",
+   "item": "Froslassite",
+   "ability": "Snow Warning",
+   "golpes_de_ataque": [
+    "Blizzard",
+    "Shadow Ball"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Golisopod-Mega",
+   "uso": 7.5,
+   "nature": "Adamant",
+   "sp": "32/32/0/0/2/0",
+   "item": "Golisopite",
+   "ability": "Tough Claws",
+   "golpes_de_ataque": [
+    "Leech Life",
+    "Iron Head",
+    "Sucker Punch"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Gengar-Mega",
+   "uso": 7.4,
+   "nature": "Modest",
+   "sp": "32/0/6/1/20/7",
+   "item": "Gengarite",
+   "ability": "Shadow Tag",
+   "golpes_de_ataque": [
+    "Shadow Ball",
+    "Sludge Bomb"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Dragonite-Mega",
+   "uso": 6.6,
+   "nature": "Modest",
+   "sp": "2/0/0/32/0/32",
+   "item": "Dragoninite",
+   "ability": "Multiscale",
+   "golpes_de_ataque": [
+    "Dragon Pulse",
+    "Heat Wave"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Primarina",
+   "uso": 6.3,
+   "nature": "Quiet",
+   "sp": "32/0/32/0/2/0",
+   "item": "Leftovers",
+   "ability": "Liquid Voice",
+   "golpes_de_ataque": [
+    "Hyper Voice",
+    "Moonblast"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Basculegion-F",
+   "uso": 5.0,
+   "nature": "Modest",
+   "sp": "2/0/0/32/0/32",
+   "item": "Focus Sash",
+   "ability": "Swift Swim",
+   "golpes_de_ataque": [
+    "Muddy Water",
+    "Shadow Ball",
+    "Ice Beam"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Delphox-Mega",
+   "uso": 4.9,
+   "nature": "Timid",
+   "sp": "10/0/9/15/0/32",
+   "item": "Delphoxite",
+   "ability": "Levitate",
+   "golpes_de_ataque": [
+    "Heat Wave",
+    "Psychic"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Excadrill",
+   "uso": 4.8,
+   "nature": "Adamant",
+   "sp": "2/32/0/0/0/32",
+   "item": "Focus Sash",
+   "ability": "Sand Rush",
+   "golpes_de_ataque": [
+    "Iron Head",
+    "High Horsepower",
+    "Rock Slide",
+    "Earthquake"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Tyranitar-Mega",
+   "uso": 4.7,
+   "nature": "Jolly",
+   "sp": "18/16/0/0/0/32",
+   "item": "Tyranitarite",
+   "ability": "Sand Stream",
+   "golpes_de_ataque": [
+    "Rock Slide",
+    "Knock Off",
+    "Low Kick"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Arcanine-Hisui",
+   "uso": 4.6,
+   "nature": "Jolly",
+   "sp": "2/32/0/0/0/32",
+   "item": "Focus Sash",
+   "ability": "Rock Head",
+   "golpes_de_ataque": [
+    "Flare Blitz",
+    "Extreme Speed",
+    "Head Smash",
+    "Rock Slide"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Torkoal",
+   "uso": 4.6,
+   "nature": "Quiet",
+   "sp": "32/0/0/32/2/0",
+   "item": "Charcoal",
+   "ability": "Drought",
+   "golpes_de_ataque": [
+    "Eruption",
+    "Weather Ball",
+    "Heat Wave",
+    "Earth Power"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Metagross-Mega",
+   "uso": 4.5,
+   "nature": "Jolly",
+   "sp": "2/32/0/0/0/32",
+   "item": "Metagrossite",
+   "ability": "Tough Claws",
+   "golpes_de_ataque": [
+    "Psychic Fangs",
+    "Stomping Tantrum",
+    "Steel Roller",
+    "Body Press"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Grimmsnarl",
+   "uso": 4.3,
+   "nature": "Careful",
+   "sp": "32/0/19/0/15/0",
+   "item": "Light Clay",
+   "ability": "Prankster",
+   "golpes_de_ataque": [
+    "Spirit Break"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Politoed",
+   "uso": 4.2,
+   "nature": "Modest",
+   "sp": "7/0/0/32/0/27",
+   "item": "Sitrus Berry",
+   "ability": "Drizzle",
+   "golpes_de_ataque": [
+    "Weather Ball",
+    "Ice Beam",
+    "Muddy Water"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Indeedee",
+   "uso": 4.2,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Focus Sash",
+   "ability": "Psychic Surge",
+   "golpes_de_ataque": [
+    "Expanding Force",
+    "Mystical Fire",
+    "Hyper Voice"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Raichu-Mega-X",
+   "uso": 3.8,
+   "nature": "Jolly",
+   "sp": "30/0/4/0/0/32",
+   "item": "Raichunite X",
+   "ability": "Electric Surge",
+   "golpes_de_ataque": [
+    "Fake Out",
+    "Volt Tackle",
+    "Volt Switch",
+    "Feint"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Venusaur",
+   "uso": 3.5,
+   "nature": "Modest",
+   "sp": "2/0/0/32/0/32",
+   "item": "Focus Sash",
+   "ability": "Chlorophyll",
+   "golpes_de_ataque": [
+    "Sludge Bomb",
+    "Leaf Storm",
+    "Earth Power"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Camerupt-Mega",
+   "uso": 3.2,
+   "nature": "Quiet",
+   "sp": "32/0/2/32/0/0",
+   "item": "Cameruptite",
+   "ability": "Sheer Force",
+   "golpes_de_ataque": [
+    "Earth Power",
+    "Heat Wave",
+    "Ancient Power"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Swampert-Mega",
+   "uso": 3.2,
+   "nature": "Adamant",
+   "sp": "2/32/0/0/0/32",
+   "item": "Swampertite",
+   "ability": "Swift Swim",
+   "golpes_de_ataque": [
+    "Wave Crash",
+    "Ice Punch",
+    "Earthquake",
+    "High Horsepower"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Glimmora",
+   "uso": 3.0,
+   "nature": "Modest",
+   "sp": "2/0/0/32/0/32",
+   "item": "Life Orb",
+   "ability": "Toxic Debris",
+   "golpes_de_ataque": [
+    "Power Gem",
+    "Sludge Bomb",
+    "Earth Power"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Annihilape",
+   "uso": 2.9,
+   "nature": "Jolly",
+   "sp": "2/32/0/0/0/32",
+   "item": "Choice Scarf",
+   "ability": "Defiant",
+   "golpes_de_ataque": [
+    "Close Combat",
+    "Shadow Claw",
+    "Ice Punch",
+    "Rage Fist"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Pyroar-Mega",
+   "uso": 2.8,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Pyroarite",
+   "ability": "Fire Mane",
+   "golpes_de_ataque": [
+    "Heat Wave",
+    "Overheat",
+    "Solar Beam",
+    "Scorching Sands"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Blastoise-Mega",
+   "uso": 2.7,
+   "nature": "Modest",
+   "sp": "2/0/0/32/0/32",
+   "item": "Blastoisinite",
+   "ability": "Mega Launcher",
+   "golpes_de_ataque": [
+    "Water Spout",
+    "Aura Sphere",
+    "Dark Pulse",
+    "Fake Out"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Tyranitar",
+   "uso": 2.6,
+   "nature": "Adamant",
+   "sp": "30/22/10/0/0/4",
+   "item": "Shuca Berry",
+   "ability": "Sand Stream",
+   "golpes_de_ataque": [
+    "Knock Off",
+    "Rock Slide",
+    "Ice Punch",
+    "Low Kick"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Drampa",
+   "uso": 1.9,
+   "nature": "Quiet",
+   "sp": "32/0/2/32/0/0",
+   "item": "Life Orb",
+   "ability": "Cloud Nine",
+   "golpes_de_ataque": [
+    "Dragon Pulse",
+    "Flamethrower",
+    "Earth Power",
+    "Thunderbolt"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Scovillain-Mega",
+   "uso": 1.8,
+   "nature": "Calm",
+   "sp": "32/0/14/0/20/0",
+   "item": "Scovillainite",
+   "ability": "Spicy Spray",
+   "golpes_de_ataque": [
+    "Overheat",
+    "Giga Drain"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Hippowdon",
+   "uso": 1.7,
+   "nature": "Careful",
+   "sp": "32/0/6/0/28/0",
+   "item": "Leftovers",
+   "ability": "Sand Stream",
+   "golpes_de_ataque": [
+    "High Horsepower",
+    "Stone Edge"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Absol-Mega-Z",
+   "uso": 1.6,
+   "nature": "Jolly",
+   "sp": "2/32/0/0/0/32",
+   "item": "Absolite Z",
+   "ability": "Sharpness",
+   "golpes_de_ataque": [
+    "Night Slash",
+    "Close Combat",
+    "Psycho Cut",
+    "Shadow Claw"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Glimmora-Mega",
+   "uso": 1.6,
+   "nature": "Modest",
+   "sp": "2/0/0/32/0/32",
+   "item": "Glimmoranite",
+   "ability": "Adaptability",
+   "golpes_de_ataque": [
+    "Power Gem",
+    "Sludge Bomb",
+    "Earth Power"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Toxapex",
+   "uso": 1.5,
+   "nature": "Bold",
+   "sp": "32/0/8/0/26/0",
+   "item": "Leftovers",
+   "ability": "Regenerator",
+   "golpes_de_ataque": [
+    "Infestation"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Garchomp-Mega",
+   "uso": 1.4,
+   "nature": "Adamant",
+   "sp": "9/20/0/0/22/15",
+   "item": "Garchompite",
+   "ability": "Sand Force",
+   "golpes_de_ataque": [
+    "Stomping Tantrum",
+    "Rock Slide",
+    "Scale Shot",
+    "Dragon Claw"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Aerodactyl-Mega",
+   "uso": 1.4,
+   "nature": "Jolly",
+   "sp": "28/3/2/0/1/32",
+   "item": "Aerodactylite",
+   "ability": "Tough Claws",
+   "golpes_de_ataque": [
+    "Rock Slide",
+    "Dual Wingbeat",
+    "Ice Fang"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Espathra",
+   "uso": 1.3,
+   "nature": "Bold",
+   "sp": "30/0/30/0/4/2",
+   "item": "Psychic Seed",
+   "ability": "Speed Boost",
+   "golpes_de_ataque": [
+    "Lumina Crash"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Talonflame",
+   "uso": 1.3,
+   "nature": "Jolly",
+   "sp": "2/32/0/0/0/32",
+   "item": "Sharp Beak",
+   "ability": "Gale Wings",
+   "golpes_de_ataque": [
+    "Flare Blitz",
+    "Brave Bird",
+    "Dual Wingbeat",
+    "Acrobatics"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Lycanroc",
+   "uso": 1.3,
+   "nature": "Adamant",
+   "sp": "0/32/0/0/2/32",
+   "item": "Focus Sash",
+   "ability": "Sand Rush",
+   "golpes_de_ataque": [
+    "Rock Slide",
+    "Close Combat",
+    "Psychic Fangs"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Maushold",
+   "uso": 1.3,
+   "nature": "Timid",
+   "sp": "32/0/2/0/0/32",
+   "item": "Chople Berry",
+   "ability": "Friend Guard",
+   "golpes_de_ataque": [
+    "Super Fang",
+    "Population Bomb"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Ceruledge",
+   "uso": 1.2,
+   "nature": "Adamant",
+   "sp": "31/32/3/0/0/0",
+   "item": "Grassy Seed",
+   "ability": "Flash Fire",
+   "golpes_de_ataque": [
+    "Bitter Blade",
+    "Shadow Sneak"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Ninetales-Alola",
+   "uso": 1.2,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Choice Scarf",
+   "ability": "Snow Warning",
+   "golpes_de_ataque": [
+    "Blizzard",
+    "Freeze-Dry",
+    "Icy Wind",
+    "Moonblast"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Hatterene",
+   "uso": 1.1,
+   "nature": "Quiet",
+   "sp": "32/0/2/32/0/0",
+   "item": "Life Orb",
+   "ability": "Magic Bounce",
+   "golpes_de_ataque": [
+    "Dazzling Gleam",
+    "Expanding Force"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Dragapult",
+   "uso": 1.1,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Life Orb",
+   "ability": "Clear Body",
+   "golpes_de_ataque": [
+    "Draco Meteor",
+    "Shadow Ball",
+    "Dragon Darts"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Ninetales",
+   "uso": 1.0,
+   "nature": "Modest",
+   "sp": "1/0/1/32/0/32",
+   "item": "Choice Scarf",
+   "ability": "Drought",
+   "golpes_de_ataque": [
+    "Heat Wave",
+    "Solar Beam",
+    "Overheat"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Meowstic-F-Mega",
+   "uso": 1.0,
+   "nature": "Timid",
+   "sp": "2/0/4/31/0/29",
+   "item": "Meowsticite",
+   "ability": "Trace",
+   "golpes_de_ataque": [
+    "Expanding Force",
+    "Thunderbolt",
+    "Fake Out"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Corviknight",
+   "uso": 1.0,
+   "nature": "Careful",
+   "sp": "32/1/1/0/15/17",
+   "item": "Leftovers",
+   "ability": "Mirror Armor",
+   "golpes_de_ataque": [
+    "Brave Bird",
+    "Body Press",
+    "Iron Head",
+    "Power Trip"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Lucario-Mega-Z",
+   "uso": 1.0,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Lucarionite Z",
+   "ability": "Aura Guard",
+   "golpes_de_ataque": [
+    "Aura Sphere",
+    "Flash Cannon",
+    "Dark Pulse",
+    "Terrain Pulse"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Vivillon",
+   "uso": 0.9,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Focus Sash",
+   "ability": "Compound Eyes",
+   "golpes_de_ataque": [
+    "Hurricane",
+    "Pollen Puff"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Zoroark-Hisui",
+   "uso": 0.9,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Life Orb",
+   "ability": "Illusion",
+   "golpes_de_ataque": [
+    "Icy Wind",
+    "Hyper Voice",
+    "Shadow Ball",
+    "Hyper Beam"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Venusaur-Mega",
+   "uso": 0.9,
+   "nature": "Hardy",
+   "sp": "32/0/13/18/0/3",
+   "item": "Venusaurite",
+   "ability": "Thick Fat",
+   "golpes_de_ataque": [
+    "Sludge Bomb",
+    "Giga Drain",
+    "Earth Power"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Rotom-Wash",
+   "uso": 0.9,
+   "nature": "Modest",
+   "sp": "32/0/4/8/16/6",
+   "item": "Sitrus Berry",
+   "ability": "Levitate",
+   "golpes_de_ataque": [
+    "Hydro Pump",
+    "Thunderbolt",
+    "Volt Switch",
+    "Electroweb"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Baxcalibur-Mega",
+   "uso": 0.9,
+   "nature": "Adamant",
+   "sp": "18/25/1/0/17/5",
+   "item": "Baxcalibrite",
+   "ability": "Thermal Exchange",
+   "golpes_de_ataque": [
+    "Glaive Rush",
+    "Ice Shard",
+    "Icicle Crash",
+    "High Horsepower"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Mawile-Mega",
+   "uso": 0.8,
+   "nature": "Brave",
+   "sp": "32/32/0/0/2/0",
+   "item": "Mawilite",
+   "ability": "Huge Power",
+   "golpes_de_ataque": [
+    "Play Rough",
+    "Sucker Punch",
+    "Iron Head",
+    "Rock Slide"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Aerodactyl",
+   "uso": 0.8,
+   "nature": "Jolly",
+   "sp": "2/32/0/0/0/32",
+   "item": "Focus Sash",
+   "ability": "Unnerve",
+   "golpes_de_ataque": [
+    "Rock Slide",
+    "Dual Wingbeat"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Blaziken-Mega",
+   "uso": 0.8,
+   "nature": "Adamant",
+   "sp": "2/32/0/0/0/32",
+   "item": "Blazikenite",
+   "ability": "Speed Boost",
+   "golpes_de_ataque": [
+    "Flare Blitz",
+    "Close Combat",
+    "Rock Slide"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Sableye",
+   "uso": 0.8,
+   "nature": "Calm",
+   "sp": "32/0/2/0/32/0",
+   "item": "Light Clay",
+   "ability": "Prankster",
+   "golpes_de_ataque": [
+    "Fake Out",
+    "Foul Play"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Gallade",
+   "uso": 0.7,
+   "nature": "Adamant",
+   "sp": "2/32/0/0/0/32",
+   "item": "Focus Sash",
+   "ability": "Sharpness",
+   "golpes_de_ataque": [
+    "Sacred Sword",
+    "Psycho Cut",
+    "Night Slash"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Dragonite",
+   "uso": 0.7,
+   "nature": "Adamant",
+   "sp": "29/32/0/0/0/5",
+   "item": "Life Orb",
+   "ability": "Inner Focus",
+   "golpes_de_ataque": [
+    "Dragon Claw",
+    "Extreme Speed",
+    "Low Kick",
+    "Superpower"
+   ],
+   "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Heatran",
+   "uso": null,
+   "nature": "Modest",
+   "sp": "32/0/0/32/2/0",
+   "item": "Leftovers",
+   "ability": "Flash Fire",
+   "golpes_de_ataque": [
+    "Heat Wave",
+    "Earth Power",
+    "Flash Cannon",
+    "Magma Storm"
+   ],
+   "fonte": "assumido (Pikalytics M-D dez/2026: 2º mais usado)"
+  },
+  {
+   "species": "Regidrago",
+   "uso": null,
+   "nature": "Modest",
+   "sp": "32/0/0/32/2/0",
+   "item": "Choice Specs",
+   "ability": "Dragon's Maw",
+   "golpes_de_ataque": [
+    "Dragon Energy",
+    "Draco Meteor",
+    "Earth Power"
+   ],
+   "fonte": "assumido (Pikalytics M-D dez/2026: top 5)"
+  },
+  {
+   "species": "Regieleki",
+   "uso": null,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Life Orb",
+   "ability": "Transistor",
+   "golpes_de_ataque": [
+    "Thunderbolt",
+    "Electroweb",
+    "Volt Switch"
+   ],
+   "fonte": "assumido (Pikalytics M-D dez/2026: top 10)"
+  },
+  {
+   "species": "Dondozo",
+   "uso": null,
+   "nature": "Adamant",
+   "sp": "32/32/0/0/2/0",
+   "item": "Leftovers",
+   "ability": "Oblivious",
+   "golpes_de_ataque": [
+    "Wave Crash",
+    "Order Up",
+    "Earthquake"
+   ],
+   "fonte": "assumido (Pikalytics M-D dez/2026: top 20)"
+  },
+  {
+   "species": "Tatsugiri",
+   "uso": null,
+   "nature": "Modest",
+   "sp": "2/0/0/32/0/32",
+   "item": "Choice Scarf",
+   "ability": "Commander",
+   "golpes_de_ataque": [
+    "Draco Meteor",
+    "Muddy Water",
+    "Icy Wind"
+   ],
+   "fonte": "assumido (Pikalytics M-D dez/2026: top 20)"
+  },
+  {
+   "species": "Latios",
+   "uso": null,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Choice Specs",
+   "ability": "Levitate",
+   "golpes_de_ataque": [
+    "Draco Meteor",
+    "Luster Purge",
+    "Psyshock",
+    "Ice Beam"
+   ],
+   "fonte": "assumido (Pikalytics M-D dez/2026: top 25)"
+  },
+  {
+   "species": "Greninja-Bond",
+   "uso": null,
+   "nature": "Timid",
+   "sp": "2/0/0/32/0/32",
+   "item": "Life Orb",
+   "ability": "Battle Bond",
+   "golpes_de_ataque": [
+    "Water Shuriken",
+    "Dark Pulse",
+    "Ice Beam"
+   ],
+   "fonte": "assumido (destacado pelo Wisp Coach)"
+  },
+  {
+   "species": "Registeel",
+   "uso": null,
+   "nature": "Careful",
+   "sp": "32/0/2/0/32/0",
+   "item": "Leftovers",
+   "ability": "Clear Body",
+   "golpes_de_ataque": [
+    "Iron Head",
+    "Body Press"
+   ],
+   "fonte": "assumido (aparece nos times evoluídos do Wisp Coach)"
+  },
+  {
+   "species": "Terrakion",
+   "uso": null,
+   "nature": "Jolly",
+   "sp": "2/32/0/0/0/32",
+   "item": "Focus Sash",
+   "ability": "Justified",
+   "golpes_de_ataque": [
+    "Close Combat",
+    "Rock Slide",
+    "Head Smash"
+   ],
+   "fonte": "assumido"
+  }
+ ]
+}

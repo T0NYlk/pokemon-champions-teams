@@ -48,6 +48,20 @@ Ordem de uso (do mais usado ao menos), com taxa de vitória:
 
 **Time campeão mais recente:** Sneasler, Rillaboom, Mega Salamence, Heatran, Mega Raichu Y, Primarina (12-0, torneio "Covert Cloak Champions #1").
 
+## Visão da IA do Wisp Coach (consultado em 07/12/2026)
+
+O Wisp Coach (wispcoach.com) é uma IA que joga a M-D e evoluiu times em 170 milhões de partidas simuladas contra 486 times do meta. É uma opinião a mais, não verdade absoluta: ela treina contra si mesma e diverge dos humanos.
+
+- **Times evoluídos com maior vitória contra o meta (parte gratuita):**
+  - Heatran, Ninetales-Alola, Basculegion, Staraptor, Farigiraf, Regidrago: 71,6%;
+  - Heatran, Floette-Eternal, Regieleki, Staraptor, Basculegion, Regidrago: 67,1%;
+  - Basculegion, Primarina, Ninetales-Alola, Registeel, Heatran, Latios: 63,8%;
+  - Greninja-Bond, Registeel, Heatran, Staraptor, Ninetales-Alola, Regidrago: 63,5%;
+  - Heatran, Dondozo, Tatsugiri-Stretchy, Ninetales-Alola, Staraptor, Rillaboom: 61,5%.
+- **Padrões:** Heatran e Ninetales-Alola aparecem em quase todos os times evoluídos; Staraptor (Intimidate) e Registeel aparecem bastante; Regidrago é o atacante mais recorrente.
+- **Bulk:** a evolução levou quase todos os sets a investir mais em defesa do que em velocidade/ataque máximos.
+- **Divergência:** a IA coloca o Rillaboom abaixo do topo, enquanto nos dados humanos ele é o mais usado.
+
 ## Leitura do meta
 
 1. **Heatran entrou direto no top 2.** Ele é a resposta natural às Fadas e ao Gelo e é imune a Fogo. Consequência: Terra (Garchomp, Mega Garchomp Z, Excadrill), Lutador (Sneasler) e Água especial ficam mais valiosos.

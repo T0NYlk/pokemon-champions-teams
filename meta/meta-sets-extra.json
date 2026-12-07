@@ -1,0 +1,14 @@
+{
+ "descricao": "Sets ASSUMIDOS para Pokémon relevantes que ainda não têm estatística mensal do Smogon (novos da regulação). Só entram em meta-sets.json se o Pokémon não estiver nos dados reais. Revisar na revisão mensal (CLAUDE.md).",
+ "sets": [
+  {"species": "Heatran", "uso": null, "nature": "Modest", "sp": "32/0/0/32/2/0", "item": "Leftovers", "ability": "Flash Fire", "golpes_de_ataque": ["Heat Wave", "Earth Power", "Flash Cannon", "Magma Storm"], "fonte": "assumido (Pikalytics M-D dez/2026: 2º mais usado)"},
+  {"species": "Regidrago", "uso": null, "nature": "Modest", "sp": "32/0/0/32/2/0", "item": "Choice Specs", "ability": "Dragon's Maw", "golpes_de_ataque": ["Dragon Energy", "Draco Meteor", "Earth Power"], "fonte": "assumido (Pikalytics M-D dez/2026: top 5)"},
+  {"species": "Regieleki", "uso": null, "nature": "Timid", "sp": "2/0/0/32/0/32", "item": "Life Orb", "ability": "Transistor", "golpes_de_ataque": ["Thunderbolt", "Electroweb", "Volt Switch"], "fonte": "assumido (Pikalytics M-D dez/2026: top 10)"},
+  {"species": "Dondozo", "uso": null, "nature": "Adamant", "sp": "32/32/0/0/2/0", "item": "Leftovers", "ability": "Oblivious", "golpes_de_ataque": ["Wave Crash", "Order Up", "Earthquake"], "fonte": "assumido (Pikalytics M-D dez/2026: top 20)"},
+  {"species": "Tatsugiri", "uso": null, "nature": "Modest", "sp": "2/0/0/32/0/32", "item": "Choice Scarf", "ability": "Commander", "golpes_de_ataque": ["Draco Meteor", "Muddy Water", "Icy Wind"], "fonte": "assumido (Pikalytics M-D dez/2026: top 20)"},
+  {"species": "Latios", "uso": null, "nature": "Timid", "sp": "2/0/0/32/0/32", "item": "Choice Specs", "ability": "Levitate", "golpes_de_ataque": ["Draco Meteor", "Luster Purge", "Psyshock", "Ice Beam"], "fonte": "assumido (Pikalytics M-D dez/2026: top 25)"},
+  {"species": "Greninja-Bond", "uso": null, "nature": "Timid", "sp": "2/0/0/32/0/32", "item": "Life Orb", "ability": "Battle Bond", "golpes_de_ataque": ["Water Shuriken", "Dark Pulse", "Ice Beam"], "fonte": "assumido (destacado pelo Wisp Coach)"},
+  {"species": "Registeel", "uso": null, "nature": "Careful", "sp": "32/0/2/0/32/0", "item": "Leftovers", "ability": "Clear Body", "golpes_de_ataque": ["Iron Head", "Body Press"], "fonte": "assumido (aparece nos times evoluídos do Wisp Coach)"},
+  {"species": "Terrakion", "uso": null, "nature": "Jolly", "sp": "2/32/0/0/0/32", "item": "Focus Sash", "ability": "Justified", "golpes_de_ataque": ["Close Combat", "Rock Slide", "Head Smash"], "fonte": "assumido"}
+ ]
+}

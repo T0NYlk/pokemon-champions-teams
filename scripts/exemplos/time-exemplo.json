@@ -391,5 +391,36 @@
   "ajustes": [
     "Muito Trick Room no seu ranked? Leve Whimsicott + Heatran: dois Taunts contra quem monta o Trick Room.",
     "Se o Encore estiver rendendo pouco, troque por Helping Hand para aumentar o dano do Dondozo e do Heatran."
-  ]
+  ],
+  "matriz_turno1": {
+    "abertura": "Ninetales-Alola + Rillaboom contra Sneasler + Rillaboom",
+    "planos": [
+      {
+        "nome": "Plano A (Veil direto)",
+        "acao": "Aurora Veil + Fake Out no Sneasler"
+      },
+      {
+        "nome": "Plano B (seguro)",
+        "acao": "Protect na Ninetales + Fake Out no Rillaboom deles"
+      }
+    ],
+    "respostas": [
+      "usa Fake Out na Ninetales",
+      "ataca a Ninetales com o Sneasler e o Rillaboom",
+      "dá Protect no Sneasler"
+    ],
+    "resultados": [
+      [
+        "Ruim: o Veil não sai e você perdeu o turno da Ninetales.",
+        "Ótimo: o Sneasler não age e o Veil sobe; a Ninetales aguenta o resto atrás do Veil.",
+        "Médio: o Veil sobe, mas o Fake Out foi gasto no Protect."
+      ],
+      [
+        "Ótimo: o Fake Out deles bate no Protect e o seu trava o Rillaboom deles.",
+        "Bom: a Ninetales se protege, mas o Sneasler fica livre para o próximo turno.",
+        "Neutro: ninguém ganha nada; no turno 2 você repete a leitura."
+      ]
+    ],
+    "como_misturar": "Contra quem abre com dois Fake Outs, comece mais pelo Plano B. Contra quem quase nunca usa Fake Out na Ninetales, o Plano A é melhor. Não repita o mesmo plano em todas as partidas, senão o adversário que já te enfrentou aprende a ler."
+  }
 }

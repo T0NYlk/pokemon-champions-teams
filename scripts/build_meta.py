@@ -99,4 +99,43 @@ for name, x in ranked[:40]:
     L.append("")
 os.makedirs(OUT, exist_ok=True)
 open(os.path.join(OUT, "uso-showdown.md"), "w", encoding="utf-8", newline="\n").write("\n".join(L))
+
+# ---------------------------------------------------------------- sets do meta para a calculadora
+MOVES_INFO = json.load(open(os.path.join(JD, "moves.json"), encoding="utf-8"))
+ITEMS_INFO = json.load(open(os.path.join(JD, "items.json"), encoding="utf-8"))
+LEGAL = {re.sub(r"[^a-z0-9]", "", f["name"].lower())
+         for p in json.load(open(os.path.join(JD, "pokemon.json"), encoding="utf-8"))["pokemon"] for f in p["forms"]}
+tid = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
+
+sets = []
+for name, x in ranked:
+    if len(sets) >= 80:
+        break
+    if tid(name) not in LEGAL:
+        continue
+    tot = sum(x["Abilities"].values()) or 1
+    spread = max(x["Spreads"].items(), key=lambda kv: kv[1])[0] if x["Spreads"] else "Hardy:0/0/0/0/0/0"
+    nature, sp = spread.split(":")
+    item = next((k for k, _ in sorted(x["Items"].items(), key=lambda kv: -kv[1]) if k in ITEMS_INFO), None)
+    ability = max(x["Abilities"].items(), key=lambda kv: kv[1])[0] if x["Abilities"] else None
+    moves_sorted = sorted(x["Moves"].items(), key=lambda kv: -kv[1])
+    ataques = [MOVES_INFO[m]["name"] for m, w in moves_sorted
+               if m in MOVES_INFO and MOVES_INFO[m]["category"] != "Status" and w / tot >= 0.15][:4]
+    sets.append({
+        "species": name, "uso": round(100 * x["usage"], 1), "nature": nature, "sp": sp,
+        "item": ITEMS_INFO[item]["name"] if item else None, "ability": nm(ability) if ability else None,
+        "golpes_de_ataque": ataques, "fonte": f"smogon {d['info']['metagame']} {month}",
+    })
+
+extra_path = os.path.join(OUT, "meta-sets-extra.json")
+if os.path.exists(extra_path):
+    have = {tid(s["species"]) for s in sets}
+    for e in json.load(open(extra_path, encoding="utf-8"))["sets"]:
+        if tid(e["species"]) not in have and tid(e["species"]) in LEGAL:
+            sets.append({**e, "fonte": e.get("fonte", "manual (meta-sets-extra.json)")})
+
+json.dump({"gerado": now, "formato": d["info"]["metagame"], "mes": month,
+           "aviso": fallback_note.replace("*", "").strip() or None, "sets": sets},
+          open(os.path.join(OUT, "meta-sets.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+print(f"meta-sets: {len(sets)} sets")
 print(f"meta: {d['info']['metagame']} {month} cutoff {cutoff}, {len(data)} Pokémon")

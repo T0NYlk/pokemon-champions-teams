@@ -37,7 +37,7 @@ jobs:
           # ignora mudanças que são só a data de geração
           git add -A data meta
           if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
-          REAL=$(git diff --cached -U0 | grep -E '^[+-][^+-]' | grep -vE 'Gerado automaticamente|"generated"|showdown_commit|commit `' | wc -l)
+          REAL=$(git diff --cached -U0 | grep -E '^[+-][^+-]' | grep -vE 'Gerado automaticamente|"generated"|"gerado"|showdown_commit|commit `' | wc -l)
           if [ "$REAL" -eq 0 ]; then echo "Só a data mudou; sem commit."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

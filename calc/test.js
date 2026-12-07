@@ -100,5 +100,19 @@ const {cmdVelocidade} = require('./calc.js');
 const vel = cmdVelocidade(['Incineroar'])[0];
 ok(vel['neutra, 32 SP'] === 112 && vel['natureza +, 32 SP (máximo)'] === 123, 'Incineroar: 112 neutro / 123 máximo', vel);
 
+// 9. Contra o meta (defesa e ataque)
+const {cmdMeta} = require('./calc.js');
+const md = cmdMeta({modo: 'defesa', top: 30, pokemon: {species: 'Ninetales-Alola', nature: 'Timid', sp: '32/0/0/8/0/26'}});
+const totalMd = Object.values(md.resumo).reduce((a, b) => a + b, 0);
+ok(totalMd >= 30 && md.grupos['OHKO garantido'].some(x => /Sneasler/.test(x.ameaca)),
+  'meta defesa: Sneasler derruba a Ninetales sem Veil', md.resumo);
+ok(Array.isArray(md.metas_sugeridas_para_spread) && md.metas_sugeridas_para_spread.every(s => s.tipo === 'aguentar'),
+  'meta defesa sugere metas de spread', md.metas_sugeridas_para_spread.length);
+const ma = cmdMeta({modo: 'ataque', top: 30, golpe: 'Earth Power',
+  pokemon: {species: 'Heatran', nature: 'Modest', sp: '16/0/0/32/0/18'}});
+const todosAlvos = Object.values(ma.grupos).flat().map(x => x.alvo).join(' ');
+ok(/Regieleki/.test(todosAlvos) && /Heatran/.test(todosAlvos), 'meta inclui os Pokémon novos da regulação (sets assumidos)');
+ok(ma.grupos['imune ou sem dano'].length > 0, 'meta ataque separa imunes (Voador/Levitate)', ma.grupos['imune ou sem dano'].length);
+
 console.log(falhas ?`\n${falhas} teste(s) falharam` : '\nTodos os testes passaram');
 process.exit(falhas ? 1 : 0);

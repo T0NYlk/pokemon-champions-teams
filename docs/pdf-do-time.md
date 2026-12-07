@@ -25,6 +25,8 @@ O PDF é para alguém ler e entender o time **sem ter visto a conversa**. Então
 - **Exemplos são obrigatórios:** pelo menos 2 em `exemplos`, cada um com uma situação real (o que o adversário trouxe), 2 a 4 turnos explicados e uma lição.
 - Todos os números de dano vêm de `calculos`, que o gerador roda na calculadora. Em cada cálculo, escreva o `comentario` explicando em uma frase o que o número significa para o jogo.
 - Spreads justificados com as metas do otimizador (`node calc/calc.js spread`).
+- Antes de fechar os spreads, rode `node calc/calc.js meta` (defesa e ataque) para cada Pokémon: os grupos OHKO/2HKO contra os ~70 mais usados entram na seção de matchups, e as metas sugeridas alimentam o `spread` (bulk primeiro).
+- A matriz de decisão do turno 1 (`matriz_turno1`) é obrigatória: sem probabilidades inventadas, descreva o resultado de cada cruzamento.
 
 ## Formato do JSON
 
@@ -41,6 +43,7 @@ O PDF é para alguém ler e entender o time **sem ter visto a conversa**. Então
 | `velocidade_referencias` | sim | Nomes das ameaças para o gráfico de velocidade |
 | `velocidade_texto` | não | Comentário sobre a ordem de velocidade |
 | `aberturas` | sim | `[{dupla, banco, turno1, turno2, quando}]`, mínimo 3 |
+| `matriz_turno1` | sim | `{abertura, planos: [{nome, acao}], respostas: [...], resultados: [[texto por resposta] por plano], como_misturar}`: o que acontece em cada cruzamento plano x resposta do adversário e quando alternar |
 | `exemplos` | sim | `[{titulo, situacao, turnos: [...], licao}]`, mínimo 2 |
 | `previa` | sim | `[{adversario, leve, abertura}]` |
 | `matchups` | sim | `[{ameaca, perigo, como}]`, as ~6–8 maiores ameaças |

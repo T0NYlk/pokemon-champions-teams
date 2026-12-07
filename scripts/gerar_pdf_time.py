@@ -545,6 +545,24 @@ def gerar(time, saida):
                            a.get("quando", "")] for a in time["aberturas"]],
                          [30 * mm, 26 * mm, (W - 86 * mm) / 2, (W - 86 * mm) / 2, 30 * mm])]
 
+    # ---------- matriz de decisão do turno 1
+    mz = time.get("matriz_turno1")
+    if mz:
+        bloco = [P("Matriz de decisão do turno 1", "h2"),
+                 P(f"<b>Abertura:</b> {md(mz.get('abertura', ''))}. Em Doubles os dois lados escolhem ao mesmo tempo: "
+                   "nenhuma jogada é a certa sempre. Veja o que acontece em cada cruzamento e varie para não ficar previsível.", "p")]
+        planos = mz["planos"]
+        respostas = mz["respostas"]
+        cab = ["Seu plano"] + [f"Se o adversário: {r}" for r in respostas]
+        linhas_m = []
+        for i, pl in enumerate(planos):
+            linhas_m.append([f"**{pl['nome']}**: {pl.get('acao', '')}"] + [mz["resultados"][i][j] for j in range(len(respostas))])
+        larg_r = (W - 50 * mm) / max(1, len(respostas))
+        bloco.append(tabela(cab, linhas_m, [50 * mm] + [larg_r] * len(respostas)))
+        if mz.get("como_misturar"):
+            bloco.append(P("<b>Como variar:</b> " + md(mz["como_misturar"]), "dica"))
+        story += [KeepTogether(bloco)]
+
     # ---------- exemplos de partida
     if time.get("exemplos"):
         story += [PageBreak(), P("7. Exemplos de partida, turno a turno", "h1"),

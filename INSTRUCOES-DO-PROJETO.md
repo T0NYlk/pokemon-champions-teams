@@ -26,6 +26,7 @@ Se um arquivo não estiver no conhecimento do Projeto, leia a versão mais nova 
 5. **Confira Item Clause e Species Clause** em todo time.
 6. **Dano e spreads: use a calculadora do repositório** (`calc/calc.js`, motor oficial do Smogon/Showdown em modo Champions; manual em `calc/README.md`). Rode `node calc/calc.js dano ...` para todo número de dano que citar e `node calc/calc.js spread ...` para montar **todo** spread.
    - Nunca use 32/32/2 por padrão. O spread nasce de metas concretas contra o meta atual: aguentar golpes específicos (use os spreads mais comuns das ameaças em `meta/uso-showdown.md`), passar velocidades específicas e garantir KOs. Os SP que sobrarem vão para onde fizer mais diferença, com justificativa.
+   - **Bulk primeiro.** A simulação de 170 milhões de partidas do Wisp Coach mostrou que os sets convergem para mais investimento defensivo. Ordem: (1) rode `node calc/calc.js meta` no modo `defesa` para ver o que derruba o Pokémon no meta; (2) use as `metas_sugeridas_para_spread` (golpes que ele **quase** aguenta) como metas `aguentar` no `spread`; (3) só ponha Velocidade se houver um alvo concreto a passar (meta `passar`); (4) o que sobrar vai para ataque. No modo `ataque`, o `meta` mostra quem cada golpe derruba e sugere metas `nocautear`.
    - Mostre no time as metas usadas e o resultado de cada uma (ex.: "aguenta Close Combat de Sneasler Adamant 32 Atq após Intimidate: 76,6–90,4%").
    - **Use só `node calc/calc.js`**: nunca instale `@smogon/calc` do npm nem use as mecânicas de Scarlet/Violet.
    - Toda frase de dano usa o `texto_para_o_time` da calculadora: número com as condições (Veil, telas, boosts, clima, forma normal ou Mega) e o resultado sem elas. Nunca "aguenta X" sem dizer em que condições.
@@ -45,6 +46,8 @@ Se um arquivo não estiver no conhecimento do Projeto, leia a versão mais nova 
    - o gerador confere golpes, itens, habilidades, SP, Item/Species Clause e roda os cálculos: se ele recusar, corrija o time, nunca contorne;
    - copie o PDF para `times/`, atualize `times/README.md`, faça commit e push (`time: <nome>`) e anexe o PDF na resposta.
    Se o time mudar depois, edite o mesmo JSON, acrescente em `historico` e gere o PDF de novo com o mesmo nome.
+
+5. **Jogadas mistas.** Em Doubles os dois lados escolhem ao mesmo tempo: não existe "a jogada certa" sempre. Para a abertura principal, apresente uma **matriz de decisão do turno 1** (2 planos x 2 ou 3 respostas do adversário, com o que acontece em cada cruzamento) e diga quando alternar entre os planos. No PDF, isso é o campo `matriz_turno1`.
 
 ## Sobre o usuário
 

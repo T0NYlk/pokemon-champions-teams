@@ -79,6 +79,19 @@ O resumo vem no formato do Showdown (formato: `<SP e habilidade do atacante> <go
 
 A saída traz, para cada natureza: se é possível, o spread final, o mínimo exigido pelas metas, os SP que sobraram, os atributos finais e a checagem de cada meta com o spread completo.
 
+## `meta`: contra os ~70 mais usados de uma vez
+
+```json
+{"modo": "defesa", "pokemon": {set}, "top": 70, "campo": {}}
+{"modo": "ataque", "pokemon": {set}, "golpe": "Earth Power", "top": 70}
+```
+
+Usa `meta/meta-sets.json` (set mais comum de cada Pokémon do meta, gerado todo mês, mais os sets **assumidos** de Pokémon novos em `meta/meta-sets-extra.json`). Agrupa em OHKO garantido / OHKO possível / 2HKO garantido / 2HKO possível / 3HKO / 4HKO+ / imune.
+- **defesa:** para cada ameaça, o golpe dela que mais machuca o seu Pokémon. `metas_sugeridas_para_spread` traz, prontas para o `spread`, as metas `aguentar` dos golpes que ele quase aguenta.
+- **ataque:** quem o seu golpe derruba. `metas_sugeridas_para_spread` traz metas `nocautear` dos alvos que ficam perto do OHKO.
+
+**Bulk primeiro:** monte o spread começando pelas metas de sobrevivência sugeridas; Velocidade só com alvo concreto; o resto em ataque.
+
 ## Regras para não errar
 
 1. Use **somente** `node calc/calc.js`. Não instale `@smogon/calc` do npm nem use outra calculadora: a versão do npm não tem a M-D nem todas as mudanças do Champions.

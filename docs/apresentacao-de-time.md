@@ -76,6 +76,10 @@ Tabela do time do mais rápido ao mais lento, com a velocidade final e o que cad
 
 Pelo menos 3 aberturas: a principal, uma alternativa e uma contra o arquétipo que mais incomoda o time.
 
+### Matriz de decisão do turno 1
+
+Para a abertura principal: 2 planos seus x 2 ou 3 respostas do adversário (ex.: atacar, Protect, Fake Out em quem), com o resultado de cada cruzamento e uma regra de quando usar cada plano. Objetivo: não ficar previsível (ideia de equilíbrio de Nash, usada pela IA do Wisp Coach).
+
 ## 7. Prévia do time: quem levar
 
 | Tipo de adversário | Leve estes 4 | Abertura |
