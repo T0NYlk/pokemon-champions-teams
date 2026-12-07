@@ -1,0 +1,585 @@
+{
+  "nome": "Corte Crítico",
+  "tipo": "Criativo",
+  "arquetipo": "Sirfetch'd com crítico garantido (Leek + Focus Energy ou Dragon Cheer), Trick Room opcional",
+  "dificuldade": "Média",
+  "resumo_rapido": "Proteja o Sirfetch'd por um turno (Follow Me e Psychic Terrain) ou dê a ele Dragon Cheer, e todo golpe dele vira crítico: Close Combat e Brave Bird passam a ignorar Reflect, Aurora Veil e aumentos de Defesa.",
+  "ideia": [
+    "O ás é o **Sirfetch'd** segurando o **Leek** (item exclusivo dele e do Farfetch'd: +2 no estágio de crítico). Sozinho, o Leek já dá **50% de chance de crítico** em cada golpe. Somando **Focus Energy** (+2) ou a **Dragon Cheer** de um aliado (+1 para quem não é Dragão), ele chega ao estágio 3, que é **crítico garantido**.",
+    "Crítico no Champions dá 1,5x de dano e, mais importante, **ignora Reflect, Light Screen, Aurora Veil e aumentos de Defesa do alvo** (ex.: Stamina do Archaludon, Iron Defense). Um Close Combat crítico do Sirfetch'd mata Kingambit, Incineroar, Heatran, Gholdengo e Archaludon +2 de uma vez.",
+    "A habilidade **Scrappy** deixa o Sirfetch'd imune a Intimidate (o Incineroar não atrapalha) e faz o Close Combat acertar Fantasmas (Gholdengo, Froslass, Basculegion).",
+    "Por que Sirfetch'd e não Farfetch'd: na base do Champions só existem o Farfetch'd de Kanto e o Sirfetch'd (o Farfetch'd de Galar não é legal). O Sirfetch'd tem 135 de Ataque contra 90, mais bulk e Scrappy. Ele **não aprende Fake Out**, então a proteção vem dos parceiros.",
+    "O resto do time cobre o que ele não faz: **Indeedee-F** (Follow Me, Trick Room e Psychic Terrain contra Fake Out), **Regidrago** (Dragon Cheer e dano de Dragão), **Mega Heatran** (Fada e Aço), **Primarina** (Água/Fada contra Dragões e Terra) e **H-Zoroark** (Illusion e Icy Wind, controle de velocidade sem Tailwind)."
+  ],
+  "como_nasceu": "O pedido foi um time em volta do Farfetch'd ou do Sirfetch'd. A base mostrou que só o Sirfetch'd tem números para o ranked e que o Leek existe no Champions. A pergunta virou: como garantir o crítico sem perder muitos turnos? As duas respostas da base foram **Focus Energy** (o próprio Sirfetch'd aprende) e **Dragon Cheer** (o Regidrago aprende e é mais rápido que ele, então o crítico sai no mesmo turno). O Sirfetch'd é lento (76 de Velocidade com Brave), então entrou o **Trick Room** do Indeedee-F como modo alternativo, e o **H-Zoroark** (que o Tony gosta) dá o modo rápido com Icy Wind.",
+  "como_vence": "Na maioria dos jogos: turno 1 prepara o crítico (Follow Me + Focus Energy, ou Dragon Cheer + ataque), e a partir daí o Sirfetch'd tira um Pokémon por turno com Close Combat ou Brave Bird. O Mega Heatran e a Primarina limpam as Fadas e os Voadores que ameaçam o Sirfetch'd. Contra times rápidos, o Trick Room do Indeedee-F deixa Sirfetch'd, Heatran e Primarina agindo primeiro.",
+  "pokemon": [
+    {
+      "species": "Sirfetch’d",
+      "item": "Leek",
+      "ability": "Scrappy",
+      "nature": "Brave",
+      "sp": "20/17/0/0/29/0",
+      "moves": [
+        "Focus Energy",
+        "Close Combat",
+        "Brave Bird",
+        "Protect"
+      ],
+      "funcao": "O ás. Com o crítico garantido, nocauteia quase tudo que não resiste a Lutador com um golpe.",
+      "golpes_explicacao": {
+        "Focus Energy": "+2 no estágio de crítico. Com o Leek (+2) chega ao máximo: **todo golpe é crítico** até ele sair do campo. Use no turno em que o Indeedee-F usa Follow Me.",
+        "Close Combat": "Golpe principal (120 de poder, STAB). Com crítico ignora Reflect, Aurora Veil e +Def. Com Scrappy acerta Fantasmas. Baixa a própria Defesa e Def. Esp., mas o crítico de quem o atacar não muda nada nisso.",
+        "Brave Bird": "Cobertura de Voador (120). Pega Sneasler, Rillaboom, Kommo-o e outros Lutadores e Grama. Tem 33% de recuo.",
+        "Protect": "Segura o turno em que o adversário mira duas coisas nele e ganha tempo para o Trick Room acabar ou começar."
+      },
+      "item_motivo": "**Leek**: +2 no estágio de crítico, só funciona no Farfetch'd e no Sirfetch'd. Sem ele não existe o plano.",
+      "spread_motivo": "Brave e 0 de Velocidade para ser o mais lento possível no Trick Room (76). Metas do otimizador: **aguentar Hyper Voice de Mega Salamence** (Modest 32 AtqEsp: 84–99,3%) e **aguentar Heat Wave de Mega Charizard Y no sol** (68,7–80,8%) pediram 20 PV e 29 Def. Esp. O Ataque não precisa de SP para os OHKOs com crítico (Kingambit e Rillaboom caem com 0 SP); os 17 que sobraram foram para Ataque para os casos sem crítico.",
+      "dicas": "Escolha Scrappy (habilidade oculta). Se ele levar Fake Out (flinch), a Steadfast não ajuda porque ele usa Scrappy; por isso o Psychic Terrain do Indeedee-F é tão importante."
+    },
+    {
+      "species": "Indeedee-F",
+      "item": "Psychic Seed",
+      "ability": "Psychic Surge",
+      "nature": "Bold",
+      "sp": "32/0/32/0/2/0",
+      "moves": [
+        "Follow Me",
+        "Trick Room",
+        "Helping Hand",
+        "Psychic"
+      ],
+      "funcao": "O suporte do Sirfetch'd: puxa os golpes, bloqueia Fake Out e prioridade com o Psychic Terrain e liga o Trick Room.",
+      "golpes_explicacao": {
+        "Follow Me": "Prioridade +2: todos os golpes mirados em um alvo vão para o Indeedee-F. É o que deixa o Sirfetch'd usar Focus Energy em paz.",
+        "Trick Room": "Por 5 turnos os mais lentos agem primeiro. Sirfetch'd (76), Mega Heatran (78) e Primarina (72) passam a agir antes de quase todo o meta.",
+        "Helping Hand": "1,5x no golpe do aliado. Útil quando o crítico já está garantido e você precisa de um KO a mais.",
+        "Psychic": "Dano no Sneasler (Lutador/Veneno, fraco a Psíquico) e dano com o bônus do Psychic Terrain."
+      },
+      "item_motivo": "**Psychic Seed**: +1 Def. Esp. assim que o Psychic Terrain sobe. Deixa o Indeedee-F aguentar mais golpes especiais enquanto puxa tudo com Follow Me.",
+      "spread_motivo": "Bold 32 PV / 32 Def. Metas: **aguentar Close Combat de Sneasler Adamant 32 Atq** (59,8–71,1%) e **aguentar Kowtow Cleave de Kingambit Adamant** (84,7–99,4%). Ele é imune ao Shadow Ball do Gholdengo (Normal). A Def. Esp. vem da Psychic Seed.",
+      "dicas": "Escolha Psychic Surge (habilidade oculta). O Psychic Terrain só protege Pokémon no chão; Voadores e Levitate não estão protegidos."
+    },
+    {
+      "species": "Heatran",
+      "item": "Heatranite",
+      "ability": "Flash Fire",
+      "nature": "Quiet",
+      "sp": "32/0/0/32/2/0",
+      "moves": [
+        "Flamethrower",
+        "Flash Cannon",
+        "Earth Power",
+        "Protect"
+      ],
+      "funcao": "A Mega e o atacante especial. Mata as Fadas e o Rillaboom que o Sirfetch'd não pega bem.",
+      "golpes_explicacao": {
+        "Flamethrower": "100% de precisão (no lugar do Heat Wave de 90%). Mata Rillaboom de uma vez.",
+        "Flash Cannon": "Aço contra Fadas: Mega Floette, Whimsicott, Sylveon, Primarina adversária.",
+        "Earth Power": "Contra Heatran adversário, Archaludon e Elétricos.",
+        "Protect": "Contra Terra e Água que ele não aguenta."
+      },
+      "item_motivo": "**Heatranite**: Mega Heatran tem 175 de Atq. Esp. e 141 de Def. Esp. A habilidade vira Water Compaction (+2 Def ao levar golpe de Água).",
+      "spread_motivo": "Quiet e 0 de Velocidade: a Mega fica com 78, ótimo no Trick Room. Testamos aguentar Close Combat de Sneasler e Wave Crash de Basculegion: **não dá nem com 32 PV/32 Def**, então os SP foram para PV e Atq. Esp. Metas atingidas: aguenta Hyper Voice (Liquid Voice) de Primarina Modest com Mystic Water (54,5–64,6%) e mata Rillaboom com Flamethrower.",
+      "dicas": "Mega Evolua no turno 1 que ele entrar. Cuidado: a Mega perde Flash Fire, então leva dano normal de Fogo."
+    },
+    {
+      "species": "Regidrago",
+      "item": "Dragon Fang",
+      "ability": "Dragon's Maw",
+      "nature": "Modest",
+      "sp": "32/0/0/32/0/0",
+      "moves": [
+        "Dragon Energy",
+        "Dragon Cheer",
+        "Earth Power",
+        "Protect"
+      ],
+      "funcao": "O segundo jeito de ligar o crítico, e o atacante em área do time.",
+      "golpes_explicacao": {
+        "Dragon Energy": "Golpe em área de Dragão (forte com PV cheio). Com Dragon's Maw e Dragon Fang, mata Garchomp e outros Dragões.",
+        "Dragon Cheer": "+1 no estágio de crítico do aliado. Com o Leek do Sirfetch'd chega a 3: crítico garantido. Como o Regidrago (100) é mais rápido que o Sirfetch'd (76), o crítico já vale **no mesmo turno**.",
+        "Earth Power": "Contra Heatran e Archaludon.",
+        "Protect": "Contra Fadas e Gelo."
+      },
+      "item_motivo": "**Dragon Fang**: 1,2x em golpes de Dragão sem travar golpe (Choice) nem perder PV (Life Orb), o que mantém o Dragon Energy forte.",
+      "spread_motivo": "Modest. Meta: **aguentar Moonblast de Whimsicott Timid** (65,1–76,8%) e ser mais rápido que o Sirfetch'd fora do Trick Room (100 contra 76) com 0 SP em Velocidade. Como as duas metas não pediram SP, foram 32 em PV e 32 em Atq. Esp.",
+      "dicas": "Fora do Trick Room use Dragon Cheer e o ataque do Sirfetch'd no mesmo turno. No Trick Room o Sirfetch'd age antes, então o Dragon Cheer só vale no turno seguinte."
+    },
+    {
+      "species": "Primarina",
+      "item": "Sitrus Berry",
+      "ability": "Liquid Voice",
+      "nature": "Quiet",
+      "sp": "30/0/19/17/0/0",
+      "moves": [
+        "Hyper Voice",
+        "Moonblast",
+        "Haze",
+        "Protect"
+      ],
+      "funcao": "Resposta a Dragões, Fogo e Terra; dano em área no Trick Room.",
+      "golpes_explicacao": {
+        "Hyper Voice": "Com Liquid Voice vira Água em área. Pega Garchomp, Charizard, Heatran adversário.",
+        "Moonblast": "Fada contra Dragões (Regidrago, Garchomp, Mega Salamence) e Lutadores.",
+        "Haze": "Zera aumentos dos dois lados: resposta a Commander, Dragon Dance e Swords Dance.",
+        "Protect": "Contra Grama e Elétrico."
+      },
+      "item_motivo": "**Sitrus Berry**: recupera 1/4 do PV na metade, ajuda a ficar viva os 4 turnos do Trick Room.",
+      "spread_motivo": "Quiet, 0 Vel (72 no Trick Room). Metas: **matar Garchomp Jolly com Moonblast** (pediu 17 Atq. Esp.: 100,5–117,8%), **aguentar Grassy Glide de Rillaboom Adamant com Miracle Seed** (19 Def: 69,1–82,1% fora do Grassy Terrain) e Hyper Voice de Mega Salamence (34,5–41%). O resto em PV.",
+      "dicas": "Escolha Liquid Voice (habilidade oculta). Ela é a única com Haze: guarde para quando o adversário aumentar atributos."
+    },
+    {
+      "species": "Zoroark-Hisui",
+      "item": "Focus Sash",
+      "ability": "Illusion",
+      "nature": "Timid",
+      "sp": "2/0/0/32/0/32",
+      "moves": [
+        "Shadow Ball",
+        "Hyper Voice",
+        "Icy Wind",
+        "Protect"
+      ],
+      "funcao": "O modo rápido do time e a surpresa: entra disfarçado do último Pokémon que você levou.",
+      "golpes_explicacao": {
+        "Shadow Ball": "STAB de Fantasma contra Psíquicos e Fantasmas (Latios, Farigiraf, Gholdengo).",
+        "Hyper Voice": "STAB de Normal em área.",
+        "Icy Wind": "Controle de velocidade sem Tailwind: baixa a Velocidade dos dois adversários. Útil para o Sirfetch'd agir antes fora do Trick Room.",
+        "Protect": "Turno de leitura enquanto o aliado ataca."
+      },
+      "item_motivo": "**Focus Sash**: aguenta um golpe com PV cheio. Com Illusion, o adversário erra o golpe pensando que é outro Pokémon.",
+      "spread_motivo": "Timid 32 Atq. Esp. e 32 Vel (178): passa Rillaboom (até 150), Basculegion (até 143), Incineroar e Kingambit sem precisar de Tailwind. Sneasler (até 189) e Whimsicott (até 184) com Velocidade máxima ainda passam ele; para esses existe o Icy Wind e o Trick Room. Como ele usa Focus Sash, investir em bulk não muda os KOs.",
+      "dicas": "A Illusion copia o **último dos 4 que você levou**. Coloque o Mega Heatran ou o Sirfetch'd por último: um Close Combat mirado no \"Heatran\" não acerta o Zoroark (Fantasma). Não abra com o Zoroark e o Pokémon que ele imita juntos."
+    }
+  ],
+  "montagem": [
+    {
+      "pokemon": "Sirfetch'd",
+      "passos": "Trocar para a habilidade oculta Scrappy, natureza Brave, ensinar Focus Energy. Comprar o Leek.",
+      "custo": "cerca de 500 VP (habilidade) + 250 VP por golpe trocado + 330 VP em SP"
+    },
+    {
+      "pokemon": "Indeedee-F",
+      "passos": "Trocar para a habilidade oculta Psychic Surge, natureza Bold. Comprar Psychic Seed.",
+      "custo": "cerca de 500 VP (habilidade) + 330 VP em SP"
+    },
+    {
+      "pokemon": "Heatran",
+      "passos": "Natureza Quiet, 0 SP em Velocidade. Comprar a Heatranite.",
+      "custo": "cerca de 2.000 VP (pedra) + 330 VP em SP"
+    },
+    {
+      "pokemon": "Regidrago",
+      "passos": "Natureza Modest, ensinar Dragon Cheer. Comprar Dragon Fang.",
+      "custo": "cerca de 330 VP em SP + 250 VP por golpe trocado"
+    },
+    {
+      "pokemon": "Primarina",
+      "passos": "Trocar para a habilidade oculta Liquid Voice, natureza Quiet, ensinar Haze.",
+      "custo": "cerca de 500 VP (habilidade) + 250 VP por golpe + 330 VP em SP"
+    },
+    {
+      "pokemon": "Zoroark-Hisui",
+      "passos": "Natureza Timid, ensinar Icy Wind. Comprar Focus Sash.",
+      "custo": "cerca de 330 VP em SP + 250 VP por golpe trocado"
+    }
+  ],
+  "velocidade_referencias": [
+    "Sneasler",
+    "Rillaboom",
+    "Kingambit",
+    "Incineroar",
+    "Whimsicott",
+    "Basculegion",
+    "Farigiraf"
+  ],
+  "velocidade_texto": "Velocidades do time: H-Zoroark 178, Indeedee-F 105, Regidrago 100, Mega Heatran 78 (87 antes da Mega), Sirfetch'd 76 e Primarina 72. **No Trick Room** a ordem se inverte: Primarina, Sirfetch'd e Mega Heatran agem antes de quase todo o meta. Atenção: Kingambit (63 a 112) e Incineroar (72 a 123) mínimos podem agir antes do Sirfetch'd no Trick Room. Fora do Trick Room, o Icy Wind do Zoroark baixa a Velocidade adversária.",
+  "aberturas": [
+    {
+      "dupla": "**Indeedee-F + Sirfetch'd** (principal)",
+      "banco": "Mega Heatran, Regidrago ou Primarina",
+      "turno1": "Follow Me no Indeedee-F e Focus Energy no Sirfetch'd. O Psychic Terrain bloqueia Fake Out no Sirfetch'd.",
+      "turno2": "Close Combat ou Brave Bird crítico na maior ameaça; Indeedee-F usa Trick Room se o adversário for rápido, ou Helping Hand.",
+      "quando": "Contra times com Fake Out (Incineroar, Rillaboom, Sneasler) e contra Aurora Veil/Reflect."
+    },
+    {
+      "dupla": "**Regidrago + Sirfetch'd**",
+      "banco": "Indeedee-F, Mega Heatran",
+      "turno1": "Dragon Cheer no Sirfetch'd e ataque crítico no mesmo turno (o Regidrago é mais rápido).",
+      "turno2": "Regidrago usa Dragon Energy; Sirfetch'd segue atacando.",
+      "quando": "Contra times sem Fake Out e sem Fadas rápidas na frente."
+    },
+    {
+      "dupla": "**Indeedee-F + Mega Heatran** (Trick Room)",
+      "banco": "Sirfetch'd, Primarina",
+      "turno1": "Follow Me ou Trick Room no Indeedee-F; Mega Evolução e Flash Cannon/Flamethrower no Heatran.",
+      "turno2": "Com Trick Room, traga o Sirfetch'd quando o Indeedee-F cair.",
+      "quando": "Contra Tailwind e times rápidos (Mega Salamence, Whimsicott, Regieleki)."
+    },
+    {
+      "dupla": "**H-Zoroark + Mega Heatran**",
+      "banco": "Sirfetch'd (último, para a Illusion), Regidrago",
+      "turno1": "Icy Wind no Zoroark e ataque no Heatran.",
+      "turno2": "Troque para o Sirfetch'd quando os adversários estiverem lentos.",
+      "quando": "Contra Trick Room adversário e contra Fadas na frente."
+    }
+  ],
+  "exemplos": [
+    {
+      "titulo": "Contra Sneasler + Kingambit (a dupla mais comum)",
+      "situacao": "Você abre com Indeedee-F + Sirfetch'd e tem Regidrago e Mega Heatran no banco. O adversário abre com Sneasler + Kingambit.",
+      "turnos": [
+        "Turno 1: o Psychic Terrain sobe e o Fake Out do Sneasler no Sirfetch'd falha. Indeedee-F usa **Follow Me** e o Sirfetch'd usa **Close Combat no Kingambit**. Só com o Leek o crítico tem 50% de chance: com crítico o Kingambit cai (124,6–147,8%), sem crítico fica com pouco PV (82,1–98,6%). O Sneasler e o Kingambit vão no Indeedee-F (Close Combat 59,8–71,1% e Kowtow Cleave 84,7–99,4%): ele provavelmente cai.",
+        "Turno 2: entra o **Regidrago**. Ele usa **Dragon Cheer** no Sirfetch'd (crítico garantido) e o Sirfetch'd usa **Brave Bird no Sneasler** (203,8–240,8% com crítico). O Sneasler é mais rápido e pode usar Close Combat no Sirfetch'd antes (75,2–88,5%): ele aguenta.",
+        "Turno 3: com o crítico ainda garantido, o Sirfetch'd termina o Kingambit (ou o que entrou) com Close Combat e o Regidrago usa Dragon Energy."
+      ],
+      "licao": "Mesmo sem Focus Energy, o Leek já dá 50% de crítico. O Dragon Cheer no turno 2 é melhor que Focus Energy quando o Sirfetch'd precisa atacar logo."
+    },
+    {
+      "titulo": "Contra Mega Floette + Whimsicott (pressão de Fada)",
+      "situacao": "O adversário tem duas Fadas que matam ou machucam muito o Sirfetch'd (Moonblast da Mega Floette: 145,2–172%). Você abre com Indeedee-F + Mega Heatran e deixa o Sirfetch'd no banco.",
+      "turnos": [
+        "Turno 1: Mega Evolua o Heatran e use **Flash Cannon na Mega Floette** (74–87,3%). Indeedee-F usa **Trick Room**. A Whimsicott provavelmente usa Tailwind, que fica inútil dentro do Trick Room.",
+        "Turno 2: no Trick Room o Heatran age antes da Floette: segundo Flash Cannon derruba a Mega Floette (2HKO garantido). Indeedee-F usa Follow Me ou Psychic na Whimsicott.",
+        "Turno 3: sem as Fadas, traga o Sirfetch'd e comece o plano de crítico."
+      ],
+      "licao": "O Sirfetch'd nunca entra contra Fadas rápidas sem antes tirar elas. O Mega Heatran é o seu ás contra Fada."
+    }
+  ],
+  "previa": [
+    {
+      "adversario": "Ofensivo padrão com Fake Out (Incineroar, Rillaboom, Sneasler)",
+      "leve": "Indeedee-F, Sirfetch'd, Regidrago, Mega Heatran",
+      "abertura": "Indeedee-F + Sirfetch'd"
+    },
+    {
+      "adversario": "Fadas (Mega Floette, Whimsicott, Sylveon)",
+      "leve": "Mega Heatran, Indeedee-F, Sirfetch'd, Primarina",
+      "abertura": "Indeedee-F + Mega Heatran"
+    },
+    {
+      "adversario": "Tailwind e times rápidos",
+      "leve": "Indeedee-F, Sirfetch'd, Mega Heatran, Primarina",
+      "abertura": "Indeedee-F + Mega Heatran ou Indeedee-F + Sirfetch'd"
+    },
+    {
+      "adversario": "Trick Room adversário (Farigiraf, Indeedee)",
+      "leve": "H-Zoroark, Mega Heatran, Regidrago, Sirfetch'd",
+      "abertura": "H-Zoroark + Mega Heatran"
+    },
+    {
+      "adversario": "Aurora Veil / Reflect (Mega Froslass, Grimmsnarl)",
+      "leve": "Indeedee-F, Sirfetch'd, Regidrago, Mega Heatran",
+      "abertura": "Regidrago + Sirfetch'd"
+    }
+  ],
+  "matchups": [
+    {
+      "ameaca": "Sneasler (o mais usado)",
+      "perigo": "Rápido (até 189) e Close Combat no Sirfetch'd (75,2–88,5%) e no Mega Heatran.",
+      "como": "Brave Bird crítico do Sirfetch'd (203,8–240,8%) e Psychic do Indeedee-F. O Psychic Terrain bloqueia o Fake Out dele."
+    },
+    {
+      "ameaca": "Kingambit",
+      "perigo": "Kowtow Cleave no Indeedee-F (84,7–99,4%) e Defiant se você baixar atributos dele.",
+      "como": "Close Combat do Sirfetch'd (124,6–147,8% com crítico). O Sucker Punch dele falha no Psychic Terrain."
+    },
+    {
+      "ameaca": "Rillaboom",
+      "perigo": "Fake Out e Grassy Glide; o Grassy Terrain pode tomar o lugar do Psychic Terrain.",
+      "como": "Brave Bird crítico (113–133,3% num Rillaboom defensivo) e Flamethrower do Mega Heatran (OHKO)."
+    },
+    {
+      "ameaca": "Mega Floette e Whimsicott",
+      "perigo": "Moonblast mata o Sirfetch'd (145,2–172%).",
+      "como": "Mega Heatran com Flash Cannon (2HKO garantido na Floette) e Trick Room para agir antes."
+    },
+    {
+      "ameaca": "Mega Salamence e Staraptor",
+      "perigo": "Voador rápido no Sirfetch'd. Hyper Voice da Mega Salamence: 84–99,3% (aguenta um).",
+      "como": "Trick Room, Moonblast da Primarina e Dragon Energy do Regidrago na Salamence."
+    },
+    {
+      "ameaca": "Basculegion",
+      "perigo": "Wave Crash mata o Mega Heatran (105–125,2% com 32 PV/32 Def).",
+      "como": "Não deixe o Heatran sozinho contra ele: Close Combat crítico do Sirfetch'd (Scrappy acerta Fantasma) e Primarina."
+    },
+    {
+      "ameaca": "Incineroar",
+      "perigo": "Fake Out e Intimidate.",
+      "como": "Scrappy ignora o Intimidate, o Psychic Terrain bloqueia o Fake Out e o Close Combat mata mesmo com Reflect (166,3–196% com crítico)."
+    }
+  ],
+  "calculos": [
+    {
+      "titulo": "Close Combat crítico do Sirfetch'd no Kingambit",
+      "entrada": {
+        "atacante": {
+          "species": "Sirfetch’d",
+          "item": "Leek",
+          "ability": "Scrappy",
+          "nature": "Brave",
+          "sp": "20/17/0/0/29/0"
+        },
+        "defensor": {
+          "species": "Kingambit",
+          "item": "Chople Berry",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "sp": "32/25/9/0/0/0"
+        },
+        "golpe": {
+          "name": "Close Combat",
+          "crit": true
+        }
+      },
+      "comentario": "Com crítico, o Kingambit mais comum (Chople Berry, que reduz golpe de Lutador) cai de uma vez. Sem crítico sobra pouco PV."
+    },
+    {
+      "titulo": "Close Combat crítico no Incineroar com Reflect",
+      "entrada": {
+        "atacante": {
+          "species": "Sirfetch’d",
+          "item": "Leek",
+          "ability": "Scrappy",
+          "nature": "Brave",
+          "sp": "20/17/0/0/29/0"
+        },
+        "defensor": {
+          "species": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "sp": "32/0/6/0/3/25"
+        },
+        "golpe": {
+          "name": "Close Combat",
+          "crit": true
+        },
+        "campo": {
+          "defenderSide": {
+            "reflect": true
+          }
+        }
+      },
+      "comentario": "O crítico ignora o Reflect: com Reflect e crítico o dano é igual ao crítico sem Reflect (166,3–196%). Até sem crítico e sem Reflect o Incineroar cai. É por isso que o time vence times de telas."
+    },
+    {
+      "titulo": "Close Combat crítico na Mega Froslass com neve e Aurora Veil",
+      "entrada": {
+        "atacante": {
+          "species": "Sirfetch’d",
+          "item": "Leek",
+          "ability": "Scrappy",
+          "nature": "Brave",
+          "sp": "20/17/0/0/29/0"
+        },
+        "defensor": {
+          "species": "Froslass-Mega",
+          "ability": "Snow Warning",
+          "nature": "Timid",
+          "sp": "2/0/0/32/0/32"
+        },
+        "golpe": {
+          "name": "Close Combat",
+          "crit": true
+        },
+        "campo": {
+          "weather": "neve",
+          "defenderSide": {
+            "auroraVeil": true
+          }
+        }
+      },
+      "comentario": "Scrappy faz o golpe de Lutador acertar a Fantasma, e o crítico atravessa o Aurora Veil."
+    },
+    {
+      "titulo": "Close Combat crítico no Archaludon com +2 Def (Stamina)",
+      "entrada": {
+        "atacante": {
+          "species": "Sirfetch’d",
+          "item": "Leek",
+          "ability": "Scrappy",
+          "nature": "Brave",
+          "sp": "20/17/0/0/29/0"
+        },
+        "defensor": {
+          "species": "Archaludon",
+          "item": "Leftovers",
+          "ability": "Stamina",
+          "nature": "Bold",
+          "sp": "29/0/1/1/19/16",
+          "boosts": {
+            "def": 2
+          }
+        },
+        "golpe": {
+          "name": "Close Combat",
+          "crit": true
+        }
+      },
+      "comentario": "O crítico ignora o +2 de Defesa que o Archaludon ganha ao levar golpes: cai de uma vez."
+    },
+    {
+      "titulo": "Brave Bird crítico no Sneasler",
+      "entrada": {
+        "atacante": {
+          "species": "Sirfetch’d",
+          "item": "Leek",
+          "ability": "Scrappy",
+          "nature": "Brave",
+          "sp": "20/17/0/0/29/0"
+        },
+        "defensor": {
+          "species": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "sp": "2/32/0/0/0/32"
+        },
+        "golpe": {
+          "name": "Brave Bird",
+          "crit": true
+        }
+      },
+      "comentario": "Mata o Pokémon mais usado do meta com folga, com ou sem crítico."
+    },
+    {
+      "titulo": "Brave Bird crítico no Rillaboom defensivo",
+      "entrada": {
+        "atacante": {
+          "species": "Sirfetch’d",
+          "item": "Leek",
+          "ability": "Scrappy",
+          "nature": "Brave",
+          "sp": "20/17/0/0/29/0"
+        },
+        "defensor": {
+          "species": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Brave",
+          "sp": "32/5/0/0/29/0"
+        },
+        "golpe": {
+          "name": "Brave Bird",
+          "crit": true
+        }
+      },
+      "comentario": "Até o Rillaboom com mais PV cai com crítico. Sem crítico, são 2 golpes."
+    },
+    {
+      "titulo": "Hyper Voice da Mega Salamence no Sirfetch'd",
+      "entrada": {
+        "atacante": {
+          "species": "Salamence-Mega",
+          "ability": "Aerilate",
+          "nature": "Modest",
+          "sp": "2/0/0/32/0/32"
+        },
+        "defensor": {
+          "species": "Sirfetch’d",
+          "item": "Leek",
+          "ability": "Scrappy",
+          "nature": "Brave",
+          "sp": "20/17/0/0/29/0"
+        },
+        "golpe": "Hyper Voice"
+      },
+      "comentario": "Meta do spread: o Sirfetch'd aguenta um Hyper Voice (Voador com Aerilate) do Salamence Modest."
+    },
+    {
+      "titulo": "Moonblast da Mega Floette no Sirfetch'd",
+      "entrada": {
+        "atacante": {
+          "species": "Floette-Mega",
+          "ability": "Fairy Aura",
+          "nature": "Modest",
+          "sp": "10/0/25/16/0/15"
+        },
+        "defensor": {
+          "species": "Sirfetch’d",
+          "item": "Leek",
+          "ability": "Scrappy",
+          "nature": "Brave",
+          "sp": "20/17/0/0/29/0"
+        },
+        "golpe": "Moonblast"
+      },
+      "comentario": "O maior perigo do time: não há spread que aguente. Tire a Floette antes com o Mega Heatran."
+    },
+    {
+      "titulo": "Flash Cannon do Mega Heatran na Mega Floette",
+      "entrada": {
+        "atacante": {
+          "species": "Heatran-Mega",
+          "item": "Heatranite",
+          "ability": "Water Compaction",
+          "nature": "Quiet",
+          "sp": "32/0/0/32/2/0"
+        },
+        "defensor": {
+          "species": "Floette-Mega",
+          "ability": "Fairy Aura",
+          "nature": "Modest",
+          "sp": "32/0/32/0/2/0"
+        },
+        "golpe": "Flash Cannon"
+      },
+      "comentario": "Dois Flash Cannon derrubam a Mega Floette mais defensiva. No Trick Room, o Heatran age antes dela."
+    },
+    {
+      "titulo": "Dragon Energy do Regidrago no Garchomp",
+      "entrada": {
+        "atacante": {
+          "species": "Regidrago",
+          "item": "Dragon Fang",
+          "ability": "Dragon's Maw",
+          "nature": "Modest",
+          "sp": "32/0/0/32/0/0"
+        },
+        "defensor": {
+          "species": "Garchomp",
+          "item": "Life Orb",
+          "ability": "Rough Skin",
+          "nature": "Jolly",
+          "sp": "2/32/0/0/0/32"
+        },
+        "golpe": "Dragon Energy"
+      },
+      "comentario": "Com PV cheio, o Dragon Energy (em área) mata o Garchomp de uma vez."
+    }
+  ],
+  "fraquezas_estrategicas": "**1. Fadas rápidas** (Mega Floette, Whimsicott, Sylveon): o Moonblast mata o Sirfetch'd; o Mega Heatran tem de sair primeiro. **2. Voadores e Psíquicos rápidos** (Mega Salamence, Staraptor, Latios) também ameaçam o Sirfetch'd fora do Trick Room. **3. Trocar o Sirfetch'd** zera o Focus Energy: perca o crítico e você perde um turno para recuperar. **4. Água e Terra** no Mega Heatran (Basculegion, Garchomp). **5. Terreno trocado**: se o Rillaboom ou outro surge entrar depois do Indeedee-F, o Psychic Terrain some e o Fake Out volta a funcionar.",
+  "vantagens": [
+    "Crítico garantido ignora Reflect, Light Screen, Aurora Veil e aumentos de Defesa.",
+    "Scrappy: imune a Intimidate e Close Combat acerta Fantasmas.",
+    "Psychic Terrain bloqueia Fake Out, Sucker Punch e Grassy Glide nos seus Pokémon no chão.",
+    "Dois modos: Trick Room (Indeedee-F) e rápido (H-Zoroark com Icy Wind), sem depender de Tailwind.",
+    "Surpresa: no ranked o adversário não vê o Leek nem o Focus Energy, e quase ninguém espera Sirfetch'd.",
+    "Mega Heatran resolve Fadas, a maior fraqueza do ás."
+  ],
+  "plano": {
+    "inicio": "Leve o Indeedee-F na frente quase sempre. Turno 1: Follow Me + Focus Energy (ou Dragon Cheer + ataque com o Regidrago). Contra Fadas rápidas, abra com Indeedee-F + Mega Heatran e use o Trick Room.",
+    "meio": "Com o crítico garantido, o Sirfetch'd tira um Pokémon por turno: Close Combat no que não resiste, Brave Bird nos Lutadores e Grama. Use Protect quando os dois adversários mirarem nele.",
+    "fim": "Mega Heatran, Primarina ou H-Zoroark limpam o que sobrou. Guarde o Haze da Primarina para quem aumentou atributos."
+  },
+  "erros_comuns": [
+    "Trocar o Sirfetch'd depois do Focus Energy: o crítico garantido some.",
+    "Usar Dragon Cheer no Trick Room esperando o crítico no mesmo turno: no Trick Room o Sirfetch'd age antes do Regidrago.",
+    "Colocar o Sirfetch'd contra Mega Floette ou Whimsicott sem antes tirar a Fada.",
+    "Abrir o H-Zoroark junto do Pokémon que ele está imitando: o adversário percebe a Illusion.",
+    "Esquecer que o Psychic Terrain não protege Voadores nem quem tem Levitate.",
+    "Usar Brave Bird com pouco PV: o recuo pode derrubar o Sirfetch'd."
+  ],
+  "ajustes": [
+    "Muita Fada no seu ranked? Troque Brave Bird por **Poison Jab** (crítico na Mega Floette defensiva: 68,5–80,6%; sem crítico 45,3–54,1%).",
+    "Quer mais dano bruto? **Meteor Assault** (170 de poder), mas o Sirfetch'd perde o turno seguinte.",
+    "Pouco Fake Out no seu ranked? Troque Focus Energy por **Night Slash** (com Leek é sempre crítico) e use só o Dragon Cheer.",
+    "Quer o Heat Wave em área? Ele tem 90% de precisão; o Flamethrower foi escolhido pelos 100%."
+  ],
+  "historico": [
+    "**2026-12-07:** criação do time."
+  ]
+}

@@ -5,3 +5,4 @@ Cada time finalizado ganha um **PDF** completo (explicação estilo CybertronVGC
 | Time | Data | Regulação | Mega | Arquétipo | Documento |
 |---|---|---|---|---|---|
 | Comando na Neve | 2026-12-05 | M-D | Tatsugiri (alternativa: Heatran) | Commander + Aurora Veil com Fake Out | [comando-na-neve.md](comando-na-neve.md) · [PDF](comando-na-neve.pdf) |
+| Corte Crítico | 2026-12-07 | M-D | Heatran | Sirfetch'd com crítico garantido (Leek + Focus Energy / Dragon Cheer), Trick Room opcional | [PDF](corte-critico.pdf) · [JSON](corte-critico.json) |
