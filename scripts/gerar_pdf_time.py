@@ -454,6 +454,16 @@ def gerar(time, saida):
     if time.get("resumo_rapido"):
         story += [P("<b>Resumo em uma frase:</b> " + md(time["resumo_rapido"]), "dica")]
 
+    # ---------- seções extras (opcional): ex. "Por que este time é bom para o torneio X", tabela jogo 1/2/3
+    for sec in time.get("secoes_extra") or []:
+        story += [P(esc(sec.get("titulo", "")), "h2")]
+        if sec.get("paragrafos"):
+            story += paras(sec["paragrafos"])
+        tb = sec.get("tabela")
+        if tb and tb.get("cabecalho") and tb.get("linhas"):
+            n = len(tb["cabecalho"])
+            story += [tabela(tb["cabecalho"], tb["linhas"], [W / n] * n)]
+
     # ---------- pokémon
     story += [PageBreak(), P("2. Os 6 Pokémon, um por um", "h1")]
     for p in pokes:
