@@ -1,0 +1,623 @@
+{
+ "nome": "Guarda Alta",
+ "tipo": "Global Challenge III (2027)",
+ "arquetipo": "Balance com Fake Out, Intimidate e Wide Guard; Mega Garchomp Z",
+ "dificuldade": "Média",
+ "resumo_rapido": "O Flamigo anula o turno do adversário (Upper Hand corta o Fake Out, Wide Guard bloqueia golpes em área) enquanto a Mega Garchomp Z, com 201 de Velocidade, derruba Regidrago, Regieleki e companhia.",
+ "ideia": [
+  "**Por que este time é bom para o Global Challenge III.** O evento é uma ladder dentro do jogo, em **Bo1 com team sheet fechado**, ranqueada por rating (confirmado por Victory Road, fonte secundária; não há texto oficial da Pokémon Company). As batalhas vão de 24/12 às 23h até 27/12 às 22:59 (horário de Brasília). São muitas partidas isoladas contra um campo enorme e variado, sem chance de adaptar entre jogos. Por isso o time foi feito para ser **consistente**: tem respostas prontas aos 10 Pokémon mais usados (Pikalytics, 09/12/2026) e decisões simples no turno 1. A surpresa fica no que o adversário **não vê** na prévia: golpes, itens e spreads.",
+  "**O que o adversário vê e o que ele não vê.** Na prévia aparecem Flamigo e Garchomp. Ninguém espera **Upper Hand** (prioridade +3; faz o alvo perder a vez, mas só funciona se ele usar um golpe com prioridade). E quase ninguém espera que o Garchomp vire a **Mega Garchomp Z**: Dragão puro, especial, com Levitate e 201 de Velocidade.",
+  "**Como funciona.** O meta da M-D vive de Fake Out (Rillaboom com 50% de uso, Incineroar, Sneasler) e de golpes em área (Dragon Energy do Regidrago, Heat Wave do Heatran, Rock Slide, Blizzard, Electroweb). O Flamigo pune os dois. Com 155 de Velocidade ele é mais rápido que qualquer Rillaboom (máx. 150) e Incineroar (máx. 123), então o Upper Hand sai **antes** do Fake Out deles. O **Wide Guard** (prioridade +3, protege os dois do seu lado contra golpes em área) anula o turno de quem ataca em área. Enquanto isso, a Garchomp Z ataca livre.",
+  "**O resto do time** é o núcleo mais sólido do formato: Incineroar (Intimidate, Fake Out, Parting Shot), Rillaboom (Fake Out, Grassy Glide, terreno que cura), Heatran com Shuca Berry e Primarina com Liquid Voice. Juntos, eles cobrem Terra, Água, Fada, Fogo e Grama."
+ ],
+ "como_nasceu": "O Tony pediu um time robusto para muitas partidas, com **um pick ou tech fora do óbvio**. Primeiro olhei o que o meta faz no turno 1: Fake Out e golpes em área. O Flamigo é o único Pokémon da base que junta Upper Hand, Wide Guard, Quick Guard, Scrappy (imune a Intimidate; Lutador acerta Fantasma) e Brave Bird/Close Combat, que pegam Rillaboom, Sneasler, Heatran e Gholdengo. Testei a Mega Heatran, mas descartei: ela leva 4x de Terra sem a Shuca, e o Rillaboom a mata com High Horsepower (113,1–133,3%). A Mega foi para a Garchomp Z, que esconde o plano atrás de um Garchomp comum. Incineroar, Rillaboom, Heatran e Primarina entraram por serem as respostas mais consistentes aos 10 mais usados.",
+ "como_vence": "Turno 1: o Flamigo tira o turno do adversário (Upper Hand ou Wide Guard), Fake Out do Incineroar ou do Rillaboom quando preciso, e a Garchomp Mega Evolui e derruba o atacante mais perigoso. A partir daí, o Intimidate do Incineroar (com Parting Shot para sair e voltar) mantém os atacantes físicos fracos. Heatran e Primarina batem em área, e a Garchomp Z limpa o fim com 201 de Velocidade.",
+ "pokemon": [
+  {
+   "species": "Flamigo",
+   "item": "Focus Sash",
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "sp": "3/32/0/0/0/31",
+   "moves": [
+    "Close Combat",
+    "Brave Bird",
+    "Wide Guard",
+    "Upper Hand"
+   ],
+   "funcao": "O tech surpresa: tira o turno do adversário e ainda mata Rillaboom, Sneasler e Gholdengo com um golpe.",
+   "golpes_explicacao": {
+    "Close Combat": "Lutador 120. Com Scrappy acerta Fantasmas: mata Gholdengo (120,7–142,7%) e tem 50% de chance contra Heatran Shuca (90,9–107,1%). Também pega Incineroar, Kingambit e Regieleki.",
+    "Brave Bird": "Voador 120. Mata Rillaboom AV (103,5–123,6%) e Sneasler (180,9–214%). Tem recuo, então cuidado com pouco PV.",
+    "Wide Guard": "Prioridade +3. Bloqueia todo golpe em área no seu lado no turno: Dragon Energy, Heat Wave, Rock Slide, Blizzard, Electroweb, Hyper Voice, Make It Rain, Earthquake.",
+    "Upper Hand": "Prioridade +3, faz o alvo perder a vez, mas só funciona se ele usar golpe com prioridade (Fake Out, Grassy Glide, Sucker Punch, Aqua Jet). Como o Flamigo tem 155 de Velocidade, ele age antes do Fake Out de Rillaboom e Incineroar."
+   },
+   "item_motivo": "A Focus Sash garante que ele aguente um golpe com PV cheio. Ele é frágil (39 dos sets mais usados levam com um golpe), então a Sash vale mais que bulk. Alternativa: Life Orb, mas aí ele cai no primeiro golpe.",
+   "spread_motivo": "Jolly 3/32/0/0/0/31: **31 SP de Velocidade = 155**, que passa Rillaboom no máximo (150) e o Garchomp Adamant 32 Vel. mais comum (154). **32 de Ataque** cumpre duas metas: Brave Bird mata Rillaboom AV e Close Combat tem 50% de chance de matar Heatran Shuca. Os 3 SP restantes foram para PV.",
+   "dicas": "Escolha Upper Hand quando o adversário abrir com Rillaboom ou Incineroar (quase sempre usam Fake Out). Escolha Wide Guard contra Regidrago, Heatran ou dupla com golpe em área. Ele é mais lento que Sneasler (até 189), então o Upper Hand não funciona contra o Fake Out do Sneasler."
+  },
+  {
+   "species": "Incineroar",
+   "item": "Sitrus Berry",
+   "ability": "Intimidate",
+   "nature": "Careful",
+   "sp": "32/0/12/0/22/0",
+   "moves": [
+    "Fake Out",
+    "Parting Shot",
+    "Flare Blitz",
+    "Throat Chop"
+   ],
+   "funcao": "Controle: Intimidate, Fake Out e Parting Shot para manter os atacantes físicos fracos.",
+   "golpes_explicacao": {
+    "Fake Out": "Prioridade +3, só no primeiro turno em campo: o alvo perde a vez.",
+    "Parting Shot": "Baixa Ataque e Atq. Esp. do alvo e troca o Incineroar. Ao voltar, ele usa Intimidate e Fake Out de novo.",
+    "Flare Blitz": "Fogo 120 contra Rillaboom (84,4–99,5% no de Miracle Seed), Whimsicott e Kingambit.",
+    "Throat Chop": "Sombrio 80, que bate super efetivo em Basculegion, Gholdengo e Froslass e impede golpes de som (Hyper Voice) por 2 turnos."
+   },
+   "item_motivo": "Sitrus Berry: cura 1/4 do PV na metade da vida e deixa ele ficar em campo para mais um Fake Out. Alternativa: Chople Berry contra Sneasler.",
+   "spread_motivo": "Careful 32/0/12/0/22/0, sem a Sitrus: aguenta Draco Meteor de Regidrago Timid Life Orb (73,7–87,6%), Close Combat de Sneasler Adamant em −1 (74,3–87,1%) e Earthquake de Garchomp Jolly Life Orb (81,1–96,5%).",
+   "dicas": "Sneasler com White Herb (38%) desfaz o Intimidate: aí o Close Combat dele dá 109,9–130,7%. Use Parting Shot cedo para reaproveitar Intimidate e Fake Out."
+  },
+  {
+   "species": "Rillaboom",
+   "item": "Assault Vest",
+   "ability": "Grassy Surge",
+   "nature": "Adamant",
+   "sp": "22/32/4/0/1/7",
+   "moves": [
+    "Fake Out",
+    "Grassy Glide",
+    "Wood Hammer",
+    "High Horsepower"
+   ],
+   "funcao": "Segundo Fake Out, terreno que cura 1/16 por turno e reduz Earthquake, e prioridade com Grassy Glide.",
+   "golpes_explicacao": {
+    "Fake Out": "O mesmo controle do Incineroar. Com 112 de Velocidade, ganha o espelho contra o Rillaboom mais comum (111).",
+    "Grassy Glide": "Grama 55 com prioridade +1 no Grassy Terrain. Termina Basculegion (94,4–112,7%) e Primarina.",
+    "Wood Hammer": "Grama 120: dano forte em Água, Terra e Commander (Dondozo).",
+    "High Horsepower": "Terra 95 para Heatran (56,6–66,7% com a Shuca), Gholdengo e Regieleki."
+   },
+   "item_motivo": "Assault Vest (1,5x Def. Esp.): ele só usa golpes de ataque, e o meta é cheio de ataque especial (Regidrago, Heatran).",
+   "spread_motivo": "Adamant 22/32/4/0/1/7: **7 de Vel. = 112**, que passa o Rillaboom mais comum (111). No Grassy Terrain aguenta Dire Claw de Sneasler sem Intimidate (80,2–95,4%), Draco Meteor de Regidrago Life Orb (81,2–95,4%) e Heat Wave de Heatran (58,9–71,1%). O resto foi para Ataque.",
+   "dicas": "Contra Basculegion, Grassy Glide termina antes do Aqua Jet. Deixe o Rillaboom no banco se o adversário tiver Flamigo, Talonflame ou Mega Staraptor."
+  },
+  {
+   "species": "Heatran",
+   "item": "Shuca Berry",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "sp": "13/0/18/32/0/3",
+   "moves": [
+    "Heat Wave",
+    "Earth Power",
+    "Flash Cannon",
+    "Protect"
+   ],
+   "funcao": "Atacante especial que aguenta, resiste a Fada, Grama, Gelo e Dragão e é imune a Fogo e Veneno.",
+   "golpes_explicacao": {
+    "Heat Wave": "Fogo em área: Rillaboom AV (58,3–69,3%), Froslass Mega (75,7–89,3%), Whimsicott, Kingambit.",
+    "Earth Power": "Terra contra o Heatran adversário (54,5–64,6% com a Shuca dele), Regieleki, Raichu e Gholdengo.",
+    "Flash Cannon": "Aço contra Fadas e Gelo (Primarina, Floette, Froslass, Whimsicott).",
+    "Protect": "Para fugir de Sneasler, Basculegion e Earth Power enquanto o parceiro resolve."
+   },
+   "item_motivo": "Shuca Berry (corta pela metade o primeiro golpe de Terra super efetivo): o meta inteiro usa Earth Power, e é o item mais usado no Heatran (42,5%).",
+   "spread_motivo": "Modest 13/0/18/32/0/3: **3 de Vel. = 100**, que passa o Heatran mais comum (99). Com a Shuca, aguenta Earth Power de Regidrago Life Orb (59,7–70,9%), High Horsepower de Rillaboom (54,7–64,8%) e Stomping Tantrum de Garchomp Life Orb (78,2–92,7%). Sem a Shuca, aguenta Close Combat de Sneasler em −1 (70,3–83,7%).",
+   "dicas": "O Flash Fire absorve o Fogo do adversário e fortalece o Heat Wave. Ele não é Mega: a Mega do time é a Garchomp."
+  },
+  {
+   "species": "Primarina",
+   "item": "Mystic Water",
+   "ability": "Liquid Voice",
+   "nature": "Calm",
+   "sp": "20/0/0/19/27/0",
+   "moves": [
+    "Hyper Voice",
+    "Moonblast",
+    "Icy Wind",
+    "Protect"
+   ],
+   "funcao": "Água e Fada em área: responde Regidrago, Garchomp, Heatran e Incineroar, e dá controle de velocidade.",
+   "golpes_explicacao": {
+    "Hyper Voice": "Com Liquid Voice vira Água em área: Heatran (60,6–72,7%) e Incineroar (60,4–72,3%).",
+    "Moonblast": "Fada 95: Regidrago (91,7–108,3%) e Garchomp (90,8–108,1%).",
+    "Icy Wind": "Gelo em área, 95% de precisão, baixa a Velocidade dos dois adversários. É o controle de velocidade do time contra Tailwind.",
+    "Protect": "Para esperar o Sneasler ou o Rillaboom saírem de cena."
+   },
+   "item_motivo": "Mystic Water (1,2x em golpes de Água, inclusive o Hyper Voice com Liquid Voice): como o spread é defensivo, o item devolve o dano. Alternativa: Leftovers.",
+   "spread_motivo": "Calm 20/0/0/19/27/0: aguenta Thunderbolt de Regieleki Timid Life Orb (84,6–99,4%) e Dire Claw de Sneasler em −1 (73,1–86,9%). É imune a Dragon Energy. O resto foi para Atq. Esp.",
+   "dicas": "Use Icy Wind no turno em que o adversário usa Tailwind ou quando a Garchomp precisa passar um Scarf."
+  },
+  {
+   "species": "Garchomp",
+   "item": "Garchompite Z",
+   "ability": "Rough Skin",
+   "nature": "Timid",
+   "sp": "15/0/0/32/7/12",
+   "moves": [
+    "Draco Meteor",
+    "Earth Power",
+    "Flamethrower",
+    "Protect"
+   ],
+   "funcao": "A Mega e o finalizador: Dragão especial com 201 de Velocidade e Levitate.",
+   "golpes_explicacao": {
+    "Draco Meteor": "Dragão 130: mata Regidrago (145,8–171,8%) e outros Dragões. Baixa 2 de Atq. Esp. depois.",
+    "Earth Power": "Terra 90, um só alvo (não acerta o parceiro): mata Regieleki (119,7–141,4%) e tira 79–93,4% do Raichu Mega Y.",
+    "Flamethrower": "Fogo 90 (100% de precisão) contra Rillaboom, Kingambit, Whimsicott e Gholdengo.",
+    "Protect": "Para fugir de Moonblast, Blizzard e Dragon Energy."
+   },
+   "item_motivo": "Garchompite Z. Na prévia o adversário vê um Garchomp comum, que ele espera com Scarf ou Life Orb e Earthquake. A Mega Z muda o tipo (Dragão puro), a habilidade (Levitate) e o lado do ataque (especial).",
+   "spread_motivo": "Timid 15/0/0/32/7/12. **12 de Vel. = 201 como Mega**, que passa Raichu Mega Y no máximo (200), Sneasler e Froslass Mega (189) e Whimsicott (184). Antes da Mega fica com 147. O bulk aguenta Moonblast de Primarina (76,7–91,9%), Blizzard de Froslass Mega na neve (67,6–81,8%) e Close Combat de Sneasler Adamant (65,1–77,2%).",
+   "dicas": "Mega Evolua no turno 1: a Mega acontece antes dos golpes e a Velocidade nova já vale no mesmo turno. Cuidado com Regidrago com Scarf (até 217), que é mais rápido."
+  }
+ ],
+ "montagem": [
+  {
+   "pokemon": "Flamigo",
+   "passos": "Habilidade Scrappy (normal, não precisa trocar), natureza Jolly, ensinar Wide Guard e Upper Hand. Comprar Focus Sash.",
+   "custo": "cerca de 500 VP (natureza) + 250 VP por golpe trocado + 330 VP em SP"
+  },
+  {
+   "pokemon": "Incineroar",
+   "passos": "Trocar para a oculta Intimidate, natureza Careful. Comprar Sitrus Berry.",
+   "custo": "cerca de 500 VP (habilidade) + 500 VP (natureza) + 400 VP (berry) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Rillaboom",
+   "passos": "Trocar para a oculta Grassy Surge, natureza Adamant. Comprar Assault Vest.",
+   "custo": "cerca de 500 VP (habilidade) + 500 VP (natureza) + 330 VP em SP + o item"
+  },
+  {
+   "pokemon": "Heatran",
+   "passos": "Natureza Modest, Flash Fire. Comprar Shuca Berry.",
+   "custo": "cerca de 500 VP (natureza) + 400 VP (berry) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Primarina",
+   "passos": "Trocar para a oculta Liquid Voice, natureza Calm, ensinar Hyper Voice e Icy Wind. Comprar Mystic Water.",
+   "custo": "cerca de 500 VP (habilidade) + 500 VP (natureza) + 700 VP (item) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Garchomp",
+   "passos": "Natureza Timid, ensinar Draco Meteor, Earth Power e Flamethrower. Comprar a Garchompite Z.",
+   "custo": "cerca de 2.000 VP (pedra) + 500 VP (natureza) + 250 VP por golpe trocado + 330 VP em SP"
+  }
+ ],
+ "velocidade_referencias": [
+  "Regieleki",
+  "Raichu",
+  "Sneasler",
+  "Whimsicott",
+  "Regidrago",
+  "Rillaboom",
+  "Garchomp",
+  "Incineroar",
+  "Heatran",
+  "Basculegion"
+ ],
+ "velocidade_texto": "Ordem do time: **Mega Garchomp Z 201** (147 antes da Mega), Flamigo 155, Rillaboom 112, Heatran 100, Incineroar 80 e Primarina 80. Os 201 passam tudo do top 15, menos Regieleki (até 277) e quem usa Scarf ou Tailwind. Os 155 do Flamigo passam Rillaboom (até 150) e Incineroar (até 123), e é isso que faz o Upper Hand funcionar. Depois do Icy Wind da Primarina, Regidrago Timid cai para 96 e Sneasler para 126.",
+ "aberturas": [
+  {
+   "dupla": "**Flamigo + Garchomp** (principal)",
+   "banco": "Incineroar + Heatran",
+   "turno1": "Garchomp Mega Evolui. Upper Hand no usuário de Fake Out ou Wide Guard (ver a matriz) + Draco Meteor no Regidrago ou Earth Power no Regieleki ou Heatran.",
+   "turno2": "A Garchomp segue atacando. O Flamigo usa Brave Bird ou Close Combat, ou Wide Guard de novo. Se ele cair, entra o Incineroar com Intimidate.",
+   "quando": "Contra o time padrão do meta: Rillaboom, Heatran, Regidrago, Regieleki."
+  },
+  {
+   "dupla": "**Flamigo + Incineroar**",
+   "banco": "Garchomp + Primarina",
+   "turno1": "Fake Out no mais perigoso + Brave Bird no Sneasler ou Rillaboom, ou Upper Hand no Fake Out deles.",
+   "turno2": "Parting Shot para trazer a Garchomp com segurança. O Flamigo segue atacando.",
+   "quando": "Contra físicos: Sneasler, Kingambit, Basculegion, Garchomp."
+  },
+  {
+   "dupla": "**Garchomp + Heatran**",
+   "banco": "Incineroar + Primarina",
+   "turno1": "Mega + Draco ou Earth Power no setter ou no parceiro dele. O Heatran usa Heat Wave ou Protect.",
+   "turno2": "Bata no que sobrou. Se o Trick Room subiu, Heatran, Incineroar e Primarina são lentos e agem bem nele.",
+   "quando": "Contra Trick Room (Farigiraf com Armor Tail bloqueia Fake Out e Upper Hand) e contra Tailwind."
+  },
+  {
+   "dupla": "**Rillaboom + Flamigo**",
+   "banco": "Incineroar + Primarina",
+   "turno1": "Fake Out no Tatsugiri ou no parceiro + Close Combat no Dondozo.",
+   "turno2": "Wood Hammer no Dondozo.",
+   "quando": "Contra Commander (Dondozo + Tatsugiri)."
+  }
+ ],
+ "matriz_turno1": {
+  "abertura": "Flamigo + Garchomp contra dupla com Fake Out + atacante em área (ex.: Rillaboom ou Incineroar + Regidrago)",
+  "planos": [
+   {
+    "nome": "Plano Corte",
+    "acao": "Upper Hand no usuário de Fake Out + Garchomp Mega com Draco Meteor no Regidrago"
+   },
+   {
+    "nome": "Plano Guarda",
+    "acao": "Wide Guard + Garchomp Mega com Draco Meteor ou Earth Power"
+   }
+  ],
+  "respostas": [
+   "Fake Out na Garchomp + golpe em área",
+   "Fake Out no Flamigo + golpe em área",
+   "Sem Fake Out (Protect ou golpe em um alvo)"
+  ],
+  "resultados": [
+   [
+    "O usuário de Fake Out perde a vez. O Draco mata o Regidrago antes do Dragon Energy (145,8–171,8%).",
+    "Igual: o Upper Hand sai primeiro (155 contra no máx. 150) e anula o Fake Out. O Regidrago cai.",
+    "O Upper Hand falha. A Garchomp ainda bate primeiro, mas um Regidrago com Protect sobrevive e o golpe em área do parceiro entra."
+   ],
+   [
+    "A Garchomp leva o flinch, mas Mega Evolui mesmo assim. O golpe em área é bloqueado. Ninguém perde nada e você entra no turno 2 com 201 de Velocidade.",
+    "O Flamigo gasta a Sash, mas o golpe em área é bloqueado e a Garchomp mata o Regidrago.",
+    "O Wide Guard foi desperdiçado. A Garchomp bate normalmente."
+   ]
+  ],
+  "como_misturar": "Use o **Corte** quando o adversário abrir com Rillaboom ou Incineroar. Use a **Guarda** quando ele abrir com dois atacantes em área, com Sneasler (mais rápido que o Flamigo, então o Upper Hand chega tarde) ou quando você suspeitar de Regidrago com Scarf (até 217). Em Bo1 o adversário não conhece o seu time, então alterne sem medo de ser lido."
+ },
+ "exemplos": [
+  {
+   "titulo": "Contra Incineroar + Regidrago (uma das aberturas que mais vencem)",
+   "situacao": "Você abre com Flamigo + Garchomp e deixa Incineroar e Heatran no banco. O adversário abre com Incineroar + Regidrago e tem Rillaboom e Heatran atrás.",
+   "turnos": [
+    "Turno 1 (Plano Corte): a Garchomp Mega Evolui. O Flamigo usa **Upper Hand no Incineroar**: 155 contra no máx. 123, então ele age primeiro e o Fake Out é cancelado. O Intimidate não afeta a Garchomp especial e o Flamigo é imune (Scrappy). A Garchomp Z (201) usa **Draco Meteor no Regidrago**: 145,8–171,8%, ele cai antes de usar Dragon Energy.",
+    "Turno 2: entra o Rillaboom deles. A Garchomp está com −2 de Atq. Esp. por causa do Draco. Ela usa **Flamethrower no Rillaboom** ou Protect. O Flamigo usa **Brave Bird no Rillaboom** (103,5–123,6% num Rillaboom AV). Se o Rillaboom usar Fake Out no Flamigo, a Sash segura.",
+    "Turno 3: troque a Garchomp pelo Heatran para resetar o Draco. O Flamigo segue com Close Combat no Incineroar (98–115,8%)."
+   ],
+   "licao": "O Upper Hand tira o turno do Fake Out e a Garchomp tira o atacante principal no mesmo turno. É um 2 contra 1 logo de início."
+  },
+  {
+   "titulo": "Contra Sneasler + Kingambit (o adversário tem Fake Out mais rápido)",
+   "situacao": "O adversário mostra Sneasler, Kingambit, Basculegion, Rillaboom, Heatran e Froslass. Você leva Flamigo, Incineroar, Garchomp e Primarina e abre com Flamigo + Incineroar.",
+   "turnos": [
+    "Turno 1: o Intimidate baixa o Sneasler, mas o Kingambit tem Defiant e termina com +1 de Ataque no saldo. O Sneasler é mais rápido que o Flamigo, então o Upper Hand não chega antes. Use **Fake Out do Incineroar no Sneasler** e **Brave Bird do Flamigo no Sneasler**: 180,9–214%, ele cai. O Kingambit bate em alguém, e a Sash do Flamigo segura.",
+    "Turno 2: o Kingambit +1 é o problema. **Não use Parting Shot nele**: são dois atributos baixados, e o Defiant daria +4. Troque o Incineroar pela Garchomp. O **Close Combat do Flamigo** tira 73,4–87,9% do Kingambit, mesmo com a Chople. O Sucker Punch dele é prioridade, então o Upper Hand também serve aqui (o Flamigo é bem mais rápido).",
+    "Turno 3: a Garchomp Z Mega e a Primarina limpam o que sobrou (Moonblast mata Garchomp; Hyper Voice acerta os dois)."
+   ],
+   "licao": "Contra Fake Out mais rápido que o Flamigo, use o Fake Out do seu lado e aproveite a Sash. O Upper Hand fica para Rillaboom e Incineroar."
+  }
+ ],
+ "previa": [
+  {
+   "adversario": "Padrão (Rillaboom, Heatran, Regidrago, Regieleki)",
+   "leve": "Flamigo, Garchomp, Incineroar, Heatran",
+   "abertura": "Flamigo + Garchomp"
+  },
+  {
+   "adversario": "Físicos (Sneasler, Kingambit, Basculegion)",
+   "leve": "Flamigo, Incineroar, Garchomp, Primarina",
+   "abertura": "Flamigo + Incineroar"
+  },
+  {
+   "adversario": "Trick Room (Farigiraf, Indeedee-F)",
+   "leve": "Garchomp, Heatran, Incineroar, Primarina",
+   "abertura": "Garchomp + Heatran"
+  },
+  {
+   "adversario": "Tailwind (Whimsicott, Mega Salamence)",
+   "leve": "Garchomp, Heatran, Primarina, Incineroar",
+   "abertura": "Garchomp + Heatran (Icy Wind de reserva)"
+  },
+  {
+   "adversario": "Commander (Dondozo + Tatsugiri)",
+   "leve": "Rillaboom, Flamigo, Incineroar, Primarina",
+   "abertura": "Rillaboom + Flamigo"
+  },
+  {
+   "adversario": "Chuva (Pelipper, Archaludon, Basculegion)",
+   "leve": "Rillaboom, Garchomp, Flamigo, Heatran",
+   "abertura": "Rillaboom + Garchomp"
+  },
+  {
+   "adversario": "Sol (Mega Charizard Y)",
+   "leve": "Flamigo, Heatran, Garchomp, Primarina",
+   "abertura": "Flamigo + Heatran (o Wide Guard bloqueia o Heat Wave)"
+  },
+  {
+   "adversario": "Fadas (Mega Floette, Whimsicott, Sylveon)",
+   "leve": "Heatran, Incineroar, Rillaboom, Flamigo",
+   "abertura": "Heatran + Rillaboom"
+  },
+  {
+   "adversario": "Espelho (Rillaboom + Incineroar + Heatran)",
+   "leve": "Flamigo, Garchomp, Primarina, Heatran",
+   "abertura": "Flamigo + Garchomp"
+  }
+ ],
+ "matchups": [
+  {
+   "ameaca": "Rillaboom (50,2%)",
+   "perigo": "Fake Out, Grassy Glide com prioridade e High Horsepower no Heatran.",
+   "como": "Upper Hand anula o Fake Out e o Grassy Glide. Brave Bird mata (103,5–123,6%). O Heatran resiste a Grama e o Flamethrower da Garchomp pega ele."
+  },
+  {
+   "ameaca": "Sneasler (33,2%)",
+   "perigo": "Mais rápido que o Flamigo (até 189), Fake Out e Close Combat no Incineroar e no Heatran. Com White Herb ele ignora o Intimidate.",
+   "como": "Brave Bird do Flamigo mata (180,9–214%). Fake Out do seu lado nele. A Garchomp Z é mais rápida (201)."
+  },
+  {
+   "ameaca": "Heatran (33,0%)",
+   "perigo": "Heat Wave e Earth Power, e a Shuca segura o primeiro golpe de Terra.",
+   "como": "Close Combat (90,9–107,1%), Hyper Voice da Primarina (60,6–72,7%) e Earth Power do seu Heatran ou da Garchomp. O Wide Guard bloqueia o Heat Wave."
+  },
+  {
+   "ameaca": "Regidrago (23,7%)",
+   "perigo": "Dragon Energy em área com Life Orb ou Dragon Fang, Draco Meteor e Earth Power no Heatran.",
+   "como": "Draco da Garchomp Z mata (145,8–171,8%) e é mais rápido. Moonblast da Primarina (91,7–108,3%). O Wide Guard bloqueia o Dragon Energy e a Primarina é imune."
+  },
+  {
+   "ameaca": "Whimsicott (22,9%)",
+   "perigo": "Tailwind com prioridade (Prankster) e Moonblast na Garchomp (63,6–75,7%).",
+   "como": "Heat Wave e Flash Cannon do Heatran, Brave Bird do Flamigo (passa a Sash só se ela já foi quebrada) e Fake Out antes do Tailwind. Icy Wind para inverter."
+  },
+  {
+   "ameaca": "Basculegion (22,2%)",
+   "perigo": "Last Respects e Wave Crash fortes, mais Aqua Jet.",
+   "como": "Intimidate e Grassy Glide (94,4–112,7%). O Upper Hand pune o Aqua Jet. O Wave Crash em −1 tira só 31,5–37,6% do Rillaboom."
+  },
+  {
+   "ameaca": "Regieleki (18,8%)",
+   "perigo": "O mais rápido do meta, Electroweb para controle de velocidade e Thunderbolt na Primarina e no Flamigo.",
+   "como": "Earth Power da Garchomp Z mata (119,7–141,4%). Wide Guard bloqueia o Electroweb. A Primarina aguenta um Thunderbolt (84,6–99,4%)."
+  },
+  {
+   "ameaca": "Gholdengo (17,1%)",
+   "perigo": "Make It Rain em área e Good as Gold (imune a Parting Shot).",
+   "como": "Close Combat com Scrappy mata (120,7–142,7%). Wide Guard bloqueia o Make It Rain."
+  }
+ ],
+ "calculos": [
+  {
+   "titulo": "Brave Bird do Flamigo no Rillaboom AV",
+   "entrada": {
+    "atacante": {
+     "species": "Flamigo",
+     "item": "Focus Sash",
+     "ability": "Scrappy",
+     "nature": "Jolly",
+     "sp": "3/32/0/0/0/31"
+    },
+    "defensor": {
+     "species": "Rillaboom",
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
+     "sp": "24/32/0/0/4/6"
+    },
+    "golpe": "Brave Bird"
+   },
+   "comentario": "Mata de uma vez o Pokémon mais usado do formato, mesmo com Assault Vest (a AV não ajuda contra golpe físico)."
+  },
+  {
+   "titulo": "Close Combat do Flamigo no Heatran Shuca",
+   "entrada": {
+    "atacante": {
+     "species": "Flamigo",
+     "item": "Focus Sash",
+     "ability": "Scrappy",
+     "nature": "Jolly",
+     "sp": "3/32/0/0/0/31"
+    },
+    "defensor": {
+     "species": "Heatran",
+     "item": "Shuca Berry",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "sp": "32/0/0/32/0/2"
+    },
+    "golpe": "Close Combat"
+   },
+   "comentario": "Metade das rolagens mata. Se o Heatran já levou algum dano, ele cai."
+  },
+  {
+   "titulo": "Close Combat com Scrappy no Gholdengo",
+   "entrada": {
+    "atacante": {
+     "species": "Flamigo",
+     "item": "Focus Sash",
+     "ability": "Scrappy",
+     "nature": "Jolly",
+     "sp": "3/32/0/0/0/31"
+    },
+    "defensor": {
+     "species": "Gholdengo",
+     "item": "Life Orb",
+     "ability": "Good as Gold",
+     "nature": "Modest",
+     "sp": "2/0/0/32/0/32"
+    },
+    "golpe": "Close Combat"
+   },
+   "comentario": "Com Scrappy, o Lutador acerta Fantasma: o Gholdengo cai de uma vez, mesmo sendo Aço/Fantasma."
+  },
+  {
+   "titulo": "Draco Meteor da Mega Garchomp Z no Regidrago",
+   "entrada": {
+    "atacante": {
+     "species": "Garchomp-Mega-Z",
+     "item": "Garchompite Z",
+     "ability": "Levitate",
+     "nature": "Timid",
+     "sp": "15/0/0/32/7/12"
+    },
+    "defensor": {
+     "species": "Regidrago",
+     "item": "Life Orb",
+     "ability": "Dragon's Maw",
+     "nature": "Timid",
+     "sp": "2/0/0/32/0/32"
+    },
+    "golpe": "Draco Meteor"
+   },
+   "comentario": "A Garchomp Z (201) é mais rápida que o Regidrago Timid (até 145) e o mata antes do Dragon Energy."
+  },
+  {
+   "titulo": "Earth Power da Mega Garchomp Z no Regieleki",
+   "entrada": {
+    "atacante": {
+     "species": "Garchomp-Mega-Z",
+     "item": "Garchompite Z",
+     "ability": "Levitate",
+     "nature": "Timid",
+     "sp": "15/0/0/32/7/12"
+    },
+    "defensor": {
+     "species": "Regieleki",
+     "item": "Life Orb",
+     "ability": "Transistor",
+     "nature": "Timid",
+     "sp": "2/0/0/32/0/32"
+    },
+    "golpe": "Earth Power"
+   },
+   "comentario": "Mata o Regieleki de uma vez. Ele é mais rápido, então tenha o Wide Guard pronto para o Electroweb."
+  },
+  {
+   "titulo": "Hyper Voice (Água) da Primarina no Heatran",
+   "entrada": {
+    "atacante": {
+     "species": "Primarina",
+     "item": "Mystic Water",
+     "ability": "Liquid Voice",
+     "nature": "Calm",
+     "sp": "20/0/0/19/27/0"
+    },
+    "defensor": {
+     "species": "Heatran",
+     "item": "Shuca Berry",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "sp": "32/0/0/32/0/2"
+    },
+    "golpe": "Hyper Voice"
+   },
+   "comentario": "Em área: tira mais da metade do Heatran e ainda acerta o parceiro dele."
+  },
+  {
+   "titulo": "Grassy Glide do Rillaboom no Basculegion",
+   "entrada": {
+    "atacante": {
+     "species": "Rillaboom",
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
+     "sp": "22/32/4/0/1/7"
+    },
+    "defensor": {
+     "species": "Basculegion",
+     "item": "Life Orb",
+     "ability": "Adaptability",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32"
+    },
+    "golpe": "Grassy Glide",
+    "campo": {
+     "terrain": "grassy"
+    }
+   },
+   "comentario": "Com prioridade no terreno: termina o Basculegion antes do Aqua Jet e muitas vezes o mata do PV cheio."
+  },
+  {
+   "titulo": "Draco Meteor do Regidrago no Incineroar",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "item": "Life Orb",
+     "ability": "Dragon's Maw",
+     "nature": "Timid",
+     "sp": "2/0/0/32/0/32"
+    },
+    "defensor": {
+     "species": "Incineroar",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "nature": "Careful",
+     "sp": "32/0/12/0/22/0"
+    },
+    "golpe": "Draco Meteor"
+   },
+   "comentario": "O spread do Incineroar foi feito para aguentar isto. Sobra PV para o Fake Out e a Sitrus."
+  },
+  {
+   "titulo": "Close Combat do Sneasler no Incineroar após Intimidate",
+   "entrada": {
+    "atacante": {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32",
+     "boosts": {
+      "atk": -1
+     }
+    },
+    "defensor": {
+     "species": "Incineroar",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "nature": "Careful",
+     "sp": "32/0/12/0/22/0"
+    },
+    "golpe": "Close Combat"
+   },
+   "comentario": "Com o Intimidate o Incineroar aguenta. Se o Sneasler tiver White Herb, o Intimidate é desfeito e ele mata."
+  },
+  {
+   "titulo": "Thunderbolt do Regieleki na Primarina",
+   "entrada": {
+    "atacante": {
+     "species": "Regieleki",
+     "item": "Life Orb",
+     "ability": "Transistor",
+     "nature": "Timid",
+     "sp": "2/0/0/32/0/32"
+    },
+    "defensor": {
+     "species": "Primarina",
+     "item": "Mystic Water",
+     "ability": "Liquid Voice",
+     "nature": "Calm",
+     "sp": "20/0/0/19/27/0"
+    },
+    "golpe": "Thunderbolt"
+   },
+   "comentario": "O spread Calm faz a Primarina aguentar o golpe super efetivo do Pokémon mais rápido do meta e responder."
+  }
+ ],
+ "fraquezas_estrategicas": "**1. Fake Out mais rápido que o Flamigo** (Sneasler até 189): o Upper Hand não chega a tempo. Use o seu Fake Out e confie na Sash. **2. Tailwind de Whimsicott** (Prankster): só o Icy Wind responde, e ele tem 95% de precisão. **3. Regidrago com Scarf** (até 217) passa a Garchomp Z, e o Dragon Energy em área machuca. Contra ele, o Plano Guarda (Wide Guard) é melhor. **4. Gelo** bate em três (Garchomp Z, Flamigo, Rillaboom). Heatran, Incineroar e Primarina resistem: mantenha pelo menos um deles em campo contra Froslass. **5. Armor Tail do Farigiraf** bloqueia Fake Out e Upper Hand no lado dele.",
+ "vantagens": [
+  "Duas formas de tirar o turno do adversário: Upper Hand contra Fake Out e prioridade, Wide Guard contra golpes em área.",
+  "Mega escondida: o adversário vê um Garchomp comum e não prevê um Dragão especial com Levitate e 201 de Velocidade.",
+  "Dois Fake Out, Intimidate com Parting Shot e Scrappy: controle forte nos primeiros turnos.",
+  "Cobre os 10 mais usados com golpes conferidos na calculadora.",
+  "Pouca dependência de um combo: qualquer 4 do time tem plano.",
+  "Com team sheet fechado, ninguém sabe dos golpes nem dos spreads."
+ ],
+ "plano": {
+  "inicio": "Abra com Flamigo + Garchomp quase sempre. Mega Evolua no turno 1. Use a matriz para escolher Upper Hand ou Wide Guard. O objetivo do turno 1 é derrubar o atacante principal deles sem perder ninguém.",
+  "meio": "Traga o Incineroar para Intimidate e Fake Out. Use Parting Shot para reaproveitar os dois. O Heatran e a Primarina batem em área. Troque a Garchomp depois do Draco para resetar o Atq. Esp.",
+  "fim": "A Garchomp Z (201) fecha a partida. Guarde-a com PV para o final contra times lentos, e guarde o Icy Wind contra quem está no Tailwind."
+ },
+ "erros_comuns": [
+  "Usar Upper Hand contra Sneasler: ele é mais rápido e o Fake Out dele sai antes.",
+  "Usar Upper Hand quando o alvo não vai usar prioridade: o golpe falha. Na dúvida, Wide Guard ou ataque.",
+  "Esquecer de Mega Evoluir a Garchomp no turno 1: sem a Mega ela tem 147 de Velocidade e é Terra/Dragão, então leva 4x de Gelo.",
+  "Achar que a Garchomp tem Earthquake: ela usa Earth Power, que é de um alvo só e não acerta o parceiro.",
+  "Usar Parting Shot no Kingambit: o Defiant dá +2 de Ataque para cada atributo baixado (+4 no total).",
+  "Brave Bird com pouco PV: o recuo derruba o Flamigo."
+ ],
+ "ajustes": [
+  "Se Sneasler com Fake Out dominar o ranked: troque Upper Hand por **Quick Guard** (o Flamigo aprende; protege os dois de prioridade).",
+  "Se Regidrago com Scarf passar de ~25% do uso dele: abra com a Guarda por padrão.",
+  "Se Trick Room subir: troque Throat Chop do Incineroar por **Taunt** (ele aprende).",
+  "Prefere mais bulk na Primarina? Troque a Mystic Water por **Leftovers** (perde 20% no dano de Água).",
+  "Se o team sheet for aberto (não é o caso do Global Challenge): abra com a Guarda e troque Upper Hand por Quick Guard."
+ ],
+ "historico": [
+  "**2026-12-11:** criação do time para o Global Challenge III 2027 (Bo1, team sheet fechado, confirmado por Victory Road). Meta de referência: Pikalytics M-D de 09/12/2026.",
+  "**Decisão final do time (23 a 24/12, antes de se inscrever):** git pull e Pikalytics da semana; `node calc/calc.js meta` nos 6; gatilhos: Regidrago Scarf acima de ~25% ou Sneasler como Fake Out principal → Guarda como padrão e Quick Guard no lugar de Upper Hand; algo comum acima de 155 ou 201 → ajustar Velocidade; muito Trick Room → Taunt no Incineroar; ler patches no Serebii; montar o Battle Team, conferir com o paste e só então se inscrever (Battle > Online Competitions, até 27/12 22:59)."
+ ]
+}
