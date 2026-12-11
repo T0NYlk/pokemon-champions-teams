@@ -1,0 +1,649 @@
+{
+ "nome": "Muralha Flamingo",
+ "tipo": "Maddo's Cup #14",
+ "arquetipo": "Wide Guard + Quick Guard com duas Megas (Heatran ou Latios) e Fake Out",
+ "dificuldade": "Média",
+ "resumo_rapido": "O Flamigo bloqueia golpes em área e prioridade enquanto a Mega escolhida na prévia (Heatran ou Latios) derruba o que o adversário trouxe.",
+ "ideia": [
+  "**Por que este time serve ao Maddo's Cup #14:** é um torneio de lista aberta (o adversário vê espécie, item, habilidade e golpes), em melhor de 3 contra o mesmo jogador, e com até 10 rodadas em 2 dias. Isso pede flexibilidade (duas Megas, 4 aberturas, plano B para os jogos 2 e 3) e consistência (quase tudo com 100% de precisão e nada dependendo de crítico ou flinch). O pick surpresa, o **Flamigo**, continua difícil de enfrentar mesmo visto na lista, porque obriga o adversário a escolher entre se proteger de Wide Guard ou de Quick Guard.",
+  "O meta da M-D (Pikalytics, 09/12/2026) vive de **golpes em área** (Dragon Energy do Regidrago, Blizzard da Froslass na neve, Heat Wave do Heatran, Electroweb do Regieleki, Make It Rain do Gholdengo, Hyper Voice da Primarina) e de **prioridade** (Fake Out e Grassy Glide do Rillaboom, Aqua Jet do Basculegion, Sucker Punch do Kingambit). O Flamigo carrega as duas guardas.",
+  "Em volta dele ficam duas Megas que pedem respostas opostas: **Mega Heatran** (resiste a Fada, Gelo e Dragão; teme Terra e Lutador) e **Mega Latios** (rápido, imune a Terra, derruba Regidrago e Sneasler; teme Fada, Gelo e Sombrio). Incineroar e Rillaboom dão Fake Out, Intimidate e Grassy Terrain; a Primarina é a Fada reserva."
+ ],
+ "como_nasceu": "O Tony pediu um time só para o Maddo's Cup #14 (Limitless, 12 e 13/12, Reg M-D, lista aberta, Bo3). Partindo do uso do Pikalytics de 09/12 (Rillaboom 50%, Sneasler 33%, Heatran 33%, depois Regidrago, Whimsicott, Basculegion, Incineroar, Garchomp, Froslass e Regieleki), a pergunta foi: o que todos esses times usam? A resposta: golpes em área e prioridade. O Flamigo é dos poucos que aprendem Wide Guard **e** Quick Guard, e ainda tem Scrappy e golpes que derrubam metade do top 10. A ideia de Flamigo com guarda veio do time do Global Challenge; aqui ela foi refeita para lista aberta: Quick Guard no lugar de Upper Hand (que, visto na lista, é fácil de evitar) e duas Megas.",
+ "como_vence": "O turno 1 é decidido pela guarda certa ou pelo Fake Out. A partir daí a Mega do jogo derruba um Pokémon por turno: o Mega Latios com Dragon Pulse e Luster Purge contra times rápidos de Dragão e Lutador, o Mega Heatran com Heat Wave e Earth Power contra Fadas, neve e Elétricos. O Flamigo fecha com Close Combat e Brave Bird quando as guardas já não são necessárias.",
+ "secoes_extra": [
+  {
+   "titulo": "Por que este time é bom para o Maddo's Cup #14",
+   "paragrafos": [
+    "**Lista aberta:** o adversário vê Wide Guard, Quick Guard, Close Combat e Brave Bird no Flamigo. Para escapar das duas guardas ele precisa usar só golpes de um alvo e sem prioridade, o que tira justamente a força de Rillaboom (Fake Out e Grassy Glide), Basculegion (Aqua Jet), Kingambit (Sucker Punch), Regidrago (Dragon Energy), Froslass (Blizzard), Regieleki (Electroweb) e Gholdengo (Make It Rain). A resposta limpa é Feint, e entre os mais usados só o Raichu carrega (7%).",
+    "**Duas Megas:** a lista mostra Heatranite e Latiosite com as habilidades de antes da Mega (Flash Fire e Levitate). Ele só descobre qual evolui no turno 1, e as duas pedem respostas opostas.",
+    "**O que fica escondido:** os spreads e os 4 que eu levo. O Heatran tem 28 SP em DefEsp e aguenta Earth Power de Regidrago e de Heatran (quem calcula com o spread padrão espera o OHKO). O Incineroar é focado em Defesa.",
+    "**Bo3:** 4 aberturas diferentes e a Mega pode trocar entre os jogos (tabela abaixo).",
+    "**Dois dias:** só Heat Wave (90%), High Horsepower e Icy Wind (95%) ficam abaixo de 100% de precisão. Nenhum plano depende de crítico ou flinch.",
+    "**O que ele vai preparar e por que não basta:** (1) bater só no Flamigo com golpes de um alvo: ele ainda ameaça OHKO em quase todo o meta, e eu troco para a abertura Incineroar + Heatran; (2) encher de Terra para o Heatran: Latios e Flamigo são imunes e ainda tem Intimidate; (3) Fada ou Gelo para o Latios: o Heatran resiste aos dois; (4) Kingambit na frente contra o Incineroar: o Incineroar fica atrás nesse jogo."
+   ]
+  },
+  {
+   "titulo": "Jogo 1 / jogo 2 / jogo 3: o que eu mudo",
+   "tabela": {
+    "cabecalho": [
+     "Adversário",
+     "Jogo 1",
+     "Jogo 2",
+     "Jogo 3"
+    ],
+    "linhas": [
+     [
+      "Rillaboom + Sneasler (+Basculegion ou Kingambit)",
+      "Flamigo + Latios, seguindo a matriz do turno 1",
+      "Se ele mirar no Flamigo: Incineroar + Heatran, com Latios atrás",
+      "A Mega que ele menos respeitou; os 4 do jogo que eu ganhei"
+     ],
+     [
+      "Neve (Froslass, Regieleki, Heatran, Rillaboom)",
+      "Flamigo + Heatran, Mega Heatran",
+      "Se ele tirar a neve da frente: Incineroar + Heatran",
+      "Se ele trouxer Feint ou só golpes de um alvo: Mega Latios"
+     ],
+     [
+      "Regidrago + Whimsicott + Gholdengo",
+      "Flamigo + Latios: Wide Guard + Dragon Pulse",
+      "Heatran na frente (o Dragon Energy faz 28–34% nele)",
+      "Misturo: Flamigo + Heatran e Latios atrás"
+     ],
+     [
+      "Trick Room (Farigiraf + Zangoose)",
+      "Rillaboom + Flamigo, Close Combat no Zangoose",
+      "Mega Heatran: no Trick Room ele age primeiro",
+      "Mantenho o que funcionou e guardo o Quick Guard"
+     ],
+     [
+      "Froslass + Kingambit",
+      "Flamigo + Heatran, sem Incineroar (Defiant)",
+      "Latios fora (Kowtow Cleave faz 102–120% nele)",
+      "Mesmo plano, trocando o alvo do Close Combat"
+     ]
+    ]
+   }
+  }
+ ],
+ "pokemon": [
+  {
+   "species": "Flamigo",
+   "item": "Focus Sash",
+   "ability": "Scrappy",
+   "nature": "Adamant",
+   "sp": "3/31/0/0/0/32",
+   "moves": [
+    "Close Combat",
+    "Brave Bird",
+    "Wide Guard",
+    "Quick Guard"
+   ],
+   "funcao": "O pick surpresa. Bloqueia os dois tipos de jogada que sustentam o meta da M-D (golpes em área e prioridade) e ainda ameaça derrubar de um golpe Heatran, Incineroar, Rillaboom, Sneasler, Froslass e Gholdengo.",
+   "golpes_explicacao": {
+    "Close Combat": "Golpe de Lutador de 120 de poder. Com **Scrappy** acerta Fantasmas (Froslass, Gholdengo, Basculegion). Derruba Heatran e Incineroar de um golpe.",
+    "Brave Bird": "Voador de 120. Derruba Rillaboom (com Assault Vest) e Sneasler de um golpe. Tem 33% de recuo, que quebra o próprio Focus Sash.",
+    "Wide Guard": "Prioridade +3: protege os dois do seu lado de golpes em área (Dragon Energy, Blizzard, Heat Wave, Electroweb, Make It Rain, Hyper Voice, Rock Slide, Icy Wind). No código do Showdown ele não tem a checagem de repetição do Protect, então funciona turno após turno.",
+    "Quick Guard": "Prioridade +3: protege os dois do seu lado de golpes com prioridade (Fake Out, Grassy Glide, Aqua Jet, Sucker Punch e golpes de status do Prankster)."
+   },
+   "item_motivo": "**Focus Sash**: garante pelo menos um turno de Wide Guard ou Quick Guard mesmo contra golpes que o derrubariam (Zap Cannon de Mega Raichu, Dragon Energy de Regidrago). Como o Quick Guard bloqueia Fake Out, o Sash raramente é quebrado por ele.",
+   "spread_motivo": "Metas do otimizador (Adamant): **derrubar Heatran** com Close Combat (100–118%), **derrubar Rillaboom AV** com Brave Bird (108–128%), **derrubar Incineroar** com Close Combat (105–125%) e **passar o Heatran mais rápido possível (141)**: exigiram 31 Atq e 32 Vel (142). Com o Sash, PV e defesas não mudam nada; os 3 que sobraram foram para PV.",
+   "dicas": "Scrappy (habilidade comum) também deixa o Flamigo imune a Intimidate. Não use Wide Guard e Quick Guard no mesmo turno: só um golpe por Pokémon, então escolha pela leitura do turno."
+  },
+  {
+   "species": "Heatran",
+   "item": "Heatranite",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "sp": "7/0/0/31/28/0",
+   "moves": [
+    "Heat Wave",
+    "Earth Power",
+    "Flash Cannon",
+    "Protect"
+   ],
+   "funcao": "Mega A. Tanque especial que bate muito forte: resiste a Fada, Gelo, Dragão, Grama e Aço, e derruba Whimsicott, Froslass, Raichu, Regieleki e Sneasler.",
+   "golpes_explicacao": {
+    "Heat Wave": "Fogo em área (90% de precisão, o único golpe abaixo de 95% no time). Derruba Whimsicott e Froslass-Mega de um golpe na forma Mega.",
+    "Earth Power": "Terra: derruba Mega Raichu Y, Regieleki e Sneasler; 2HKO no Heatran adversário mesmo com Shuca Berry.",
+    "Flash Cannon": "Aço de 100% de precisão contra Froslass, Primarina e Fadas quando o Heat Wave não é seguro.",
+    "Protect": "Essencial: o Heatran é fraco a Lutador e 4x a Terra. Protect no turno em que o Sneasler ou o Rillaboom miram nele."
+   },
+   "item_motivo": "**Heatranite**: Mega Heatran ganha 175 de AtqEsp e 141 de DefEsp (Water Compaction no lugar de Flash Fire). Na lista aberta aparece a habilidade de antes da Mega, Flash Fire.",
+   "spread_motivo": "Bulk primeiro (forma Mega): **aguentar Earth Power de Regidrago Life Orb** (84,4–99,4%), **aguentar Earth Power de Heatran Modest** (83,2–99,4%), **aguentar Close Combat de Sneasler após Intimidate** (83,2–98,3%) e **aguentar High Horsepower de Rillaboom após Intimidate** (78,6–92,5%). Isso pediu 7 PV e 28 DefEsp; o resto (31) foi para AtqEsp. Sem Velocidade: no Trick Room adversário ele age primeiro, e no Tailwind do Latios chega a 174.",
+   "dicas": "Só Mega Evolua o Heatran nos jogos do 'modo Heatran'. Sem Mega, ele cai para o Earth Power do Regidrago (102–123%)."
+  },
+  {
+   "species": "Latios",
+   "item": "Latiosite",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "sp": "6/0/0/32/0/28",
+   "moves": [
+    "Dragon Pulse",
+    "Luster Purge",
+    "Tailwind",
+    "Protect"
+   ],
+   "funcao": "Mega B. Atacante especial rápido que derruba Regidrago, Garchomp e Sneasler de um golpe e resiste a Lutador, Grama, Água, Fogo e Elétrico; Levitate dá imunidade a Terra.",
+   "golpes_explicacao": {
+    "Dragon Pulse": "Dragão de 100% de precisão (sem o -2 do Draco Meteor). Na forma Mega derruba Regidrago e Garchomp de um golpe.",
+    "Luster Purge": "Psíquico de 95 de poder e 100% de precisão. Derruba Sneasler com folga e pode baixar a DefEsp do alvo.",
+    "Tailwind": "Dobra a velocidade do time por 4 turnos. O Latios já é rápido: o Tailwind é para o Mega Heatran (174), o Incineroar e a Primarina passarem o Sneasler e a Froslass. Use só quando o jogo pedir.",
+    "Protect": "Contra Kingambit, Gholdengo de Specs e Dragon Energy sem Wide Guard."
+   },
+   "item_motivo": "**Latiosite**: Mega Latios tem 160 de AtqEsp. Na lista aparece Levitate (a Mega mantém Levitate).",
+   "spread_motivo": "Metas: **passar Sneasler Adamant 32 Vel (172)** e **Garchomp Jolly (169)** pediram 28 Vel (173). Ele aguenta sem investimento o Shadow Ball de Froslass-Mega (78–93%), o Moonblast de Primarina (79–94%) e o Kowtow Cleave de Kingambit após Intimidate (68–82%). O resto foi para AtqEsp, porque 32 AtqEsp é o que garante o OHKO no Regidrago (com 6 seria só 50%).",
+   "dicas": "Leve o Latios com o Flamigo ao lado: o Dragon Energy do Regidrago derruba o Mega Latios de um golpe (166–199%) e o Wide Guard é o que impede isso."
+  },
+  {
+   "species": "Incineroar",
+   "item": "Sitrus Berry",
+   "ability": "Intimidate",
+   "nature": "Careful",
+   "sp": "32/0/31/0/3/0",
+   "moves": [
+    "Fake Out",
+    "Flare Blitz",
+    "Parting Shot",
+    "Throat Chop"
+   ],
+   "funcao": "Controle de turno com Fake Out e Intimidate, e pivô com Parting Shot para reaproveitar o Intimidate.",
+   "golpes_explicacao": {
+    "Fake Out": "Prioridade +3, faz o alvo perder o turno (só no primeiro turno em campo).",
+    "Flare Blitz": "Fogo forte contra Whimsicott, Rillaboom e Sneasler.",
+    "Parting Shot": "Baixa Atq e AtqEsp do alvo e troca o Incineroar, trazendo Heatran ou Latios com segurança.",
+    "Throat Chop": "Sombrio contra Latios, Froslass, Gholdengo e Basculegion, e impede golpes de som (o Hyper Voice da Primarina adversária) por 2 turnos."
+   },
+   "item_motivo": "**Sitrus Berry**: recupera 1/4 dos PV e deixa o Incineroar ficar mais um turno.",
+   "spread_motivo": "Careful 32 PV / 31 Def: **aguentar Wave Crash de Basculegion Scarf após Intimidate** (77–91%), **Earth Power de Regidrago Life Orb** (54–64%), **Earth Power de Heatran Life Orb** (71–84%) e **Close Combat de Sneasler após Intimidate** (63–75%). Os 3 que sobraram foram para DefEsp.",
+   "dicas": "Não abra com ele contra Kingambit (Defiant ganha +2 Atq com o Intimidate). Contra Sneasler com White Herb, o Intimidate é anulado na hora e ativa o Unburden (velocidade em dobro)."
+  },
+  {
+   "species": "Rillaboom",
+   "item": "Assault Vest",
+   "ability": "Grassy Surge",
+   "nature": "Adamant",
+   "sp": "32/29/0/0/5/0",
+   "moves": [
+    "Fake Out",
+    "Grassy Glide",
+    "Wood Hammer",
+    "High Horsepower"
+   ],
+   "funcao": "Segundo Fake Out, Grassy Terrain (cura 1/16 por turno e enfraquece Earthquake) e Grassy Glide com prioridade.",
+   "golpes_explicacao": {
+    "Fake Out": "Segundo controle de turno 1.",
+    "Grassy Glide": "Grama com prioridade +1 no Grassy Terrain: termina alvos baixos antes deles agirem.",
+    "Wood Hammer": "Grama de 120: derruba Basculegion e Regieleki de um golpe.",
+    "High Horsepower": "Terra (95% de precisão) contra Heatran: OHKO sem Shuca Berry (111–131%), 2HKO com Shuca."
+   },
+   "item_motivo": "**Assault Vest**: +50% de DefEsp. Ele não usa Protect, então a Vest é de graça.",
+   "spread_motivo": "Bulk primeiro: as metas **aguentar Blizzard de Froslass-Mega na neve** (61–72%), **Heat Wave de Heatran Life Orb** (71–84%) e **Dragon Energy de Regidrago Dragon Fang** (59–70%) pediram só 5 DefEsp com 32 PV. O resto foi para Atq (29). Sem Velocidade: 105 já passa o Heatran adversário (99).",
+   "dicas": "O Grassy Terrain não reduz High Horsepower (só Earthquake, Bulldoze e Magnitude): o Rillaboom adversário ainda bate forte no Heatran."
+  },
+  {
+   "species": "Primarina",
+   "item": "Leftovers",
+   "ability": "Liquid Voice",
+   "nature": "Calm",
+   "sp": "28/0/0/31/7/0",
+   "moves": [
+    "Hyper Voice",
+    "Moonblast",
+    "Icy Wind",
+    "Protect"
+   ],
+   "funcao": "Fada reserva contra Dragões e Água em área contra Heatran, Garchomp e Incineroar. Icy Wind como controle de velocidade sem Tailwind.",
+   "golpes_explicacao": {
+    "Hyper Voice": "Com Liquid Voice vira Água em área: 54–65% no Heatran adversário.",
+    "Moonblast": "Fada de 95: quase derruba Regidrago de um golpe (97–115%).",
+    "Icy Wind": "Gelo em área (95%) que baixa a Velocidade dos dois adversários.",
+    "Protect": "Para os turnos de Sneasler, Rillaboom e Regieleki."
+   },
+   "item_motivo": "**Leftovers**: recupera 1/16 por turno; somado ao Grassy Terrain, aguenta mais tempo.",
+   "spread_motivo": "Metas: **aguentar Thunderbolt de Regieleki com Magnet** (83–99%), **Grassy Glide de Rillaboom no terreno** (83–99%), **Make It Rain de Gholdengo Specs** (54–64%) e **Dire Claw de Sneasler após Intimidate** (70–83%). Pediram 28 PV e 7 DefEsp com natureza Calm; o resto foi para AtqEsp.",
+   "dicas": "É a sexta opção: leve quando o adversário tiver Dragões e pouco Elétrico e Veneno."
+  }
+ ],
+ "montagem": [
+  {
+   "pokemon": "Flamigo",
+   "passos": "Natureza Adamant; ensinar Wide Guard e Quick Guard; Focus Sash.",
+   "custo": "~1.000+"
+  },
+  {
+   "pokemon": "Heatran",
+   "passos": "Comprar Heatranite; natureza Modest.",
+   "custo": "~2.500"
+  },
+  {
+   "pokemon": "Latios",
+   "passos": "Comprar Latiosite; natureza Timid; ensinar Luster Purge e Tailwind.",
+   "custo": "~3.000"
+  },
+  {
+   "pokemon": "Incineroar, Rillaboom, Primarina",
+   "passos": "Naturezas Careful, Adamant e Calm; Primarina com a habilidade oculta Liquid Voice.",
+   "custo": "~2.000"
+  }
+ ],
+ "velocidade_referencias": [
+  "Sneasler",
+  "Froslass-Mega",
+  "Raichu-Mega-Y",
+  "Whimsicott",
+  "Regidrago",
+  "Rillaboom",
+  "Heatran",
+  "Regieleki"
+ ],
+ "velocidade_texto": "O Latios (173) passa Sneasler Adamant (172) e Garchomp Jolly (169), mas não Froslass-Mega, Mega Raichu Y, Whimsicott e Regieleki com velocidade máxima. O Flamigo (142) passa o Heatran mais rápido (141). No Tailwind, o Mega Heatran chega a 174. No Trick Room adversário, Incineroar, Primarina e Heatran agem primeiro.",
+ "aberturas": [
+  {
+   "dupla": "**Flamigo + Latios** (Mega Latios)",
+   "banco": "Incineroar, Heatran",
+   "turno1": "Quick Guard ou Brave Bird (ver matriz) + Luster Purge no Sneasler ou Dragon Pulse no Regidrago.",
+   "turno2": "Wide Guard nos turnos de área; Tailwind se o Heatran for entrar.",
+   "quando": "Rillaboom + Sneasler, Regidrago + Whimsicott, Incineroar + Regidrago."
+  },
+  {
+   "dupla": "**Incineroar + Heatran** (Mega Heatran)",
+   "banco": "Flamigo, Rillaboom ou Primarina",
+   "turno1": "Fake Out no maior atacante + Earth Power ou Heat Wave (Protect se o Sneasler mirar no Heatran).",
+   "turno2": "Parting Shot para trazer o Flamigo.",
+   "quando": "Primarina + Raichu, Raichu + Regidrago, times de Fada."
+  },
+  {
+   "dupla": "**Flamigo + Heatran** (Mega Heatran)",
+   "banco": "Incineroar, Rillaboom",
+   "turno1": "Wide Guard + Heat Wave ou Flash Cannon na Froslass; ou Close Combat no Kingambit/Heatran.",
+   "turno2": "Close Combat na Froslass ou no Heatran adversário.",
+   "quando": "Núcleos de neve (Froslass + Regieleki + Heatran) e Froslass + Kingambit."
+  },
+  {
+   "dupla": "**Rillaboom + Flamigo**",
+   "banco": "Heatran, Incineroar",
+   "turno1": "Close Combat no Zangoose + Fake Out no parceiro (não no Farigiraf: Armor Tail bloqueia).",
+   "turno2": "Mega Heatran entra e age primeiro no Trick Room.",
+   "quando": "Trick Room (Farigiraf + Zangoose) e times de prioridade."
+  }
+ ],
+ "matriz_turno1": {
+  "abertura": "Flamigo + Mega Latios contra Rillaboom + Sneasler",
+  "planos": [
+   {
+    "nome": "Plano A (Quick Guard)",
+    "acao": "Quick Guard + Latios Mega Evolui e usa Luster Purge no Sneasler"
+   },
+   {
+    "nome": "Plano B (dois golpes)",
+    "acao": "Brave Bird no Rillaboom + Latios Mega Evolui e usa Luster Purge no Sneasler"
+   }
+  ],
+  "respostas": [
+   "Fake Out duplo (Rillaboom no Latios, Sneasler no Flamigo)",
+   "Fake Out do Rillaboom no Latios + Sneasler ataca",
+   "Sneasler usa Protect + Rillaboom ataca"
+  ],
+  "resultados": [
+   [
+    "Ótimo: os dois Fake Outs batem no Quick Guard e o Luster Purge derruba o Sneasler.",
+    "Bom: o Fake Out é bloqueado; o Sneasler acerta (Dire Claw faz 47–56% no Latios) e cai para o Luster Purge.",
+    "Neutro: o Luster Purge bate no Protect e o Grassy Glide é bloqueado; o Wood Hammer faz 40–47% no Latios."
+   ],
+   [
+    "Neutro: os dois ficam atordoados e nada acontece.",
+    "Bom: o Latios fica atordoado, mas o Brave Bird derruba o Rillaboom.",
+    "Ótimo: o Brave Bird derruba o Rillaboom e o Luster Purge só gasta o Protect."
+   ]
+  ],
+  "como_misturar": "A lista aberta mostra se o Sneasler tem Fake Out (52,7% dos sets). Com Fake Out na lista, comece pelo Plano A; sem, pelo Plano B. Se mostrou o Quick Guard no jogo 1, o adversário tende a atacar no jogo 2: aí o Plano B rende mais. O recuo do Brave Bird quebra o Sash."
+ },
+ "exemplos": [
+  {
+   "titulo": "Contra Rillaboom + Sneasler com Fake Out na lista",
+   "situacao": "Jogo 1. Ele mostra Rillaboom, Sneasler (com Fake Out), Heatran, Basculegion, Whimsicott e Incineroar. Você leva Flamigo, Latios, Incineroar e Heatran e abre com Flamigo + Latios.",
+   "turnos": [
+    "Plano A: Quick Guard e Mega Latios com Luster Purge no Sneasler. Os dois Fake Outs batem na guarda e o Sneasler cai.",
+    "Ele traz o Basculegion. Wide Guard não é preciso; use Brave Bird no Rillaboom (OHKO) e Dragon Pulse ou Luster Purge no Basculegion. Se ele usar Aqua Jet, Quick Guard de novo.",
+    "Com dois a menos, Tailwind do Latios e Incineroar entra para Fake Out e Parting Shot, guardando o Heatran para o fim."
+   ],
+   "licao": "Com a lista aberta você sabe quem tem Fake Out. Use isso para escolher a guarda antes de atacar."
+  },
+  {
+   "titulo": "Contra neve: Froslass + Regieleki",
+   "situacao": "Ele abre com Froslass-Mega + Regieleki, com Heatran e Rillaboom atrás. Você abre com Flamigo + Heatran.",
+   "turnos": [
+    "Wide Guard bloqueia Blizzard e Electroweb; o Heatran Mega Evolui e usa Earth Power no Regieleki (OHKO).",
+    "A Froslass usa Aurora Veil. Close Combat do Flamigo nela: na neve e com Veil faz 84–99%, então o Heatran completa com Flash Cannon.",
+    "Entra o Heatran deles: Close Combat do Flamigo derruba (100–118%) antes do Earth Power."
+   ],
+   "licao": "O Wide Guard não precisa ser usado sempre; ele vale no turno em que os dois golpes em área iriam sair juntos."
+  }
+ ],
+ "previa": [
+  {
+   "adversario": "Rillaboom + Sneasler, Regidrago, Whimsicott",
+   "leve": "Flamigo, Latios, Incineroar, Heatran",
+   "abertura": "Flamigo + Latios"
+  },
+  {
+   "adversario": "Neve (Froslass, Regieleki, Heatran)",
+   "leve": "Flamigo, Heatran, Incineroar, Rillaboom",
+   "abertura": "Flamigo + Heatran"
+  },
+  {
+   "adversario": "Primarina + Raichu ou Fadas",
+   "leve": "Incineroar, Heatran, Flamigo, Rillaboom",
+   "abertura": "Incineroar + Heatran"
+  },
+  {
+   "adversario": "Trick Room (Farigiraf)",
+   "leve": "Rillaboom, Flamigo, Heatran, Incineroar",
+   "abertura": "Rillaboom + Flamigo"
+  },
+  {
+   "adversario": "Dragões e pouco Elétrico",
+   "leve": "Flamigo, Latios, Heatran, Primarina",
+   "abertura": "Flamigo + Latios"
+  }
+ ],
+ "matchups": [
+  {
+   "ameaca": "Sneasler",
+   "perigo": "Close Combat derruba o Mega Heatran (125–147%); White Herb anula o Intimidate e ativa Unburden.",
+   "como": "Latios e Flamigo resistem a Lutador e derrubam ele de um golpe (Luster Purge, Brave Bird)."
+  },
+  {
+   "ameaca": "Rillaboom",
+   "perigo": "Fake Out, Grassy Glide e High Horsepower no Heatran.",
+   "como": "Quick Guard e Brave Bird (OHKO). Intimidate antes de deixar o Heatran na frente."
+  },
+  {
+   "ameaca": "Regidrago",
+   "perigo": "Dragon Energy derruba o Mega Latios e o Flamigo.",
+   "como": "Wide Guard; Dragon Pulse do Mega Latios derruba (105–124%); Heatran resiste."
+  },
+  {
+   "ameaca": "Froslass-Mega",
+   "perigo": "Blizzard na neve + Aurora Veil.",
+   "como": "Wide Guard; Heat Wave e Flash Cannon do Heatran; Close Combat com Scrappy."
+  },
+  {
+   "ameaca": "Mega Raichu Y",
+   "perigo": "Zap Cannon que nunca erra (No Guard) derruba Flamigo e Primarina.",
+   "como": "Earth Power do Heatran derruba (124–146%); o Sash do Flamigo segura uma vez."
+  },
+  {
+   "ameaca": "Regieleki",
+   "perigo": "Electroweb e Thunderbolt em Flamigo e Primarina.",
+   "como": "Wide Guard contra Electroweb; Earth Power do Heatran e Wood Hammer do Rillaboom derrubam."
+  },
+  {
+   "ameaca": "Kingambit",
+   "perigo": "Defiant contra Intimidate; Kowtow Cleave derruba o Latios.",
+   "como": "Incineroar atrás; Close Combat do Flamigo (85–101% com Chople) e Earth Power do Heatran."
+  },
+  {
+   "ameaca": "Farigiraf + Zangoose",
+   "perigo": "Trick Room e Facade com Toxic Boost.",
+   "como": "Close Combat do Flamigo derruba o Zangoose; no Trick Room o Heatran age primeiro."
+  }
+ ],
+ "calculos": [
+  {
+   "titulo": "Dragon Pulse do Mega Latios no Regidrago",
+   "entrada": {
+    "atacante": {
+     "species": "Latios-Mega",
+     "item": "Latiosite",
+     "ability": "Levitate",
+     "nature": "Timid",
+     "sp": "6/0/0/32/0/28"
+    },
+    "defensor": {
+     "species": "Regidrago",
+     "item": "Life Orb",
+     "ability": "Dragon's Maw",
+     "nature": "Timid",
+     "sp": "2/0/0/32/0/32"
+    },
+    "golpe": "Dragon Pulse"
+   },
+   "comentario": "OHKO garantido: o Latios (173) é mais rápido que o Regidrago (até 145), então ele cai antes de usar Dragon Energy."
+  },
+  {
+   "titulo": "Dragon Energy do Regidrago no Mega Latios",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "item": "Life Orb",
+     "ability": "Dragon's Maw",
+     "nature": "Timid",
+     "sp": "2/0/0/32/0/32"
+    },
+    "defensor": {
+     "species": "Latios-Mega",
+     "item": "Latiosite",
+     "ability": "Levitate",
+     "nature": "Timid",
+     "sp": "6/0/0/32/0/28"
+    },
+    "golpe": "Dragon Energy"
+   },
+   "comentario": "Se o Regidrago agir antes (Scarf ou Tailwind), o Latios cai. É por isso que o Latios abre ao lado do Flamigo com Wide Guard."
+  },
+  {
+   "titulo": "Close Combat do Sneasler no Mega Heatran",
+   "entrada": {
+    "atacante": {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32"
+    },
+    "defensor": {
+     "species": "Heatran-Mega",
+     "item": "Heatranite",
+     "ability": "Water Compaction",
+     "nature": "Modest",
+     "sp": "7/0/0/31/28/0"
+    },
+    "golpe": "Close Combat"
+   },
+   "comentario": "Sem Intimidate o Heatran cai. Com White Herb, o Sneasler anula o Intimidate: Fake Out nele ou Protect no Heatran no turno 1."
+  },
+  {
+   "titulo": "Earth Power do Regidrago no Mega Heatran",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "item": "Life Orb",
+     "ability": "Dragon's Maw",
+     "nature": "Timid",
+     "sp": "2/0/0/32/0/32"
+    },
+    "defensor": {
+     "species": "Heatran-Mega",
+     "item": "Heatranite",
+     "ability": "Water Compaction",
+     "nature": "Modest",
+     "sp": "7/0/0/31/28/0"
+    },
+    "golpe": "Earth Power"
+   },
+   "comentario": "Os 28 SP em DefEsp seguram o golpe. Sem Mega, o Heatran cai: só Mega Evolua o Heatran nos jogos em que ele é a Mega."
+  },
+  {
+   "titulo": "Brave Bird do Flamigo no Rillaboom",
+   "entrada": {
+    "atacante": {
+     "species": "Flamigo",
+     "item": "Focus Sash",
+     "ability": "Scrappy",
+     "nature": "Adamant",
+     "sp": "3/31/0/0/0/32"
+    },
+    "defensor": {
+     "species": "Rillaboom",
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
+     "sp": "32/15/0/0/6/13"
+    },
+    "golpe": "Brave Bird",
+    "campo": {
+     "terrain": "grassy"
+    }
+   },
+   "comentario": "OHKO garantido mesmo com Assault Vest (é golpe físico): é o Plano B da matriz."
+  },
+  {
+   "titulo": "Close Combat do Flamigo na Mega Froslass (neve e Aurora Veil)",
+   "entrada": {
+    "atacante": {
+     "species": "Flamigo",
+     "item": "Focus Sash",
+     "ability": "Scrappy",
+     "nature": "Adamant",
+     "sp": "3/31/0/0/0/32"
+    },
+    "defensor": {
+     "species": "Froslass-Mega",
+     "item": "Froslassite",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "sp": "2/0/0/32/0/32"
+    },
+    "golpe": "Close Combat",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "Com Veil ela sobrevive por pouco; sem Veil, cai com folga. O Heatran completa com Flash Cannon."
+  },
+  {
+   "titulo": "Zap Cannon da Mega Raichu Y no Flamigo",
+   "entrada": {
+    "atacante": {
+     "species": "Raichu-Mega-Y",
+     "item": "Raichunite Y",
+     "ability": "No Guard",
+     "nature": "Timid",
+     "sp": "2/0/0/32/0/32"
+    },
+    "defensor": {
+     "species": "Flamigo",
+     "item": "Focus Sash",
+     "ability": "Scrappy",
+     "nature": "Adamant",
+     "sp": "3/31/0/0/0/32"
+    },
+    "golpe": "Zap Cannon"
+   },
+   "comentario": "No Guard faz o Zap Cannon nunca errar. O Focus Sash segura uma vez com o Flamigo cheio; depois disso, tire-o de perto da Raichu."
+  },
+  {
+   "titulo": "Earth Power do Mega Heatran na Mega Raichu Y",
+   "entrada": {
+    "atacante": {
+     "species": "Heatran-Mega",
+     "item": "Heatranite",
+     "ability": "Water Compaction",
+     "nature": "Modest",
+     "sp": "7/0/0/31/28/0"
+    },
+    "defensor": {
+     "species": "Raichu-Mega-Y",
+     "item": "Raichunite Y",
+     "ability": "No Guard",
+     "nature": "Timid",
+     "sp": "2/0/0/32/0/32"
+    },
+    "golpe": "Earth Power"
+   },
+   "comentario": "OHKO garantido: a resposta à Raichu é o Heatran, não o Flamigo."
+  },
+  {
+   "titulo": "Close Combat do Flamigo no Zangoose",
+   "entrada": {
+    "atacante": {
+     "species": "Flamigo",
+     "item": "Focus Sash",
+     "ability": "Scrappy",
+     "nature": "Adamant",
+     "sp": "3/31/0/0/0/32"
+    },
+    "defensor": {
+     "species": "Zangoose",
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32",
+     "status": "tox"
+    },
+    "golpe": "Close Combat"
+   },
+   "comentario": "OHKO: contra Farigiraf + Zangoose, o Zangoose sai no turno 1 antes do Trick Room importar."
+  },
+  {
+   "titulo": "Luster Purge do Mega Latios no Sneasler",
+   "entrada": {
+    "atacante": {
+     "species": "Latios-Mega",
+     "item": "Latiosite",
+     "ability": "Levitate",
+     "nature": "Timid",
+     "sp": "6/0/0/32/0/28"
+    },
+    "defensor": {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32"
+    },
+    "golpe": "Luster Purge"
+   },
+   "comentario": "OHKO com folga, mesmo se o Sneasler estiver mais rápido pelo Unburden."
+  }
+ ],
+ "fraquezas_estrategicas": [
+  "**Elétrico especial:** Regieleki e Mega Raichu Y acertam Flamigo e Primarina; só Rillaboom e Latios resistem. Leve o Heatran nesses jogos.",
+  "**Terra física e Lutador no Heatran** quando o Intimidate não pega (Sneasler com White Herb, Rillaboom com Fake Out no Incineroar).",
+  "**Feint** quebra Wide Guard e Quick Guard; veja na lista quem tem.",
+  "O Mega Latios cai para Dragon Energy, Kowtow Cleave e Shadow Ball de Gholdengo Specs."
+ ],
+ "vantagens": [
+  "Duas Megas com respostas opostas: o adversário não sabe qual vai evoluir.",
+  "Wide Guard e Quick Guard anulam a principal jogada de quase todo o top 15.",
+  "Quase tudo com 100% de precisão; nada depende de crítico.",
+  "Spreads de bulk que seguram golpes que o adversário espera que derrubem."
+ ],
+ "plano": {
+  "inicio": "Escolha a Mega pela prévia e controle o turno 1 com a guarda certa ou com Fake Out.",
+  "meio": "Parting Shot para reaproveitar o Intimidate; Wide Guard nos turnos de área; Tailwind só quando o Heatran precisar passar alguém.",
+  "fim": "A Mega que sobrou e o Flamigo fecham com Close Combat, Brave Bird e Earth Power."
+ },
+ "erros_comuns": [
+  "Abrir com Incineroar contra Kingambit (Defiant).",
+  "Contar com o -1 do Intimidate num Sneasler com White Herb.",
+  "Usar Detect logo depois de uma guarda (o contador do Protect sobe).",
+  "Usar Brave Bird quando o Sash do Flamigo ainda vai ser preciso.",
+  "Mega Evoluir o Heatran num jogo do modo Latios, ou o contrário."
+ ],
+ "ajustes": [
+  "Ice Beam no lugar do Tailwind do Latios, se preferir não usar Tailwind.",
+  "Primarina pode virar outra Fada se o torneio tiver muito Elétrico e Veneno.",
+  "Upper Hand no lugar de Quick Guard em formato de lista fechada."
+ ],
+ "historico": [
+  "2026-12-11: time fechado para o Maddo's Cup #14."
+ ]
+}

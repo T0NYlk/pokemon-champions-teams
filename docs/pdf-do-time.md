@@ -36,6 +36,7 @@ O PDF é para alguém ler e entender o time **sem ter visto a conversa**. Então
 | `tipo` | sim | Campeão / Criativo / Meme / Anti-meta... |
 | `arquetipo`, `dificuldade` | sim | Ex.: "Commander + Aurora Veil", "Média" |
 | `resumo_rapido` | sim | O plano em uma frase |
+| `secoes_extra` | não | Seções a mais depois do resumo: lista de `{"titulo", "paragrafos", "tabela": {"cabecalho", "linhas"}}`, por exemplo "Por que este time serve para o torneio X" |
 | `ideia` | sim | Lista de parágrafos: o plano e por que funciona no meta |
 | `como_nasceu`, `como_vence` | sim | Parágrafos |
 | `pokemon` | sim | 6 objetos (abaixo) |
