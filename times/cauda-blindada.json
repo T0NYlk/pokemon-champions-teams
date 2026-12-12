@@ -1,0 +1,647 @@
+{
+ "nome": "Cauda Blindada",
+ "tipo": "Ranked (ladder, team sheet fechado)",
+ "arquetipo": "Balance com Armor Tail + Zangoose Toxic Boost; Mega Raichu Y; Trick Room de reserva",
+ "dificuldade": "Média",
+ "resumo_rapido": "O Armor Tail do Farigiraf bloqueia o Fake Out e toda prioridade adversária, e o Zangoose envenenado pela Toxic Orb derruba quase tudo com um Facade de poder 140 com dano dobrado pelo Toxic Boost.",
+ "ideia": [
+  "**Por que este time serve para a ladder.** O Tony quer um time para jogar muitas partidas no ranked (Bo1, team sheet fechado), chegar à Master Ball 2 e se manter lá. Por isso a base é a do meta (Incineroar, Regidrago, Heatran, Mega Raichu Y, todos no top 15 do Pikalytics de 11/12/2026) e só **um** diferencial: a dupla **Farigiraf + Zangoose**, que no Pikalytics é a 2ª abertura com mais vitórias do formato (71,6%, em 116 jogos; amostra pequena).",
+  "**O diferencial.** O Zangoose segura uma **Toxic Orb**: no fim do turno 1 ele fica envenenado, e a partir daí o **Toxic Boost** dobra o poder dos golpes físicos dele (no Champions é 2x; em Scarlet/Violet era 1,5x). O **Facade** também dobra de poder quando ele está envenenado. Resultado: o Facade passa de 29,7–35,6% para 117,3–138,1% num Incineroar Careful. O problema do Zangoose é que ele é frágil e leva Fake Out. Aí entra o **Armor Tail** (Cauda Blindada) do Farigiraf: o adversário não pode usar golpes de prioridade (Fake Out, Sucker Punch, Grassy Glide, Aqua Jet, Upper Hand, Extreme Speed) em nenhum dos dois.",
+  "**O que o adversário vê e o que ele não vê.** Na prévia ele vê um Zangoose, mas não sabe a Toxic Orb, os SP nem se você vai de Trick Room. Ele vê um Raichu, mas não sabe que é Mega Y com No Guard (Zap Cannon e Focus Blast nunca erram). O Farigiraf pode ser Trick Room ou não: isso força o adversário a jogar com cuidado no turno 1.",
+  "**O resto do time cobre o meta.** Incineroar dá Intimidate, Fake Out e Parting Shot. Regidrago é o atacante especial mais forte do formato, e o Zangoose derruba as Fadas que o ameaçam. Mega Raichu Y responde Água e Voador (Basculegion, Pelipper, Staraptor). Heatran resiste a Fada, Gelo, Dragão e Aço. O Trick Room é um **plano B** escolhido na prévia contra times muito rápidos: nele Farigiraf, Incineroar, Heatran e Regidrago viram os mais rápidos e o Raichu fica no banco."
+ ],
+ "como_nasceu": "A primeira ideia foi Zangoose com Mega Clefable (Follow Me + Magic Bounce), mas o Tony achou o time estranho e pediu algo bom de ladder com só um diferencial. No Pikalytics (11/12/2026), a abertura Farigiraf + Zangoose aparecia com 71,6% de vitória: o Armor Tail resolve exatamente o ponto fraco do Zangoose (Fake Out e prioridade). O resto veio dos Pokémon e das duplas que mais vencem: Incineroar + Regidrago (68,2%) e Raichu + Regidrago (62,6%). Na revisão, a Leftovers do Farigiraf virou Colbur Berry (ideia do Tony): o Kowtow Cleave de Kingambit cai de 66–77,5% para 33–38,7%.",
+ "como_vence": "Turno 1: Fake Out do Zangoose na maior ameaça enquanto o Farigiraf ataca ou monta Trick Room; o Armor Tail impede que façam o mesmo com você. No fim do turno o Zangoose fica envenenado. Turno 2 em diante: Facade (com Helping Hand se precisar) derruba um Pokémon por turno. O Zangoose dura uns 4 turnos por causa do veneno, então cada Facade precisa derrubar alguém. Depois, Regidrago com Dragon Energy em área, Heatran e Raichu fecham a partida, com o Incineroar controlando os atacantes físicos.",
+ "pokemon": [
+  {
+   "species": "Zangoose",
+   "item": "Toxic Orb",
+   "ability": "Toxic Boost",
+   "nature": "Adamant",
+   "sp": "1/24/0/0/27/14",
+   "moves": [
+    "Fake Out",
+    "Facade",
+    "Close Combat",
+    "Knock Off"
+   ],
+   "funcao": "O diferencial: atacante físico que, envenenado, derruba quase tudo com o Facade.",
+   "golpes_explicacao": {
+    "Fake Out": "Prioridade +3, só no primeiro turno em campo: o alvo perde a vez. É o que o Zangoose faz no turno 1, enquanto ainda não está envenenado.",
+    "Facade": "Normal 70 que vira 140 com o Zangoose envenenado, e o Toxic Boost dobra de novo. Derruba de uma vez Sneasler (217,8–256,7%), Rillaboom (125,1–147,7%), Incineroar (117,3–138,1%), Regidrago (127,4–150,5%), Mega Floette (109,4–129,3%) e Whimsicott.",
+    "Close Combat": "Lutador 120 para quem resiste a Normal: Kingambit Chople (102,4–120,8%), Heatran (125,3–148,5%), Archaludon (97,9–115,4%).",
+    "Knock Off": "Sombrio para os Fantasmas, que são imunes a Facade e Close Combat: Gholdengo (135,4–159,8%) e Basculegion (152,3–179,7%)."
+   },
+   "item_motivo": "Toxic Orb: envenena (veneno forte) no fim do turno 1 e ativa o Toxic Boost. Bônus: envenenado ele não pode ser queimado nem dormir.",
+   "spread_motivo": "Adamant 1/24/0/0/27/14. Velocidade 124 para passar o Incineroar mais rápido possível (123). 27 em Def. Esp. para aguentar Make It Rain de Gholdengo Life Orb (83,8–99,3%) e Thunderbolt de Regieleki com Magnet (75,1–89,2%). O resto em Ataque, porque o Facade já mata a maioria e o Ataque extra garante os OHKOs depois do Intimidate. Mais PV não ajuda muito: com 32 em PV, Sneasler e Rillaboom ainda o derrubam.",
+   "dicas": "O veneno tira mais PV a cada turno (1/16, 2/16, 3/16...). Faça cada turno dele valer: ataque, não use Protect à toa. Trocar ele reseta o contador do veneno."
+  },
+  {
+   "species": "Farigiraf",
+   "item": "Colbur Berry",
+   "ability": "Armor Tail",
+   "nature": "Bold",
+   "sp": "32/0/28/0/6/0",
+   "moves": [
+    "Helping Hand",
+    "Psychic",
+    "Trick Room",
+    "Protect"
+   ],
+   "funcao": "O escudo: o Armor Tail bloqueia a prioridade adversária nos dois lados, e o Helping Hand deixa o Facade ainda mais forte.",
+   "golpes_explicacao": {
+    "Helping Hand": "Prioridade +5: o golpe do parceiro faz 1,5x. Com Helping Hand, o Facade mata o Incineroar mesmo depois do Intimidate (117,3–138,1%).",
+    "Psychic": "Psíquico 90 contra Sneasler (170,7–201,3%) e outros Venenosos e Lutadores.",
+    "Trick Room": "Plano B: por 5 turnos os mais lentos agem primeiro. Use contra times muito rápidos ou com Tailwind (decida na prévia).",
+    "Protect": "Para se proteger enquanto o Zangoose ataca e para fazer o adversário gastar um turno."
+   },
+   "item_motivo": "Colbur Berry: corta pela metade o primeiro golpe Sombrio super efetivo. É a única fraqueza dele que aparece muito (Kingambit, Throat Chop do Incineroar, Tyranitar), porque ele é imune a Fantasma. Com ela, o Kowtow Cleave de Kingambit cai de 66–77,5% para 33–38,7%.",
+   "spread_motivo": "Bold 32/0/28/0/6/0. Meta principal: aguentar Wave Crash de Basculegion Life Orb e Kowtow Cleave de Kingambit (os dois com 32 Atq). Mesmo sem a Colbur, o Wave Crash tira 72,2–85,9%. Sem investimento em Velocidade: 80, ótimo para o Trick Room.",
+   "dicas": "O Armor Tail não bloqueia golpes normais nem Fake Out no aliado que vem de golpe sem prioridade. Contra Regidrago com Specs, o Dragon Energy em área derruba o Farigiraf (108,8–128,6%): use Protect ou derrube o Regidrago antes."
+  },
+  {
+   "species": "Incineroar",
+   "item": "Sitrus Berry",
+   "ability": "Intimidate",
+   "nature": "Careful",
+   "sp": "32/0/12/0/22/0",
+   "moves": [
+    "Fake Out",
+    "Parting Shot",
+    "Flare Blitz",
+    "Throat Chop"
+   ],
+   "funcao": "Controle: Intimidate, Fake Out e Parting Shot para manter os atacantes físicos fracos e trazer o Zangoose com segurança.",
+   "golpes_explicacao": {
+    "Fake Out": "Prioridade +3, só no primeiro turno em campo: o alvo perde a vez.",
+    "Parting Shot": "Baixa Ataque e Atq. Esp. do alvo e troca o Incineroar. Bom para trazer o Zangoose ou o Farigiraf sem levar dano.",
+    "Flare Blitz": "Fogo 120 contra Gholdengo (96,3–114,6%), Kingambit, Whimsicott e Rillaboom.",
+    "Throat Chop": "Sombrio 80 contra Basculegion, Gholdengo e Froslass, e impede golpes de som (Hyper Voice) por 2 turnos."
+   },
+   "item_motivo": "Sitrus Berry: cura 1/4 do PV na metade da vida e deixa ele ficar mais um turno em campo.",
+   "spread_motivo": "Careful 32/0/12/0/22/0 (o mesmo do Guarda Alta): aguenta Draco Meteor de Regidrago Timid Life Orb, Close Combat de Sneasler em −1 e Earthquake de Garchomp Jolly Life Orb.",
+   "dicas": "Não use Parting Shot no Kingambit: o Defiant dá +2 de Ataque para cada atributo baixado."
+  },
+  {
+   "species": "Regidrago",
+   "item": "Dragon Fang",
+   "ability": "Dragon's Maw",
+   "nature": "Modest",
+   "sp": "25/0/9/32/0/0",
+   "moves": [
+    "Dragon Energy",
+    "Draco Meteor",
+    "Earth Power",
+    "Protect"
+   ],
+   "funcao": "Atacante especial principal: Dragon Energy em área derruba metade do meta.",
+   "golpes_explicacao": {
+    "Dragon Energy": "Dragão 150 em área, mas o poder cai junto com o PV do Regidrago. Garchomp (194,6–230,3%), Mega Raichu Y (113,7–134,7%), Rillaboom (101,5–119,6%, ou 152,3–179,4% com Helping Hand).",
+    "Draco Meteor": "Dragão 130 em um alvo, para quando o Regidrago já perdeu PV e o Dragon Energy ficou fraco.",
+    "Earth Power": "Terra para Heatran (90,9–107,1%), Raichu e Aço.",
+    "Protect": "Para escapar de Fadas e de golpes de Gelo enquanto o parceiro resolve."
+   },
+   "item_motivo": "Dragon Fang: 1,2x em Dragão sem prender em um golpe (diferente de Choice Specs), para poder usar Protect e Earth Power.",
+   "spread_motivo": "Modest 25/0/9/32/0/0. Aguenta Make It Rain de Gholdengo Life Orb (63,7–75,3%), Spirit Break de Grimmsnarl (50,7–60%) e Dragon Claw de Garchomp (76,7–90,7%). Com 100 de Velocidade, é lento no modo normal e rápido no Trick Room.",
+   "dicas": "O Dragon Energy depende do PV cheio: proteja o Regidrago no turno 1 com Fake Out e Intimidate do lado. Mega Floette e Fadas são o problema: deixe o Zangoose ou o Heatran cuidar delas."
+  },
+  {
+   "species": "Raichu",
+   "item": "Raichunite Y",
+   "ability": "Lightning Rod",
+   "nature": "Timid",
+   "sp": "11/0/0/32/0/23",
+   "moves": [
+    "Zap Cannon",
+    "Focus Blast",
+    "Fake Out",
+    "Protect"
+   ],
+   "funcao": "A Mega: rápido, resposta a Água e Voador, e terceiro Fake Out.",
+   "golpes_explicacao": {
+    "Zap Cannon": "Elétrico 120, paralisa 100%. Com No Guard nunca erra. Basculegion (153,3–180,7%), Pelipper, Staraptor, Talonflame.",
+    "Focus Blast": "Lutador 120 que também nunca erra com No Guard: Kingambit Chople (87,9–104,3%), Heatran, Tyranitar.",
+    "Fake Out": "Para abrir ao lado do Regidrago (Raichu + Regidrago: 62,6% de vitória em 454 jogos no Pikalytics).",
+    "Protect": "Para escapar de Earthquake e Close Combat enquanto o parceiro ataca."
+   },
+   "item_motivo": "Raichunite Y: Mega Evolui no turno 1 e ganha No Guard, 160 de Atq. Esp. e 130 de Velocidade. Antes da Mega, Lightning Rod puxa golpes Elétricos.",
+   "spread_motivo": "Timid 11/0/0/32/0/23. Velocidade 190 para passar o Sneasler mais rápido possível (189). Bulk não muda nada: Close Combat de Sneasler derruba com 11 ou 32 em PV, então o resto foi para Atq. Esp.",
+   "dicas": "Fora do Trick Room. Contra Sneasler, Rillaboom e Garchomp, ataque primeiro ou use Protect: ele cai de um golpe (Close Combat de Sneasler: 123,3–145,9%)."
+  },
+  {
+   "species": "Heatran",
+   "item": "Shuca Berry",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "sp": "13/0/18/32/0/3",
+   "moves": [
+    "Heat Wave",
+    "Earth Power",
+    "Flash Cannon",
+    "Protect"
+   ],
+   "funcao": "Resistência e dano em área: resiste a Fada, Gelo, Grama, Dragão e Aço e é imune a Fogo e Veneno.",
+   "golpes_explicacao": {
+    "Heat Wave": "Fogo em área contra Rillaboom, Whimsicott, Kingambit, Gholdengo e Froslass.",
+    "Earth Power": "Terra contra Heatran rival, Raichu e Regieleki.",
+    "Flash Cannon": "Aço contra Fadas: é o golpe certo contra Mega Floette (o Heat Wave só tira 26,5–31,4%).",
+    "Protect": "Para escapar de Earthquake e Earth Power."
+   },
+   "item_motivo": "Shuca Berry: corta pela metade o primeiro golpe de Terra (ele leva 4x). Earthquake de Garchomp Choice Scarf cai para 64,8–78,2%.",
+   "spread_motivo": "Modest 13/0/18/32/0/3 (o mesmo do Guarda Alta): aguenta High Horsepower de Rillaboom com a Shuca e Draco de Regidrago.",
+   "dicas": "Ótimo ao lado do Farigiraf no Trick Room. Saia contra dois atacantes de Terra."
+  }
+ ],
+ "montagem": [
+  {
+   "pokemon": "Zangoose",
+   "passos": "Trocar para a oculta Toxic Boost, natureza Adamant. Comprar Toxic Orb.",
+   "custo": "cerca de 500 VP (habilidade) + 500 VP (natureza) + o item + 330 VP em SP"
+  },
+  {
+   "pokemon": "Farigiraf",
+   "passos": "Habilidade Armor Tail, natureza Bold, ensinar Helping Hand e Trick Room. Comprar Colbur Berry.",
+   "custo": "cerca de 500 VP (natureza) + 250 VP por golpe trocado + 400 VP (berry) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Incineroar",
+   "passos": "Trocar para a oculta Intimidate, natureza Careful. Comprar Sitrus Berry.",
+   "custo": "cerca de 500 VP (habilidade) + 500 VP (natureza) + 400 VP (berry) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Regidrago",
+   "passos": "Natureza Modest. Comprar Dragon Fang.",
+   "custo": "cerca de 500 VP (natureza) + o item + 330 VP em SP"
+  },
+  {
+   "pokemon": "Raichu",
+   "passos": "Natureza Timid, ensinar Zap Cannon e Focus Blast. Comprar a Raichunite Y.",
+   "custo": "cerca de 2.000 VP (pedra) + 500 VP (natureza) + 250 VP por golpe trocado + 330 VP em SP"
+  },
+  {
+   "pokemon": "Heatran",
+   "passos": "Natureza Modest, Flash Fire. Comprar Shuca Berry.",
+   "custo": "cerca de 500 VP (natureza) + 400 VP (berry) + 330 VP em SP"
+  }
+ ],
+ "velocidade_referencias": [
+  "Regieleki",
+  "Sneasler",
+  "Whimsicott",
+  "Garchomp",
+  "Rillaboom",
+  "Gholdengo",
+  "Regidrago",
+  "Incineroar",
+  "Heatran",
+  "Basculegion",
+  "Kingambit"
+ ],
+ "velocidade_texto": "Ordem do time: **Mega Raichu Y 190**, Zangoose 124, Regidrago 100, Heatran 100, Incineroar 80, Farigiraf 80. O Raichu passa Sneasler (até 189) e todo o top 15 menos Regieleki. O Zangoose passa Incineroar (até 123), Regidrago sem investimento em Velocidade (100, o set mais comum) e Heatran, mas não Rillaboom rápido (até 150) nem Garchomp: é por isso que o Armor Tail importa. **No Trick Room** a ordem vira: Farigiraf e Incineroar (80) primeiro, depois Heatran e Regidrago (100).",
+ "aberturas": [
+  {
+   "dupla": "**Farigiraf + Zangoose** (principal)",
+   "banco": "Incineroar + Regidrago (ou Raichu)",
+   "turno1": "Fake Out do Zangoose na maior ameaça + Psychic do Farigiraf (ou Trick Room, ver a matriz). O Armor Tail bloqueia o Fake Out deles.",
+   "turno2": "Facade (com Helping Hand se o alvo tiver Intimidate ou muito bulk). Um Pokémon deles cai por turno.",
+   "quando": "Contra quase tudo: Rillaboom, Sneasler, Incineroar, Whimsicott, Regidrago, Fadas."
+  },
+  {
+   "dupla": "**Incineroar + Regidrago**",
+   "banco": "Zangoose + Farigiraf (ou Heatran)",
+   "turno1": "Fake Out na ameaça ao Regidrago + Dragon Energy com PV cheio.",
+   "turno2": "Parting Shot para trazer o Zangoose ou o Farigiraf; o Regidrago segue com Dragon Energy ou Earth Power.",
+   "quando": "Contra times com muitos Fantasmas ou Aço (Gholdengo, Basculegion, Kingambit), onde o Zangoose rende menos."
+  },
+  {
+   "dupla": "**Raichu + Regidrago**",
+   "banco": "Zangoose + Incineroar",
+   "turno1": "Raichu Mega Evolui: Fake Out na ameaça + Dragon Energy.",
+   "turno2": "Zap Cannon na Água ou Voador; Dragon Energy de novo.",
+   "quando": "Contra chuva (Pelipper, Archaludon, Basculegion) e Voadores."
+  },
+  {
+   "dupla": "**Farigiraf + Heatran** (Trick Room)",
+   "banco": "Regidrago + Incineroar",
+   "turno1": "Trick Room + Protect ou Heat Wave do Heatran.",
+   "turno2": "Heat Wave + Helping Hand; depois entram Regidrago e Incineroar.",
+   "quando": "Contra times muito rápidos ou com Tailwind (Whimsicott, Regieleki, Mega Salamence)."
+  }
+ ],
+ "matriz_turno1": {
+  "abertura": "Farigiraf + Zangoose contra uma dupla com Fake Out + atacante forte (ex.: Incineroar ou Rillaboom + Regidrago)",
+  "planos": [
+   {
+    "nome": "Plano Pressão",
+    "acao": "Fake Out do Zangoose no atacante (Regidrago) + Psychic do Farigiraf no usuário de Fake Out"
+   },
+   {
+    "nome": "Plano Trick Room",
+    "acao": "Fake Out do Zangoose no atacante + Trick Room do Farigiraf"
+   }
+  ],
+  "respostas": [
+   "Fake Out + Dragon Energy",
+   "Protect no atacante + Fake Out",
+   "Troca do atacante para um Fantasma ou Aço"
+  ],
+  "resultados": [
+   [
+    "O Fake Out deles é bloqueado pelo Armor Tail. O Regidrago leva flinch e não ataca. O Psychic machuca o Incineroar. No turno 2, o Zangoose (124) bate primeiro que o Regidrago Modest e o Facade derruba (127,4–150,5%).",
+    "O Fake Out do Zangoose bate no Protect e o deles é bloqueado. Nada acontece de ruim: você entra no turno 2 com o Zangoose envenenado e eles sem Fake Out.",
+    "Quem entra leva o Fake Out (Fantasma é imune: o Fake Out falha). No turno 2, use Knock Off no Fantasma ou Close Combat no Aço."
+   ],
+   [
+    "Igual ao lado: o Regidrago perde a vez e o Trick Room sobe. No turno 2, Farigiraf (80) e Regidrago deles (100) estão invertidos: o Farigiraf age antes, mas o Zangoose (124) agora age por último. Prefira este plano só se você vai trocar para Heatran e Regidrago.",
+    "O Trick Room sobe sem dano. Bom se o seu plano for o modo lento.",
+    "O Trick Room sobe e o Fantasma ou Aço entra. Troque o Zangoose pelo Heatran ou Regidrago para aproveitar o Trick Room."
+   ]
+  ],
+  "como_misturar": "Use o **Pressão** quase sempre: é o plano do time. Use o **Trick Room** quando a prévia mostrar um time mais rápido que o seu (Whimsicott com Tailwind, Regieleki, Mega Salamence) e você levou Heatran e Regidrago no banco. Lembre que o Trick Room deixa o Zangoose por último: no TR ele só serve para Fake Out. Em Bo1 o adversário não conhece o seu time, então alternar não tem custo de leitura."
+ },
+ "exemplos": [
+  {
+   "titulo": "Contra Incineroar + Regidrago (a abertura que mais vence do meta)",
+   "situacao": "Você abre com Farigiraf + Zangoose e deixa Incineroar e Regidrago no banco. O adversário abre com Incineroar + Regidrago Specs e tem Rillaboom e Heatran atrás.",
+   "turnos": [
+    "Turno 1 (Plano Pressão): o Intimidate deles baixa o Ataque do Zangoose. O Fake Out do Incineroar deles é **bloqueado pelo Armor Tail**. O Zangoose usa **Fake Out no Regidrago**, que não ataca. O Farigiraf usa Psychic no Incineroar. No fim do turno, a Toxic Orb envenena o Zangoose.",
+    "Turno 2: Zangoose (124) é mais rápido que o Regidrago Modest (100). **Helping Hand + Facade no Regidrago**. Mesmo em −1, o Helping Hand compensa e o Regidrago cai (o Facade sem o −1 faz 127,4–150,5%). O Incineroar deles usa Parting Shot.",
+    "Turno 3: entra o Rillaboom. Troque o Farigiraf pelo Incineroar (Intimidate). O Zangoose usa Facade no Rillaboom (125,1–147,7% sem o −1; troque o Zangoose antes se ele estiver em −1 e você quiser resetar o Ataque)."
+   ],
+   "licao": "O Armor Tail tira o Fake Out deles e o seu Fake Out tira o turno do Regidrago. No turno 2 o atacante principal deles cai antes de agir."
+  },
+  {
+   "titulo": "Contra time rápido com Tailwind (Whimsicott + Sneasler)",
+   "situacao": "A prévia mostra Whimsicott, Sneasler, Regieleki, Garchomp, Gholdengo e Rillaboom. Você leva Farigiraf, Heatran, Regidrago e Incineroar.",
+   "turnos": [
+    "Turno 1: abra com Farigiraf + Heatran. Trick Room + Protect no Heatran. O Tailwind do Whimsicott (Prankster) sobe, mas o Trick Room inverte a ordem: no Trick Room, o Tailwind deixa eles ainda mais lentos.",
+    "Turno 2: Helping Hand + Heat Wave do Heatran (os dois agem antes de tudo deles). O Whimsicott e o Sneasler sofrem; o Psychic do Farigiraf derruba o Sneasler (170,7–201,3%) se ele ficar.",
+    "Turnos 3 e 4: troque para o Regidrago e use Dragon Energy em área enquanto o Trick Room dura. Incineroar com Fake Out para ganhar o último turno."
+   ],
+   "licao": "Contra times rápidos, o Trick Room é o plano B. Decida na prévia e deixe o Zangoose e o Raichu no banco."
+  },
+  {
+   "titulo": "Contra chuva (Pelipper + Archaludon)",
+   "situacao": "Você abre com Raichu + Regidrago; banco Zangoose + Incineroar.",
+   "turnos": [
+    "Turno 1: Raichu Mega Evolui. Fake Out no Archaludon + Dragon Energy. O Zap Cannon fica para o turno 2.",
+    "Turno 2: Zap Cannon no Pelipper (462,2–545,1%) ou Focus Blast no Archaludon. O Regidrago usa Dragon Energy de novo.",
+    "Turno 3: se o Archaludon sobrar, traga o Zangoose: Close Combat faz 97,9–115,4% depois de envenenado."
+   ],
+   "licao": "O Raichu Y é a resposta ao time de chuva: No Guard garante o Zap Cannon e a paralisia."
+  }
+ ],
+ "previa": [
+  {
+   "adversario": "Padrão (Rillaboom, Sneasler, Heatran, Regidrago, Incineroar)",
+   "leve": "Farigiraf, Zangoose, Incineroar, Regidrago",
+   "abertura": "Farigiraf + Zangoose"
+  },
+  {
+   "adversario": "Fantasmas e Aço (Gholdengo, Basculegion, Kingambit, Archaludon)",
+   "leve": "Incineroar, Regidrago, Raichu, Zangoose",
+   "abertura": "Incineroar + Regidrago"
+  },
+  {
+   "adversario": "Chuva (Pelipper, Archaludon, Basculegion)",
+   "leve": "Raichu, Regidrago, Zangoose, Incineroar",
+   "abertura": "Raichu + Regidrago"
+  },
+  {
+   "adversario": "Tailwind ou muito rápido (Whimsicott, Regieleki, Mega Salamence)",
+   "leve": "Farigiraf, Heatran, Regidrago, Incineroar",
+   "abertura": "Farigiraf + Heatran (Trick Room)"
+  },
+  {
+   "adversario": "Trick Room (Indeedee-F, Farigiraf rival)",
+   "leve": "Zangoose, Farigiraf, Incineroar, Raichu",
+   "abertura": "Farigiraf + Zangoose (Fake Out no setter)"
+  },
+  {
+   "adversario": "Fadas (Mega Floette, Whimsicott, Primarina)",
+   "leve": "Zangoose, Farigiraf, Heatran, Regidrago",
+   "abertura": "Farigiraf + Zangoose"
+  }
+ ],
+ "matchups": [
+  {
+   "ameaca": "Rillaboom (50,2%)",
+   "perigo": "Fake Out e Grassy Glide com prioridade; Wood Hammer mata o Zangoose.",
+   "como": "O Armor Tail bloqueia o Fake Out e o Grassy Glide. Facade mata (125,1–147,7%). O Heatran resiste a Grama."
+  },
+  {
+   "ameaca": "Sneasler (33,2%)",
+   "perigo": "Mais rápido que o Zangoose e o Close Combat mata o Zangoose e o Raichu.",
+   "como": "Psychic do Farigiraf (170,7–201,3%), Facade (217,8–256,7%) e o Raichu é mais rápido (190 contra até 189). O Fake Out dele é bloqueado pelo Armor Tail."
+  },
+  {
+   "ameaca": "Heatran (33,0%)",
+   "perigo": "Heat Wave e resiste a Normal.",
+   "como": "Close Combat do Zangoose (125,3–148,5%), Earth Power do Regidrago (90,9–107,1%) e Focus Blast do Raichu."
+  },
+  {
+   "ameaca": "Regidrago (23,7%)",
+   "perigo": "Dragon Energy com Specs derruba o Zangoose (148,9–175,8%) e o Farigiraf (108,8–128,6%).",
+   "como": "Fake Out nele no turno 1. No turno 2 o Zangoose (124) bate primeiro que o Regidrago Modest e o Facade mata (127,4–150,5%). Cuidado com Regidrago Timid ou Scarf."
+  },
+  {
+   "ameaca": "Gholdengo e Basculegion (17,1% e 22,2%)",
+   "perigo": "Fantasmas: imunes a Facade, Close Combat e Fake Out.",
+   "como": "Knock Off do Zangoose (135,4–159,8% e 152,3–179,7%), Flare Blitz do Incineroar no Gholdengo (96,3–114,6%), Zap Cannon no Basculegion (153,3–180,7%)."
+  },
+  {
+   "ameaca": "Kingambit (12,1%)",
+   "perigo": "Sucker Punch e Kowtow Cleave; Defiant contra Parting Shot e Intimidate.",
+   "como": "O Armor Tail bloqueia o Sucker Punch. Close Combat do Zangoose (102,4–120,8% com a Chople). A Colbur Berry segura o Kowtow Cleave no Farigiraf (33–38,7%)."
+  },
+  {
+   "ameaca": "Whimsicott com Tailwind (22,9%)",
+   "perigo": "Prankster Tailwind deixa o time deles mais rápido.",
+   "como": "Prankster é prioridade em status, que o Armor Tail não bloqueia. Responda com Trick Room ou com Facade nele (191,2–225,5%)."
+  },
+  {
+   "ameaca": "Mega Floette",
+   "perigo": "Light of Ruin e Moonblast no Regidrago.",
+   "como": "Facade (109,4–129,3%) e Flash Cannon do Heatran."
+  }
+ ],
+ "calculos": [
+  {
+   "titulo": "Facade do Zangoose ANTES do veneno no Incineroar",
+   "entrada": {
+    "atacante": {
+     "species": "Zangoose",
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "nature": "Adamant",
+     "sp": "1/24/0/0/27/14"
+    },
+    "defensor": {
+     "species": "Incineroar",
+     "nature": "Careful",
+     "sp": "32/0/6/0/3/25",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate"
+    },
+    "golpe": "Facade"
+   },
+   "comentario": "Turno 1, sem veneno: o Facade é fraco. Por isso o Zangoose usa Fake Out no turno 1."
+  },
+  {
+   "titulo": "Facade do Zangoose envenenado no Incineroar",
+   "entrada": {
+    "atacante": {
+     "species": "Zangoose",
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "nature": "Adamant",
+     "sp": "1/24/0/0/27/14",
+     "status": "tox"
+    },
+    "defensor": {
+     "species": "Incineroar",
+     "nature": "Careful",
+     "sp": "32/0/6/0/3/25",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate"
+    },
+    "golpe": "Facade"
+   },
+   "comentario": "Do turno 2 em diante: o mesmo golpe derruba de uma vez um dos Pokémon mais bulky do meta."
+  },
+  {
+   "titulo": "Facade envenenado com −1 e Helping Hand no Incineroar",
+   "entrada": {
+    "atacante": {
+     "species": "Zangoose",
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "nature": "Adamant",
+     "sp": "1/24/0/0/27/14",
+     "status": "tox",
+     "boosts": {
+      "atk": -1
+     }
+    },
+    "defensor": {
+     "species": "Incineroar",
+     "nature": "Careful",
+     "sp": "32/0/6/0/3/25",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate"
+    },
+    "golpe": "Facade",
+    "campo": {
+     "attackerSide": {
+      "helpingHand": true
+     }
+    }
+   },
+   "comentario": "O Helping Hand do Farigiraf compensa o Intimidate: o OHKO continua."
+  },
+  {
+   "titulo": "Facade envenenado no Regidrago Specs",
+   "entrada": {
+    "atacante": {
+     "species": "Zangoose",
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "nature": "Adamant",
+     "sp": "1/24/0/0/27/14",
+     "status": "tox"
+    },
+    "defensor": {
+     "species": "Regidrago",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw"
+    },
+    "golpe": "Facade"
+   },
+   "comentario": "O Zangoose (124) é mais rápido que o Regidrago Modest e o derruba antes do Dragon Energy."
+  },
+  {
+   "titulo": "Close Combat envenenado no Kingambit Chople",
+   "entrada": {
+    "atacante": {
+     "species": "Zangoose",
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "nature": "Adamant",
+     "sp": "1/24/0/0/27/14",
+     "status": "tox"
+    },
+    "defensor": {
+     "species": "Kingambit",
+     "nature": "Adamant",
+     "sp": "32/25/9/0/0/0",
+     "item": "Chople Berry",
+     "ability": "Defiant"
+    },
+    "golpe": "Close Combat"
+   },
+   "comentario": "Mesmo com a Chople, o Kingambit cai."
+  },
+  {
+   "titulo": "Knock Off envenenado no Gholdengo",
+   "entrada": {
+    "atacante": {
+     "species": "Zangoose",
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "nature": "Adamant",
+     "sp": "1/24/0/0/27/14",
+     "status": "tox"
+    },
+    "defensor": {
+     "species": "Gholdengo",
+     "nature": "Modest",
+     "sp": "2/0/0/32/0/32",
+     "item": "Life Orb",
+     "ability": "Good as Gold"
+    },
+    "golpe": "Knock Off"
+   },
+   "comentario": "A resposta aos Fantasmas que são imunes ao Facade."
+  },
+  {
+   "titulo": "Psychic do Farigiraf no Sneasler",
+   "entrada": {
+    "atacante": {
+     "species": "Farigiraf",
+     "item": "Colbur Berry",
+     "ability": "Armor Tail",
+     "nature": "Bold",
+     "sp": "32/0/28/0/6/0"
+    },
+    "defensor": {
+     "species": "Sneasler",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32",
+     "item": "White Herb",
+     "ability": "Unburden"
+    },
+    "golpe": "Psychic"
+   },
+   "comentario": "O Farigiraf derruba o Pokémon que mais ameaça o Zangoose."
+  },
+  {
+   "titulo": "Kowtow Cleave de Kingambit no Farigiraf com Colbur",
+   "entrada": {
+    "atacante": {
+     "species": "Kingambit",
+     "nature": "Adamant",
+     "sp": "32/25/9/0/0/0",
+     "item": "Chople Berry",
+     "ability": "Defiant"
+    },
+    "defensor": {
+     "species": "Farigiraf",
+     "item": "Colbur Berry",
+     "ability": "Armor Tail",
+     "nature": "Bold",
+     "sp": "32/0/28/0/6/0"
+    },
+    "golpe": "Kowtow Cleave"
+   },
+   "comentario": "A Colbur Berry transforma o golpe que mais machuca o Farigiraf em um 3HKO."
+  },
+  {
+   "titulo": "Dragon Energy do Regidrago no Garchomp",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "item": "Dragon Fang",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "sp": "25/0/9/32/0/0"
+    },
+    "defensor": {
+     "species": "Garchomp",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32",
+     "item": "Choice Scarf",
+     "ability": "Rough Skin"
+    },
+    "golpe": "Dragon Energy"
+   },
+   "comentario": "Em área e com PV cheio, o Regidrago derruba os Dragões e o Garchomp de Scarf."
+  },
+  {
+   "titulo": "Zap Cannon da Mega Raichu Y no Basculegion",
+   "entrada": {
+    "atacante": {
+     "species": "Raichu-Mega-Y",
+     "item": "Raichunite Y",
+     "ability": "No Guard",
+     "nature": "Timid",
+     "sp": "11/0/0/32/0/23"
+    },
+    "defensor": {
+     "species": "Basculegion",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32",
+     "item": "Life Orb",
+     "ability": "Adaptability"
+    },
+    "golpe": "Zap Cannon"
+   },
+   "comentario": "Com No Guard o Zap Cannon nunca erra e paralisa: é a resposta ao Basculegion."
+  },
+  {
+   "titulo": "Dragon Energy de Regidrago Specs no Zangoose",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw"
+    },
+    "defensor": {
+     "species": "Zangoose",
+     "item": "Toxic Orb",
+     "ability": "Toxic Boost",
+     "nature": "Adamant",
+     "sp": "1/24/0/0/27/14",
+     "status": "tox"
+    },
+    "golpe": "Dragon Energy"
+   },
+   "comentario": "O perigo principal da abertura: por isso o Fake Out do turno 1 vai no Regidrago."
+  }
+ ],
+ "fraquezas_estrategicas": "**1. Zangoose frágil e com relógio:** Sneasler, Rillaboom e Regidrago o derrubam de um golpe, e o veneno tira PV todo turno. Ele precisa derrubar alguém a cada turno. **2. Regidrago mais rápido** (com 32 SP em Velocidade ele chega a 132, Timid até 145, ou Scarf) bate antes do Zangoose: use Fake Out nele e Protect no Farigiraf. **3. Prankster** (Tailwind do Whimsicott) não é bloqueado pelo Armor Tail: responda com Trick Room ou Facade no Whimsicott. **4. Fantasmas e Aço em quantidade:** o Facade não serve; abra com Incineroar + Regidrago. **5. Terra:** Raichu, Incineroar e Heatran (4x, com a Shuca) são fracos; Garchomp com Earthquake exige Protect e troca.",
+ "vantagens": [
+  "O Armor Tail tira o Fake Out e a prioridade do adversário: a abertura Farigiraf + Zangoose é a 2ª que mais vence do formato no Pikalytics.",
+  "Facade envenenado derruba de uma vez os mais usados: Rillaboom, Sneasler, Incineroar, Regidrago, Whimsicott, Fadas.",
+  "A Toxic Orb deixa o Zangoose imune a Will-O-Wisp e sono.",
+  "Base do meta (Incineroar, Regidrago, Heatran, Raichu Y): fácil de jogar e de reconhecer os planos.",
+  "Dois modos: normal e Trick Room, escolhidos na prévia.",
+  "Team sheet fechado: ninguém sabe da Toxic Orb, do No Guard nem do Trick Room."
+ ],
+ "plano": {
+  "inicio": "Abra com Farigiraf + Zangoose quase sempre. Turno 1: Fake Out na maior ameaça (de preferência o Regidrago ou o atacante mais rápido) e Psychic ou Helping Hand. O Armor Tail protege os dois da prioridade.",
+  "meio": "Zangoose envenenado derruba um por turno com Facade, Close Combat ou Knock Off. O Incineroar entra para Intimidate e Fake Out, e o Parting Shot traz de volta quem precisa.",
+  "fim": "Regidrago com Dragon Energy em área, Raichu Y rápido ou Heatran fecham a partida. Guarde o Regidrago com PV cheio sempre que der."
+ },
+ "erros_comuns": [
+  "Atacar com Facade no turno 1: o Zangoose ainda não está envenenado (29,7–35,6% no Incineroar). Turno 1 é Fake Out.",
+  "Achar que o Armor Tail bloqueia Prankster: o Tailwind do Whimsicott sobe mesmo assim.",
+  "Usar Trick Room com o Zangoose em campo achando que ele vai bater primeiro: no TR ele é o mais lento.",
+  "Usar Protect no Zangoose sem motivo: cada turno custa PV de veneno.",
+  "Usar Facade em Fantasma (Gholdengo, Basculegion, Froslass): não faz dano. Use Knock Off.",
+  "Esquecer de Mega Evoluir o Raichu no turno 1: sem a Mega ele não tem No Guard."
+ ],
+ "ajustes": [
+  "Se Fantasmas subirem muito: troque Close Combat do Zangoose por Protect e confie no Knock Off.",
+  "Se Trick Room adversário subir: troque o Psychic do Farigiraf por **Foul Play** ou leve o Zangoose para dar Fake Out no setter.",
+  "Se você não usar o Trick Room nunca: troque por **Thunderbolt** (o Farigiraf aprende) contra Basculegion e Pelipper.",
+  "Se Sneasler com White Herb dominar: Chople Berry no Incineroar no lugar da Sitrus (aí a Sitrus pode ir para o Farigiraf, perdendo a Colbur).",
+  "O Flamigo do Guarda Alta pode entrar no lugar do Heatran se você quiser Wide Guard contra golpes em área."
+ ],
+ "historico": [
+  "**2026-12-12:** criação do time para a ladder (meta de referência: Pikalytics M-D de 11/12/2026). Na revisão, a Leftovers do Farigiraf foi trocada por Colbur Berry, a pedido do Tony."
+ ]
+}

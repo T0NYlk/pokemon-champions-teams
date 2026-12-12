@@ -7,3 +7,4 @@ Cada time finalizado ganha um **PDF** completo (explicação estilo CybertronVGC
 | Comando na Neve | 2026-12-05 | M-D | Tatsugiri (alternativa: Heatran) | Commander + Aurora Veil com Fake Out | [comando-na-neve.md](comando-na-neve.md) · [PDF](comando-na-neve.pdf) |
 | Corte Crítico | 2026-12-07 | M-D | Heatran | Sirfetch'd com crítico garantido (Leek + Focus Energy / Dragon Cheer), Trick Room opcional | [PDF](corte-critico.pdf) · [JSON](corte-critico.json) |
 | Guarda Alta | 2026-12-11 | M-D | Garchomp Z | Balance com Fake Out, Intimidate e Wide Guard (Global Challenge III, Bo1 com team sheet fechado) | [PDF](guarda-alta.pdf) · [JSON](guarda-alta.json) |
+| Cauda Blindada | 2026-12-12 | M-D | Raichu Y | Balance com Armor Tail + Zangoose Toxic Boost, Trick Room de reserva (ranked) | [PDF](cauda-blindada.pdf) · [JSON](cauda-blindada.json) |
