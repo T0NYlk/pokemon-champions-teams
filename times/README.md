@@ -8,3 +8,4 @@ Cada time finalizado ganha um **PDF** completo (explicação estilo CybertronVGC
 | Corte Crítico | 2026-12-07 | M-D | Heatran | Sirfetch'd com crítico garantido (Leek + Focus Energy / Dragon Cheer), Trick Room opcional | [PDF](corte-critico.pdf) · [JSON](corte-critico.json) |
 | Guarda Alta | 2026-12-11 | M-D | Garchomp Z | Balance com Fake Out, Intimidate e Wide Guard (Global Challenge III, Bo1 com team sheet fechado) | [PDF](guarda-alta.pdf) · [JSON](guarda-alta.json) |
 | Cauda Blindada | 2026-12-12 | M-D | Raichu Y | Balance com Armor Tail + Zangoose Toxic Boost, Trick Room de reserva (ranked) | [PDF](cauda-blindada.pdf) · [JSON](cauda-blindada.json) |
+| Bolha Invertida | 2026-12-13 | M-D | Mawile | Trick Room com Araquanid Water Bubble, Intimidate e Mega Mawile (ranked) | [PDF](bolha-invertida.pdf) · [JSON](bolha-invertida.json) |

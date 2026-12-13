@@ -1,0 +1,603 @@
+{
+ "nome": "Bolha Invertida",
+ "tipo": "Em volta de um Pokémon (Araquanid) — ranked",
+ "arquetipo": "Trick Room com Araquanid Water Bubble, Intimidate e Mega Mawile",
+ "dificuldade": "Média",
+ "resumo_rapido": "Arme o Trick Room com Hatterene ou Sinistcha e deixe o Araquanid, o mais lento dos atacantes, bater primeiro com Liquidation de força dobrada.",
+ "ideia": [
+  "O **Araquanid** tem a habilidade **Water Bubble**: os golpes de Água dele têm o dobro de poder, ele não pode ser queimado e golpes de Fogo fazem metade do dano nele. Com Mystic Water por cima, o **Liquidation** (Água, 85 de poder) vira um dos golpes físicos mais fortes do jogo. Ele derruba com um golpe Heatran, Incineroar, Sneasler e Regieleki.",
+  "O problema dele é a Velocidade (base 42). Por isso o time é de **Trick Room** (por 5 turnos, quem é mais lento age primeiro): no Trick Room, o defeito vira a maior arma. Hatterene e Sinistcha armam o Trick Room. A Mega Mawile (Huge Power) e o Heatran são os outros atacantes lentos, e o Incineroar dá Fake Out e Intimidate.",
+  "A defesa do time se encaixa: o Araquanid resiste a Lutador, Terra, Água e (com Water Bubble) Fogo, que são justamente as fraquezas do Heatran, da Mawile e do Incineroar. O **Wide Guard** dele bloqueia Heat Wave, Rock Slide, Earthquake e Hyper Voice no lado inteiro.",
+  "No meta: o Araquanid não aparece entre os 50 mais usados nos torneios (Pikalytics, 09/12/2026), então ninguém monta o time pensando nele. Rillaboom, Sneasler, Heatran e Incineroar estão no topo, e o Liquidation derruba três deles."
+ ],
+ "como_nasceu": [
+  "O Tony pegou um Araquanid shiny e quis um time de ranked em volta dele. Testei antes Rhyperior com Lightning Rod (puxaria os golpes Elétricos para longe do Araquanid), mas ele morre com um golpe para quase qualquer golpe especial de Água ou Grama. Testei também a Mega Camerupt, que leva 4x de Água. O núcleo final é Araquanid + dois setters de Trick Room + Mega Mawile, com Incineroar e Heatran de apoio."
+ ],
+ "como_vence": [
+  "Turno 1: Fake Out do Incineroar na maior ameaça e Trick Room da Hatterene (a Focus Sash garante que ela aguente um golpe). Nos 4 turnos seguintes, Araquanid e Mawile atacam primeiro: o Liquidation derruba Fogo, Aço, Lutador e Elétrico, e o Play Rough da Mawile derruba Dragões e Sneasler. Quando o Trick Room acabar, a Sinistcha (ou a Hatterene de volta) arma de novo."
+ ],
+ "pokemon": [
+  {
+   "species": "Araquanid",
+   "item": "Mystic Water",
+   "ability": "Water Bubble",
+   "nature": "Brave",
+   "sp": "32/15/4/0/15/0",
+   "moves": [
+    "Liquidation",
+    "Leech Life",
+    "Wide Guard",
+    "Protect"
+   ],
+   "funcao": "Atacante principal no Trick Room e suporte com Wide Guard.",
+   "golpes_explicacao": {
+    "Liquidation": "Água 85, dobrado pelo Water Bubble e mais 20% pela Mystic Water. Derruba com um golpe Heatran (106,1–125,3%), Incineroar (116,8–139,6%), Sneasler (105,7–124,8%) e Regieleki (120,4–142%). Contra os ~40 mais usados, derruba 13 com um golpe.",
+    "Leech Life": "Inseto 80 que cura metade do dano causado. Serve contra Rillaboom (48,2–57,3%) e Primarina, que resistem a Água, e para recuperar PV.",
+    "Wide Guard": "Prioridade +3: bloqueia golpes em área nos dois do seu lado neste turno (Heat Wave, Rock Slide, Earthquake, Hyper Voice, Make It Rain, Dragon Energy). Use quando o adversário tem golpe em área que machuca o parceiro.",
+    "Protect": "Para ganhar um turno de Trick Room ou esperar o parceiro derrubar quem ameaça o Araquanid."
+   },
+   "item_motivo": "Mystic Water: +20% nos golpes de Água sem travar o golpe (ao contrário do Choice Band). Ele precisa trocar entre Liquidation, Wide Guard e Protect.",
+   "spread_motivo": "Brave 32/15/4/0/15/0, 0 de Velocidade e natureza que reduz Velocidade, para ser o mais lento possível (55). Metas: aguentar Zap Cannon de Mega Raichu Y (83,4–99,4%) e Brave Bird de Mega Staraptor depois do Intimidate (72–85,7%). O resto em Ataque, para manter os OHKOs no Heatran e no Sneasler. **Correção:** na conversa eu disse que ele aguenta o Wood Hammer do Rillaboom no Grassy Terrain; isso vale contra o Rillaboom de Assault Vest, mas o set mais comum (Miracle Seed) derruba com um golpe (101,1–118,9%). Depois do Intimidate ele aguenta (67,4–79,4%). Testei spreads que aguentam sem Intimidate, mas eles perdem o OHKO no Heatran e no Sneasler, então mantive este.",
+   "dicas": "Mande o Liquidation no que mais ameaça o time e use o Wide Guard quando o adversário tiver Rock Slide ou Heat Wave. Contra Rillaboom de Miracle Seed, deixe o Intimidate do Incineroar agir antes de ficar na frente dele."
+  },
+  {
+   "species": "Hatterene",
+   "item": "Focus Sash",
+   "ability": "Magic Bounce",
+   "nature": "Quiet",
+   "sp": "15/0/32/19/0/0",
+   "moves": [
+    "Trick Room",
+    "Dazzling Gleam",
+    "Psychic",
+    "Protect"
+   ],
+   "funcao": "Setter principal de Trick Room, à prova de Taunt.",
+   "golpes_explicacao": {
+    "Trick Room": "Prioridade −7: por 5 turnos, quem é mais lento age primeiro. É o motor do time.",
+    "Dazzling Gleam": "Fada em área: acerta Regidrago, Garchomp, Sneasler (Lutador) e Kingambit (Sombrio).",
+    "Psychic": "Psíquico 90 em um alvo: derruba o Sneasler com um golpe (252,2–298,1%). Escolhido no lugar do Expanding Force porque o time não arma Psychic Terrain (sem o terreno, o Expanding Force tem só 80 de poder em um alvo) e o terreno ainda bloquearia o Fake Out e o Sucker Punch do próprio time.",
+    "Protect": "Contra Fake Out previsto ou dois golpes nela no turno 1."
+   },
+   "item_motivo": "Focus Sash: com PV cheio, aguenta qualquer golpe com 1 PV. Garante o Trick Room a menos que levem Fake Out ou dois golpes.",
+   "spread_motivo": "Quiet 15/0/32/19/0/0, 0 de Velocidade (44, a mais lenta do time). Meta: aguentar Dire Claw de Sneasler Adamant 32 (83–99,3%) e Iron Head de Kingambit, mesmo sem a Sash (útil depois de um Fake Out). O resto em Ataque Especial.",
+   "dicas": "Habilidade Magic Bounce: devolve Taunt, Spore, Thunder Wave e outros golpes de status. Só Fake Out e dano impedem o Trick Room."
+  },
+  {
+   "species": "Mawile",
+   "item": "Mawilite",
+   "ability": "Intimidate",
+   "nature": "Relaxed",
+   "sp": "22/26/18/0/0/0",
+   "moves": [
+    "Play Rough",
+    "Iron Head",
+    "Sucker Punch",
+    "Protect"
+   ],
+   "funcao": "Segundo atacante do Trick Room: Mega com Huge Power (Ataque dobrado).",
+   "golpes_explicacao": {
+    "Play Rough": "Fada 90 (90% de precisão). Derruba com um golpe Regidrago (142,7–168,1%), Sneasler, Garchomp, Mega Salamence e Mega Raichu Y: 17 dos ~40 mais usados.",
+    "Iron Head": "Aço 80, 100% de precisão: para Mega Floette, Whimsicott, Sylveon e Mega Froslass, e quando o Play Rough não pode errar.",
+    "Sucker Punch": "Prioridade +1 se o alvo for atacar: dá para bater primeiro fora do Trick Room.",
+    "Protect": "Para esperar o Trick Room ou fugir de Earth Power e Heat Wave."
+   },
+   "item_motivo": "Mawilite: Mega Mawile (Aço/Fada, Huge Power). É a Mega do time.",
+   "spread_motivo": "Relaxed 22/26/18/0/0/0 (63 de Velocidade como Mega). Metas: aguentar Wave Crash de Basculegion Life Orb (81,6–97,3% na forma Mega; na forma normal morreria) e High Horsepower de Excadrill. Relaxed no lugar de Brave porque, com os SP das metas, o Ataque fica quase igual e a natureza ajuda a Defesa.",
+   "dicas": "A habilidade da forma normal é **Intimidate**: dispara quando ela entra e, no mesmo turno, ela vira Mega com Huge Power. Mega Evolua sempre no primeiro turno em campo. Cuidado com Kingambit (Defiant) e Primarina/Milotic (Competitive): o Intimidate dá +2 para eles."
+  },
+  {
+   "species": "Incineroar",
+   "item": "Sitrus Berry",
+   "ability": "Intimidate",
+   "nature": "Relaxed",
+   "sp": "32/0/31/0/3/0",
+   "moves": [
+    "Fake Out",
+    "Flare Blitz",
+    "Parting Shot",
+    "Throat Chop"
+   ],
+   "funcao": "Suporte: Fake Out para proteger o Trick Room, Intimidate e troca segura com Parting Shot.",
+   "golpes_explicacao": {
+    "Fake Out": "Prioridade +3, só no primeiro turno em campo: o alvo não age. Use no adversário que ameaça a Hatterene.",
+    "Flare Blitz": "Fogo 120: contra Rillaboom (84,4–99,5%), Mega Floette, Scizor e Kingambit.",
+    "Parting Shot": "Baixa Ataque e Ataque Especial do alvo e troca o Incineroar. Traz a Sinistcha ou o Araquanid sem levar dano cheio.",
+    "Throat Chop": "Sombrio 80: contra Hatterene, Farigiraf, Gholdengo e Fantasmas; impede golpes de som por 2 turnos."
+   },
+   "item_motivo": "Sitrus Berry: cura 1/4 do PV quando fica abaixo da metade. Permite entrar várias vezes para Intimidate.",
+   "spread_motivo": "Relaxed 32/0/31/0/3/0. Bulk físico máximo para aguentar Sneasler, Kingambit e Rillaboom, e 72 de Velocidade (lento para o Trick Room).",
+   "dicas": "Entre e saia: cada entrada é um Intimidate novo e um Fake Out novo."
+  },
+  {
+   "species": "Heatran",
+   "item": "Shuca Berry",
+   "ability": "Flash Fire",
+   "nature": "Quiet",
+   "sp": "4/0/30/32/0/0",
+   "moves": [
+    "Heat Wave",
+    "Earth Power",
+    "Flash Cannon",
+    "Protect"
+   ],
+   "funcao": "Atacante especial lento: cobre Grama, Fada, Aço e Elétrico.",
+   "golpes_explicacao": {
+    "Heat Wave": "Fogo em área (90% de precisão): contra Rillaboom (84,4–100,5%), Whimsicott, Mega Floette, Scizor. Se preferir 100% de precisão, troque por Flamethrower.",
+    "Earth Power": "Terra 90: contra Regieleki, Mega Raichu, Heatran e Kingambit (62,8–74,4%).",
+    "Flash Cannon": "Aço: contra Fadas e Mega Froslass.",
+    "Protect": "Para ganhar turno de Trick Room."
+   },
+   "item_motivo": "Shuca Berry: corta pela metade o primeiro golpe de Terra super efetivo.",
+   "spread_motivo": "Quiet 4/0/30/32/0/0, 87 de Velocidade. Metas: aguentar Close Combat de Mega Staraptor Jolly (82,4–98,8%) e High Horsepower de Excadrill Adamant 32 com a Shuca (82,4–98,8%). Com 32 de PV em vez de Defesa, o Close Combat teria 18,8% de chance de derrubar. Nenhum spread aguenta o Wave Crash do Basculegion ou o Close Combat do Sneasler: esses são trabalho do Araquanid.",
+   "dicas": "Flash Fire: imune a Fogo. Entra bem em Heat Wave e Eruption adversários."
+  },
+  {
+   "species": "Sinistcha",
+   "item": "Leftovers",
+   "ability": "Hospitality",
+   "nature": "Sassy",
+   "sp": "32/0/4/0/30/0",
+   "moves": [
+    "Matcha Gotcha",
+    "Rage Powder",
+    "Trick Room",
+    "Strength Sap"
+   ],
+   "funcao": "Segundo setter de Trick Room e redirecionador.",
+   "golpes_explicacao": {
+    "Matcha Gotcha": "Grama em área (90% de precisão), cura metade do dano e pode queimar. Contra Basculegion (51,8–60,9%), Primarina, Dondozo. Se preferir 100%, troque por Giga Drain.",
+    "Rage Powder": "Puxa os golpes de alvo único para ela por um turno: o parceiro arma o Trick Room ou ataca em paz.",
+    "Trick Room": "Segunda chance de Trick Room, ou para armar de novo depois que acabar.",
+    "Strength Sap": "Cura PV igual ao Ataque do alvo e baixa o Ataque dele. Ótimo contra atacantes físicos."
+   },
+   "item_motivo": "Leftovers: cura 1/16 do PV por turno; ela fica muito tempo em campo.",
+   "spread_motivo": "Sassy 32/0/4/0/30/0, 81 de Velocidade. Metas: aguentar Heat Wave de Mega Charizard Y no sol (71,9–85,3%), Hyper Voice de Mega Salamence, Light of Ruin de Mega Floette, Hurricane de Pelipper e Draco Meteor de Mega Garchomp Z. Ela é frágil fisicamente contra Brave Bird e Flare Blitz.",
+   "dicas": "Hospitality: ao entrar, cura 1/4 do PV do parceiro. Troque a Sinistcha para dentro quando o Araquanid estiver ferido."
+  }
+ ],
+ "montagem": [
+  {
+   "pokemon": "Araquanid",
+   "passos": "Habilidade Water Bubble, natureza Brave, ensinar Wide Guard. Comprar Mystic Water.",
+   "custo": "cerca de 500 VP (natureza) + 250 VP por golpe trocado + o item + 330 VP em SP"
+  },
+  {
+   "pokemon": "Hatterene",
+   "passos": "Trocar para a oculta Magic Bounce, natureza Quiet, ensinar Trick Room. Comprar Focus Sash.",
+   "custo": "cerca de 500 VP (habilidade) + 500 VP (natureza) + o item + 330 VP em SP"
+  },
+  {
+   "pokemon": "Mawile",
+   "passos": "Habilidade Intimidate, natureza Relaxed. Comprar a Mawilite.",
+   "custo": "cerca de 2.000 VP (pedra) + 500 VP (natureza) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Incineroar",
+   "passos": "Trocar para a oculta Intimidate, natureza Relaxed. Comprar Sitrus Berry.",
+   "custo": "cerca de 500 VP (habilidade) + 500 VP (natureza) + 400 VP (berry) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Heatran",
+   "passos": "Natureza Quiet, Flash Fire. Comprar Shuca Berry.",
+   "custo": "cerca de 500 VP (natureza) + 400 VP (berry) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Sinistcha",
+   "passos": "Habilidade Hospitality, natureza Sassy, ensinar Rage Powder e Trick Room. Comprar Leftovers.",
+   "custo": "cerca de 500 VP (natureza) + 250 VP por golpe trocado + o item + 330 VP em SP"
+  }
+ ],
+ "velocidade_referencias": [
+  "Rillaboom",
+  "Sneasler",
+  "Regidrago",
+  "Incineroar",
+  "Heatran",
+  "Basculegion",
+  "Kingambit",
+  "Farigiraf",
+  "Dondozo",
+  "Regieleki"
+ ],
+ "velocidade_texto": [
+  "No Trick Room a ordem inverte: **Hatterene 44 → Araquanid 55 → Mawile-Mega 63 → Incineroar 72 → Sinistcha 81 → Heatran 87**. Quase todo o meta é mais rápido que isso: Rillaboom (94 a 150), Regidrago (90 a 145), Sneasler (126 a 189), Basculegion (88 a 143). Os que ficam mais lentos que parte do time são Kingambit (63 a 112), Dondozo (49 a 95) e Farigiraf/Incineroar com natureza que reduz Velocidade (72). Contra eles, o Araquanid ainda age antes da Mawile e do Incineroar.",
+  "Fora do Trick Room, o time é lento: só o Fake Out, o Sucker Punch e o Wide Guard têm prioridade."
+ ],
+ "aberturas": [
+  {
+   "dupla": "**Incineroar + Hatterene** (principal)",
+   "banco": "Araquanid + Mawile (ou Sinistcha)",
+   "turno1": "Fake Out do Incineroar em quem ameaça a Hatterene + Trick Room. Ver a matriz.",
+   "turno2": "Parting Shot do Incineroar para trazer o Araquanid ou a Mawile; Hatterene ataca com Dazzling Gleam ou Psychic.",
+   "quando": "Contra quase tudo: times de Tailwind, Rillaboom, Sneasler, Regidrago."
+  },
+  {
+   "dupla": "**Sinistcha + Araquanid**",
+   "banco": "Hatterene + Mawile (ou Heatran)",
+   "turno1": "Rage Powder da Sinistcha + Liquidation do Araquanid no Heatran ou Incineroar adversário (ou Wide Guard se houver Rock Slide/Heat Wave).",
+   "turno2": "Trick Room da Sinistcha com o Araquanid protegendo, ou continuar atacando se o adversário for lento.",
+   "quando": "Contra times sem muito golpe de Fogo/Voador (a Sinistcha é frágil a eles) e contra Trick Room adversário (o Araquanid já é lento)."
+  },
+  {
+   "dupla": "**Incineroar + Araquanid**",
+   "banco": "Hatterene + Mawile",
+   "turno1": "Fake Out + Wide Guard (contra Rock Slide/Heat Wave) ou Fake Out + Liquidation.",
+   "turno2": "Parting Shot para a Hatterene armar o Trick Room no turno seguinte.",
+   "quando": "Contra Mega Staraptor e Rock Slide: o Intimidate e o Wide Guard protegem o Araquanid desde o turno 1."
+  }
+ ],
+ "matriz_turno1": {
+  "abertura": "Incineroar + Hatterene contra uma dupla com Fake Out + atacante rápido (ex.: Rillaboom + Regidrago ou Incineroar + Sneasler)",
+  "planos": [
+   {
+    "nome": "Plano A: Fake Out + Trick Room",
+    "acao": "Fake Out do Incineroar no atacante deles + Trick Room da Hatterene"
+   },
+   {
+    "nome": "Plano B: Protect + Fake Out",
+    "acao": "Protect da Hatterene + Fake Out do Incineroar no usuário de Fake Out deles"
+   }
+  ],
+  "respostas": [
+   "Fake Out na Hatterene + ataque",
+   "Os dois atacam a Hatterene (sem Fake Out)",
+   "Protect/troca e Tailwind ou setup"
+  ],
+  "resultados": [
+   [
+    "O Fake Out deles faz a Hatterene perder a vez: o Trick Room não sobe. O atacante deles levou o seu Fake Out. No turno 2, Parting Shot e Sinistcha entra para armar (ou tente de novo com a Hatterene).",
+    "A Focus Sash segura um golpe; o seu Fake Out impede o segundo. O Trick Room sobe. Este é o melhor cruzamento.",
+    "O seu Fake Out bate no Protect ou no que entrou, e o Trick Room sobe. Se eles armaram Tailwind, o Trick Room anula a vantagem: no Trick Room, quem tem Tailwind (Velocidade dobrada) age ainda mais tarde."
+   ],
+   [
+    "O Fake Out deles bate no Protect e o seu Fake Out impede o atacante. Eles gastaram o Fake Out à toa: no turno 2 o Trick Room sobe quase de graça.",
+    "O Protect bloqueia os dois golpes e o seu Fake Out impede um deles. Nada sobe, mas a Sash continua intacta para o turno 2.",
+    "Turno perdido para os dois lados, e eles armaram o Tailwind. No turno 2, arme o Trick Room (5 turnos contra os 4 do Tailwind)."
+   ]
+  ],
+  "como_misturar": "Use o **Plano A** quando o adversário não tem Fake Out na prévia ou quando ele já gastou o Fake Out. Use o **Plano B** quando eles têm Fake Out (Rillaboom, Incineroar, Mega Raichu) e você acha que vão mirar a Hatterene. Contra o mesmo jogador, alterne: depois de um Plano B, ele tende a não mandar Fake Out de novo na Hatterene."
+ },
+ "exemplos": [
+  {
+   "titulo": "Contra Rillaboom + Regidrago (com Heatran e Incineroar atrás)",
+   "situacao": "Você abre Incineroar + Hatterene, com Araquanid e Mawile atrás. Eles abrem Rillaboom (Miracle Seed) + Regidrago Specs.",
+   "turnos": [
+    "Plano B: Hatterene usa **Protect**, Incineroar usa **Fake Out no Rillaboom**. O Intimidate baixa o Ataque do Rillaboom. O Fake Out deles (se veio) bate no Protect; o Dragon Energy do Regidrago também.",
+    "**Trick Room** da Hatterene. O Incineroar usa **Parting Shot no Regidrago** e o **Araquanid** entra. O Regidrago, já com menos Ataque Especial, faz pouco.",
+    "Trick Room: o Araquanid age antes de todos. Liquidation no Rillaboom não é bom (resiste); use **Leech Life no Rillaboom** (48,2–57,3%) ou Liquidation no Heatran se ele entrar (106,1–125,3%). A Hatterene usa **Dazzling Gleam** no Regidrago e no Rillaboom.",
+    "Mawile entra no lugar da Hatterene se ela cair, Mega Evolui e o **Play Rough derruba o Regidrago** (142,7–168,1%)."
+   ],
+   "licao": "Contra Rillaboom de Miracle Seed, o Araquanid só deve ficar na frente depois do Intimidate: o Wood Hammer no Grassy Terrain sem Intimidate o derruba (101,1–118,9%); com Intimidate faz 67,4–79,4%."
+  },
+  {
+   "titulo": "Contra Sneasler + Mega Staraptor (Tailwind)",
+   "situacao": "Eles abrem Sneasler + Mega Staraptor; você abre Incineroar + Araquanid, com Hatterene e Mawile atrás.",
+   "turnos": [
+    "O Intimidate do Incineroar baixa o Ataque dos dois (o Sneasler com White Herb volta ao normal e ganha Unburden). Incineroar usa **Fake Out no Staraptor**, Araquanid usa **Liquidation no Sneasler**. Se o Sneasler bater antes, o Close Combat é resistido pelo Araquanid; o Liquidation derruba o Sneasler (105,7–124,8%).",
+    "O Staraptor (−1) usa Brave Bird no Araquanid: faz 72–85,7% (sem o Intimidate morreria, 107,4–128%). Incineroar usa **Parting Shot no Staraptor** e a Hatterene entra.",
+    "Hatterene arma o **Trick Room** (Sash). O Araquanid, ferido, usa **Protect** ou Leech Life para recuperar PV.",
+    "Deste turno em diante: no Trick Room, a Mawile entra e o **Play Rough** derruba o que sobrar (Staraptor-Mega cai com um golpe)."
+   ],
+   "licao": "Contra Voadores físicos, abra com o Incineroar ao lado do Araquanid: o Intimidate é o que deixa o Araquanid aguentar o Brave Bird."
+  }
+ ],
+ "previa": [
+  {
+   "adversario": "Padrão (Rillaboom, Sneasler, Heatran, Incineroar, Regidrago)",
+   "leve": "Incineroar, Hatterene, Araquanid, Mawile",
+   "abertura": "Incineroar + Hatterene"
+  },
+  {
+   "adversario": "Tailwind (Whimsicott, Mega Staraptor, Mega Charizard Y)",
+   "leve": "Incineroar, Hatterene, Araquanid, Mawile",
+   "abertura": "Incineroar + Araquanid (Wide Guard contra Heat Wave e Rock Slide)"
+  },
+  {
+   "adversario": "Trick Room adversário (Farigiraf, Indeedee-F, Dondozo)",
+   "leve": "Sinistcha, Araquanid, Incineroar, Heatran",
+   "abertura": "Sinistcha + Araquanid (o Araquanid já é mais lento que quase todos)"
+  },
+  {
+   "adversario": "Commander (Dondozo + Tatsugiri)",
+   "leve": "Incineroar, Hatterene, Mawile, Araquanid",
+   "abertura": "Incineroar + Hatterene: Intimidate no Dondozo e Play Rough no Tatsugiri depois"
+  },
+  {
+   "adversario": "Chuva (Pelipper, Basculegion, Archaludon)",
+   "leve": "Sinistcha, Hatterene, Araquanid, Mawile",
+   "abertura": "Sinistcha + Hatterene (Matcha Gotcha contra os Água; o Araquanid resiste à Água)"
+  }
+ ],
+ "matchups": [
+  {
+   "ameaca": "Rillaboom (mais usado, 63,8% nos torneios)",
+   "perigo": "Fake Out, Grassy Glide com prioridade no terreno e Wood Hammer de Miracle Seed que derruba o Araquanid no terreno (101,1–118,9%).",
+   "como": "Intimidate antes de o Araquanid ficar na frente dele (67,4–79,4%). Flare Blitz do Incineroar (84,4–99,5%), Heat Wave do Heatran (84,4–100,5%) e Leech Life do Araquanid."
+  },
+  {
+   "ameaca": "Sneasler",
+   "perigo": "Rápido e forte; Dire Claw quase derruba a Hatterene sem a Sash (83–99,3%).",
+   "como": "O Araquanid resiste a Lutador e derruba com Liquidation (105,7–124,8%); a Hatterene derruba com Psychic (252,2–298,1%); a Mawile é imune a Veneno."
+  },
+  {
+   "ameaca": "Heatran",
+   "perigo": "Heat Wave e Earth Power na Mawile e no Incineroar.",
+   "como": "Liquidation derruba com um golpe (106,1–125,3%). O Araquanid recebe metade do Fogo e resiste a Terra."
+  },
+  {
+   "ameaca": "Regidrago",
+   "perigo": "Dragon Energy de Specs no time inteiro.",
+   "como": "Play Rough da Mawile derruba (142,7–168,1%); Dazzling Gleam da Hatterene. O Araquanid aguenta o Dragon Energy (81,1–96%)."
+  },
+  {
+   "ameaca": "Mega Raichu Y e Regieleki",
+   "perigo": "Elétrico é a fraqueza do Araquanid; o Thunderbolt de Regieleki Life Orb tem 31,3% de chance de derrubá-lo.",
+   "como": "No Trick Room o Araquanid age antes e derruba o Regieleki (120,4–142%). O Zap Cannon de Mega Raichu Y faz 83,4–99,4%. Earth Power do Heatran e Play Rough da Mawile derrubam o Raichu."
+  },
+  {
+   "ameaca": "Mega Staraptor e Brave Bird",
+   "perigo": "Brave Bird derruba o Araquanid sem Intimidate (107,4–128%).",
+   "como": "Intimidate do Incineroar (72–85,7%) e Play Rough da Mawile no Trick Room."
+  },
+  {
+   "ameaca": "Kingambit",
+   "perigo": "Lento como o time; Defiant pune o Intimidate.",
+   "como": "Earth Power do Heatran (62,8–74,4%) e Play Rough da Mawile (49,8–59,4%). Evite o Intimidate com ele em campo se der."
+  },
+  {
+   "ameaca": "Basculegion",
+   "perigo": "Wave Crash derruba o Heatran e machuca a Mawile.",
+   "como": "O Araquanid resiste a Água; a Mawile-Mega aguenta (81,6–97,3%); Matcha Gotcha da Sinistcha (51,8–60,9%)."
+  }
+ ],
+ "calculos": [
+  {
+   "titulo": "Liquidation do Araquanid no Heatran",
+   "entrada": {
+    "atacante": {
+     "species": "Araquanid",
+     "item": "Mystic Water",
+     "ability": "Water Bubble",
+     "nature": "Brave",
+     "sp": "32/15/4/0/15/0"
+    },
+    "defensor": {
+     "species": "Heatran",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0",
+     "item": "Leftovers",
+     "ability": "Flash Fire"
+    },
+    "golpe": "Liquidation"
+   },
+   "comentario": "Derruba o 3º Pokémon mais usado com um golpe. É a razão de o time ter o Araquanid."
+  },
+  {
+   "titulo": "Liquidation do Araquanid no Incineroar",
+   "entrada": {
+    "atacante": {
+     "species": "Araquanid",
+     "item": "Mystic Water",
+     "ability": "Water Bubble",
+     "nature": "Brave",
+     "sp": "32/15/4/0/15/0"
+    },
+    "defensor": {
+     "species": "Incineroar",
+     "nature": "Careful",
+     "sp": "32/0/2/0/32/0",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate"
+    },
+    "golpe": "Liquidation"
+   },
+   "comentario": "Mesmo o Incineroar com bulk especial cai de uma vez. Se ele já usou Intimidate no Araquanid, vira dois golpes."
+  },
+  {
+   "titulo": "Liquidation do Araquanid no Sneasler",
+   "entrada": {
+    "atacante": {
+     "species": "Araquanid",
+     "item": "Mystic Water",
+     "ability": "Water Bubble",
+     "nature": "Brave",
+     "sp": "32/15/4/0/15/0"
+    },
+    "defensor": {
+     "species": "Sneasler",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32",
+     "item": "White Herb",
+     "ability": "Unburden"
+    },
+    "golpe": "Liquidation"
+   },
+   "comentario": "No Trick Room o Araquanid age antes do Sneasler e o derruba."
+  },
+  {
+   "titulo": "Wood Hammer do Rillaboom (Miracle Seed) no Araquanid, depois do Intimidate",
+   "entrada": {
+    "atacante": {
+     "species": "Rillaboom",
+     "nature": "Adamant",
+     "sp": "24/32/0/0/4/6",
+     "ability": "Grassy Surge",
+     "item": "Miracle Seed",
+     "boosts": {
+      "atk": -1
+     }
+    },
+    "defensor": {
+     "species": "Araquanid",
+     "item": "Mystic Water",
+     "ability": "Water Bubble",
+     "nature": "Brave",
+     "sp": "32/15/4/0/15/0"
+    },
+    "golpe": "Wood Hammer",
+    "campo": {
+     "terrain": "grassy"
+    }
+   },
+   "comentario": "Com Intimidate ele aguenta. Sem Intimidate, no terreno, morre (101,1–118,9%): é o maior cuidado do time."
+  },
+  {
+   "titulo": "Zap Cannon de Mega Raichu Y no Araquanid",
+   "entrada": {
+    "atacante": {
+     "species": "Raichu-Mega-Y",
+     "nature": "Timid",
+     "sp": "32/0/11/0/0/23",
+     "ability": "No Guard",
+     "item": "Raichunite Y"
+    },
+    "defensor": {
+     "species": "Araquanid",
+     "item": "Mystic Water",
+     "ability": "Water Bubble",
+     "nature": "Brave",
+     "sp": "32/15/4/0/15/0"
+    },
+    "golpe": "Zap Cannon"
+   },
+   "comentario": "Aguenta o golpe mais forte contra a fraqueza dele (meta do spread)."
+  },
+  {
+   "titulo": "Brave Bird de Mega Staraptor no Araquanid, depois do Intimidate",
+   "entrada": {
+    "atacante": {
+     "species": "Staraptor-Mega",
+     "nature": "Jolly",
+     "sp": "29/1/0/0/4/32",
+     "ability": "Contrary",
+     "item": "Staraptite",
+     "boosts": {
+      "atk": -1
+     }
+    },
+    "defensor": {
+     "species": "Araquanid",
+     "item": "Mystic Water",
+     "ability": "Water Bubble",
+     "nature": "Brave",
+     "sp": "32/15/4/0/15/0"
+    },
+    "golpe": "Brave Bird"
+   },
+   "comentario": "Com Intimidate aguenta; sem ele, morre. Abra com o Incineroar contra Voadores físicos."
+  },
+  {
+   "titulo": "Play Rough da Mega Mawile no Regidrago",
+   "entrada": {
+    "atacante": {
+     "species": "Mawile-Mega",
+     "item": "Mawilite",
+     "ability": "Huge Power",
+     "nature": "Relaxed",
+     "sp": "22/26/18/0/0/0"
+    },
+    "defensor": {
+     "species": "Regidrago",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw"
+    },
+    "golpe": "Play Rough"
+   },
+   "comentario": "Responde o Dragão mais perigoso do meta com um golpe."
+  },
+  {
+   "titulo": "Wave Crash de Basculegion na Mega Mawile",
+   "entrada": {
+    "atacante": {
+     "species": "Basculegion",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32",
+     "ability": "Adaptability",
+     "item": "Life Orb"
+    },
+    "defensor": {
+     "species": "Mawile-Mega",
+     "item": "Mawilite",
+     "ability": "Huge Power",
+     "nature": "Relaxed",
+     "sp": "22/26/18/0/0/0"
+    },
+    "golpe": "Wave Crash"
+   },
+   "comentario": "Na forma Mega ela aguenta; na forma normal morreria. Mega Evolua no primeiro turno."
+  },
+  {
+   "titulo": "Earth Power do Heatran no Kingambit",
+   "entrada": {
+    "atacante": {
+     "species": "Heatran",
+     "item": "Shuca Berry",
+     "ability": "Flash Fire",
+     "nature": "Quiet",
+     "sp": "4/0/30/32/0/0"
+    },
+    "defensor": {
+     "species": "Kingambit",
+     "nature": "Adamant",
+     "sp": "32/25/9/0/0/0",
+     "item": "Chople Berry",
+     "ability": "Defiant"
+    },
+    "golpe": "Earth Power"
+   },
+   "comentario": "Dois golpes no Kingambit, que é lento e incomoda no Trick Room."
+  },
+  {
+   "titulo": "Psychic da Hatterene no Sneasler",
+   "entrada": {
+    "atacante": {
+     "species": "Hatterene",
+     "item": "Focus Sash",
+     "ability": "Magic Bounce",
+     "nature": "Quiet",
+     "sp": "15/0/32/19/0/0"
+    },
+    "defensor": {
+     "species": "Sneasler",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32",
+     "item": "White Herb",
+     "ability": "Unburden"
+    },
+    "golpe": "Psychic"
+   },
+   "comentario": "Por isso a Hatterene tem Psychic: o Sneasler cai com um golpe."
+  }
+ ],
+ "fraquezas_estrategicas": "**1. Fake Out e pressão no setter:** se o adversário der Fake Out e bater na Hatterene ao mesmo tempo, o Trick Room pode não subir. Use o Plano B e tenha a Sinistcha atrás. **2. Rillaboom de Miracle Seed** derruba o Araquanid no Grassy Terrain sem Intimidate. **3. Elétrico e Voador:** Regieleki e Mega Staraptor ameaçam o Araquanid; o Intimidate e o Trick Room resolvem a maior parte. **4. Fora do Trick Room o time é lento:** quando os 5 turnos acabarem, arme de novo ou proteja os atacantes até armar. **5. Taunt não funciona na Hatterene (Magic Bounce), mas funciona na Sinistcha.**",
+ "vantagens": [
+  "O Araquanid é raro no meta: ninguém monta o time pensando nele.",
+  "Liquidation derruba Heatran, Incineroar, Sneasler e Regieleki com um golpe.",
+  "Dois setters de Trick Room; a Hatterene é imune a Taunt.",
+  "Wide Guard protege Heatran, Mawile e Incineroar dos golpes em área a que são fracos.",
+  "Intimidate duas vezes (Incineroar e Mawile antes da Mega)."
+ ],
+ "plano": {
+  "inicio": "Abra Incineroar + Hatterene. Turno 1: Fake Out + Trick Room (ou Protect + Fake Out, ver a matriz). Turno 2: Parting Shot para trazer o Araquanid ou a Mawile.",
+  "meio": "Nos turnos de Trick Room, Araquanid e Mawile derrubam um por turno. Wide Guard quando houver golpe em área perigoso. Conte os turnos do Trick Room.",
+  "fim": "Quando o Trick Room acabar, a Sinistcha (ou a Hatterene) arma de novo. Feche com Heatran e o Araquanid com PV recuperado pelo Leech Life e pelo Hospitality."
+ },
+ "erros_comuns": [
+  "Deixar o Araquanid na frente do Rillaboom no Grassy Terrain sem Intimidate.",
+  "Esquecer de Mega Evoluir a Mawile no primeiro turno em campo (na forma normal ela morre para Wave Crash).",
+  "Usar Intimidate na frente de Kingambit (Defiant) ou Primarina/Milotic (Competitive).",
+  "Armar o Trick Room quando o adversário também é de Trick Room (ele desfaz). Contra eles, ataque direto.",
+  "Atacar com o Araquanid quando o parceiro precisa do Wide Guard contra Rock Slide ou Heat Wave."
+ ],
+ "ajustes": [
+  "Matcha Gotcha → Giga Drain e Heat Wave → Flamethrower, se você preferir golpes com 100% de precisão.",
+  "Leech Life → Lunge (baixa o Ataque do alvo) contra times muito físicos.",
+  "Contra muito Rillaboom: Araquanid Brave 26/8/32/0/0/0 aguenta o Wood Hammer de Miracle Seed sem Intimidate, mas perde o OHKO garantido no Sneasler e não aguenta o Zap Cannon da Mega Raichu Y."
+ ],
+ "historico": [
+  "**2026-12-13:** criação do time para a ranked em volta do Araquanid shiny do Tony (meta de referência: Pikalytics, torneios do Champions, 09/12/2026). Corrigido na montagem do PDF: o Araquanid aguenta o Wood Hammer do Rillaboom de Assault Vest, mas não o de Miracle Seed (o set mais comum) sem Intimidate."
+ ]
+}
