@@ -1,0 +1,689 @@
+{
+ "nome": "Véu do Dragão",
+ "tipo": "Global Challenge III (2027)",
+ "arquetipo": "Aurora Veil com Mega Froslass + Regidrago Choice Specs, Fake Out e Wide Guard",
+ "dificuldade": "Média",
+ "resumo_rapido": "A Mega Froslass, imune a Fake Out, levanta a Aurora Veil no turno 1; dentro do Veil o Regidrago Choice Specs aguenta quase tudo e derruba Rillaboom, Heatran e Sneasler com um golpe.",
+ "ideia": [
+  "**Por que este time é bom para o Global Challenge III.** O evento é uma ladder dentro do jogo, em **Bo1 com team sheet fechado**, ranqueada por rating (confirmado por Victory Road, fonte secundária). Batalhas de 24/12 às 23h até 27/12 às 22:59 (horário de Brasília). Em Bo1 não dá para adaptar entre jogos, então o time precisa de um plano que funcione quase sempre no turno 1. Aqui o plano é simples: **Aurora Veil sobe no turno 1** (a Froslass é Fantasma, então o Fake Out não pega nela) e o **Regidrago** entra protegido para bater.",
+  "**Bom no meta e bom contra o meta.** O núcleo usa o que está forte: Regidrago é o Tier S que mais vence (54,6% de vitória, Pikalytics 11/12/2026) e Froslass é Tier A (52,7%). Ao mesmo tempo, o Regidrago Specs responde com um golpe os dois núcleos mais usados: Dragon Energy derruba Rillaboom e Earth Power derruba Heatran. O Flamigo fecha os buracos (Kingambit, Sneasler, golpes em área).",
+  "**Aurora Veil** (golpe que só funciona na neve e corta pela metade o dano recebido pelo seu lado por 5 turnos) é o que transforma o Regidrago num tanque: dentro do Veil, o Earth Power de um Heatran faz só 17,7–20,8% nele.",
+  "**O que o adversário não vê na prévia:** que o Regidrago está de Choice Specs com Velocidade 101 (passa o Regidrago mais comum, que tem 100), que o Flamigo tem Wide Guard e Upper Hand, e que o Incineroar tem Throat Chop para calar o Hyper Voice da Primarina."
+ ],
+ "como_nasceu": [
+  "O Tony pediu um time novo para o Global Challenge III, diferente do Guarda Alta (outra Mega e outro arquétipo), focado no que está bom no meta e no que vence o que está bom. A primeira versão (Froslass + Whimsicott com Tailwind) foi rejeitada por falta de firmeza: o lead não causava dano no turno 1 e o Whimsicott virava peso morto.",
+  "Das três opções com a Mega Froslass (com Regidrago, com Sneasler ou com Kingambit), o Tony escolheu Froslass + Regidrago. O Zoroark-H entrou como surpresa e saiu para o Flamigo depois dos testes: o Flamigo resolve o Kingambit (o único do meta que o time não derrubava com um golpe) e o Wide Guard protege o Veil. A Ninetales-Alola foi testada no lugar da Froslass e descartada: toma Fake Out e morre para Flash Cannon de Heatran mesmo com Veil (112,8–133,3%)."
+ ],
+ "como_vence": [
+  "Turno 1: Veil + Fake Out (ou Wide Guard). Turno 2 em diante: o Regidrago entra (Parting Shot do Incineroar ou troca) e usa Dragon Energy com o PV cheio, que é quando ele é mais forte. A Froslass ajuda com Blizzard, que não erra na neve. Quando o Veil acaba, a Froslass pode sair e voltar para renovar (Snow Warning ativa de novo a neve).",
+  "No fim do jogo, Heatran e Rillaboom limpam o que sobrou: Heatran contra Fadas, Gelo e Aço; Rillaboom contra Água e Primarina com Grassy Glide de prioridade."
+ ],
+ "pokemon": [
+  {
+   "species": "Froslass",
+   "item": "Froslassite",
+   "ability": "Cursed Body",
+   "nature": "Timid",
+   "sp": "3/0/0/17/23/23",
+   "moves": [
+    "Blizzard",
+    "Shadow Ball",
+    "Aurora Veil",
+    "Protect"
+   ],
+   "funcao": "A Mega do time: traz a neve, levanta a Aurora Veil no turno 1 sem medo de Fake Out e ataca com 140 de Atq. Esp.",
+   "golpes_explicacao": {
+    "Blizzard": "Gelo 110 em área, que **não erra na neve** (o 70 de precisão some). Faz 88,4–105,5% no Rillaboom, 74,3–87,9% no Regidrago e 84,3–100,5% na Mega Garchomp Z.",
+    "Shadow Ball": "Fantasma 80: faz 89–106,1% no Gholdengo (que é mais lento que ela) e 75,7–89,3% na Froslass adversária.",
+    "Aurora Veil": "O coração do time: corta pela metade o dano físico e especial do seu lado por 5 turnos. Só funciona com neve, e a Mega já a traz.",
+    "Protect": "Para o turno em que Kingambit ou Heatran miram nela: o parceiro resolve enquanto ela fica protegida."
+   },
+   "item_motivo": "Froslassite: a Mega ganha Snow Warning (neve ao entrar), 140 de Atq. Esp. e 120 de Velocidade. Assim ela não precisa de Light Clay.",
+   "spread_motivo": "Timid 3/0/0/17/23/23, bulk primeiro. **23 de Vel. = 179**, que passa Latios e Mega Staraptor no máximo (178). **23 de Def. Esp.** para, com Veil e neve, aguentar Make It Rain de Gholdengo Life Orb (84,5–99,3%) e Dragon Energy de Regidrago Specs (75–88,5%). O resto foi para Atq. Esp.",
+   "dicas": "Ela é imune a Fake Out e a Close Combat: contra Sneasler ela quase não toma dano. Cuidado com Aço, Fogo e Sombrio (Kingambit, Heatran, Gholdengo, Incineroar). Contra Froslass Timid 32 Vel. (189), a adversária é mais rápida."
+  },
+  {
+   "species": "Regidrago",
+   "item": "Choice Specs",
+   "ability": "Dragon's Maw",
+   "nature": "Modest",
+   "sp": "13/0/0/32/20/1",
+   "moves": [
+    "Dragon Energy",
+    "Draco Meteor",
+    "Earth Power",
+    "Dragon Pulse"
+   ],
+   "funcao": "O atacante principal: dentro do Veil aguenta quase tudo e derruba Rillaboom, Heatran, Sneasler, Raichu e o Regidrago adversário.",
+   "golpes_explicacao": {
+    "Dragon Energy": "Dragão 150 em área, **mais forte quanto mais PV ele tiver**. Com Dragon's Maw (1,5x em Dragão) e Specs: 127,1–149,7% no Rillaboom, 151–178,3% no Sneasler, 215–252,8% no Regidrago adversário.",
+    "Draco Meteor": "Dragão 130 em um alvo, para quando o Dragon Energy já perdeu força (PV baixo). Derruba Incineroar (109,9–129,7%). Baixa o Atq. Esp. em 2: troque depois.",
+    "Earth Power": "Terra 90: derruba Heatran (135,4–159,6%) e faz 78,3–92,8% no Kingambit.",
+    "Dragon Pulse": "Dragão 85 sem queda de Atq. Esp., para fechar o jogo quando o Dragon Energy está fraco e o Draco é arriscado."
+   },
+   "item_motivo": "Choice Specs (1,5x Atq. Esp., mas preso a um golpe). Testado contra Choice Scarf: com Scarf ele chega a 151 de Velocidade, mas continua mais lento que Garchomp, Raichu Y, Sneasler e Froslass, e perde os OHKOs (Dragon Energy no Rillaboom cai para 84,9–100% e Earth Power no Heatran para 90,9–107,1%).",
+   "spread_motivo": "Modest 13/0/0/32/20/1, bulk primeiro. **1 de Vel. = 101**, que passa o Regidrago mais comum (100) em vez de empatar. Com Veil e neve aguenta Draco Meteor de Mega Garchomp Z (79,5–94,4%) e de Mega Salamence (71,1–84,7%); sem Veil aguenta Moonblast de Primarina (66,6–79,1%) e Close Combat de Sneasler (67–79,1%).",
+   "dicas": "Coloque ele em campo de preferência com Veil de pé. Como está de Specs, cuidado com Encore e Protect do adversário: se o golpe for bloqueado, troque. O Draco Meteor do Regidrago adversário derruba o nosso mesmo com Veil (141,7–166,7%): bata primeiro."
+  },
+  {
+   "species": "Incineroar",
+   "item": "Sitrus Berry",
+   "ability": "Intimidate",
+   "nature": "Careful",
+   "sp": "32/0/12/0/22/0",
+   "moves": [
+    "Fake Out",
+    "Parting Shot",
+    "Flare Blitz",
+    "Throat Chop"
+   ],
+   "funcao": "Controle: Intimidate, Fake Out e Parting Shot para manter os atacantes físicos fracos.",
+   "golpes_explicacao": {
+    "Fake Out": "Prioridade +3, só no primeiro turno em campo: o alvo perde a vez.",
+    "Parting Shot": "Baixa Ataque e Atq. Esp. do alvo e troca o Incineroar. Ao voltar, ele usa Intimidate e Fake Out de novo.",
+    "Flare Blitz": "Fogo 120 contra Rillaboom (84,4–99,5% no de Miracle Seed), Whimsicott e Kingambit.",
+    "Throat Chop": "Sombrio 80, que bate super efetivo em Basculegion, Gholdengo e Froslass e impede golpes de som (Hyper Voice) por 2 turnos."
+   },
+   "item_motivo": "Sitrus Berry: cura 1/4 do PV na metade da vida e deixa ele ficar em campo para mais um Fake Out. Alternativa: Chople Berry contra Sneasler.",
+   "spread_motivo": "Careful 32/0/12/0/22/0, sem a Sitrus: aguenta Draco Meteor de Regidrago Timid Life Orb (73,7–87,6%), Close Combat de Sneasler Adamant em −1 (74,3–87,1%) e Earthquake de Garchomp Jolly Life Orb (81,1–96,5%).",
+   "dicas": "**Não abra com ele contra Sneasler** (o White Herb anula o Intimidate e ativa o Unburden, que dobra a Velocidade) **nem contra Kingambit** (o Intimidate dá +2 de Ataque pelo Defiant). Use Parting Shot cedo para o Regidrago entrar com o Veil de pé."
+  },
+  {
+   "species": "Heatran",
+   "item": "Shuca Berry",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "sp": "13/0/18/32/0/3",
+   "moves": [
+    "Heat Wave",
+    "Earth Power",
+    "Flash Cannon",
+    "Protect"
+   ],
+   "funcao": "Atacante especial que aguenta, resiste a Fada, Grama, Gelo e Dragão e é imune a Fogo e Veneno.",
+   "golpes_explicacao": {
+    "Heat Wave": "Fogo em área: Rillaboom AV (58,3–69,3%), Froslass Mega (75,7–89,3%), Whimsicott, Kingambit.",
+    "Earth Power": "Terra contra o Heatran adversário (54,5–64,6% com a Shuca dele), Regieleki, Raichu e Gholdengo.",
+    "Flash Cannon": "Aço contra Fadas e Gelo (Primarina, Floette, Froslass, Whimsicott).",
+    "Protect": "Para fugir de Sneasler, Basculegion e Earth Power enquanto o parceiro resolve."
+   },
+   "item_motivo": "Shuca Berry (corta pela metade o primeiro golpe de Terra super efetivo): o meta inteiro usa Earth Power, e é o item mais usado no Heatran (42,5%).",
+   "spread_motivo": "Modest 13/0/18/32/0/3: **3 de Vel. = 100**, que passa o Heatran mais comum (99). Com a Shuca, aguenta Earth Power de Regidrago Life Orb (59,7–70,9%), High Horsepower de Rillaboom (54,7–64,8%) e Stomping Tantrum de Garchomp Life Orb (78,2–92,7%). Sem a Shuca, aguenta Close Combat de Sneasler em −1 (70,3–83,7%).",
+   "dicas": "O Flash Fire absorve o Fogo do adversário (a maior fraqueza da Froslass). Ele não é Mega: a Mega do time é a Froslass. Contra a Froslass adversária, Flash Cannon faz 85,9–101,7%."
+  },
+  {
+   "species": "Rillaboom",
+   "item": "Assault Vest",
+   "ability": "Grassy Surge",
+   "nature": "Adamant",
+   "sp": "22/32/4/0/1/7",
+   "moves": [
+    "Fake Out",
+    "Grassy Glide",
+    "Wood Hammer",
+    "High Horsepower"
+   ],
+   "funcao": "Segundo Fake Out, terreno que cura 1/16 por turno e reduz Earthquake, e prioridade com Grassy Glide.",
+   "golpes_explicacao": {
+    "Fake Out": "O mesmo controle do Incineroar. Com 112 de Velocidade, ganha o espelho contra o Rillaboom mais comum (111).",
+    "Grassy Glide": "Grama 55 com prioridade +1 no Grassy Terrain. Termina Basculegion (94,4–112,7%) e Primarina.",
+    "Wood Hammer": "Grama 120: dano forte em Água, Terra e Commander (Dondozo).",
+    "High Horsepower": "Terra 95 para Heatran (56,6–66,7% com a Shuca), Gholdengo e Regieleki."
+   },
+   "item_motivo": "Assault Vest (1,5x Def. Esp.): ele só usa golpes de ataque, e o meta é cheio de ataque especial (Regidrago, Heatran).",
+   "spread_motivo": "Adamant 22/32/4/0/1/7: **7 de Vel. = 112**, que passa o Rillaboom mais comum (111). No Grassy Terrain aguenta Dire Claw de Sneasler sem Intimidate (80,2–95,4%), Draco Meteor de Regidrago Life Orb (81,2–95,4%) e Heat Wave de Heatran (58,9–71,1%). O resto foi para Ataque.",
+   "dicas": "O terceiro lead: Froslass + Rillaboom contra Froslass + Sneasler, Primarina ou Basculegion. Wood Hammer derruba a Primarina no Grassy Terrain (144,4–171,1%). Deixe no banco se o adversário tiver Flamigo, Talonflame ou Mega Staraptor."
+  },
+  {
+   "species": "Flamigo",
+   "item": "Focus Sash",
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "sp": "3/32/0/0/0/31",
+   "moves": [
+    "Close Combat",
+    "Brave Bird",
+    "Wide Guard",
+    "Upper Hand"
+   ],
+   "funcao": "Tapa os buracos do time: Close Combat no Kingambit, Brave Bird em Sneasler e Rillaboom, e Wide Guard para proteger o Veil de golpes em área.",
+   "golpes_explicacao": {
+    "Close Combat": "Lutador 120. Com Scrappy acerta Fantasmas: mata Gholdengo (120,7–142,7%) e tem 50% de chance contra Heatran Shuca (90,9–107,1%). Também pega Incineroar, Kingambit e Regieleki.",
+    "Brave Bird": "Voador 120. Mata Rillaboom AV (103,5–123,6%) e Sneasler (180,9–214%). Tem recuo, então cuidado com pouco PV.",
+    "Wide Guard": "Prioridade +3. Bloqueia todo golpe em área no seu lado no turno: Dragon Energy, Heat Wave, Rock Slide, Blizzard, Electroweb, Hyper Voice, Make It Rain, Earthquake.",
+    "Upper Hand": "Prioridade +3, faz o alvo perder a vez, mas só funciona se ele usar golpe com prioridade (Fake Out, Grassy Glide, Sucker Punch, Aqua Jet). Como o Flamigo tem 155 de Velocidade, ele age antes do Fake Out de Rillaboom e Incineroar."
+   },
+   "item_motivo": "A Focus Sash garante que ele aguente um golpe com PV cheio. Ele é frágil (39 dos sets mais usados levam com um golpe), então a Sash vale mais que bulk. Alternativa: Life Orb, mas aí ele cai no primeiro golpe.",
+   "spread_motivo": "Jolly 3/32/0/0/0/31: **31 SP de Velocidade = 155**, que passa Rillaboom no máximo (150) e o Garchomp Adamant 32 Vel. mais comum (154). **32 de Ataque** cumpre duas metas: Brave Bird mata Rillaboom AV e Close Combat tem 50% de chance de matar Heatran Shuca. Os 3 SP restantes foram para PV. Neste time ele também resolve o Kingambit: Close Combat faz 73,4–87,9% mesmo com a Chople.",
+   "dicas": "Lead com a Froslass contra Sneasler, Kingambit e Gholdengo. **Não leve contra Mega Raichu Y** (Zap Cannon faz 181,3–215%) **nem contra Froslass adversária** (Blizzard faz 112,5–132,5%). O Upper Hand não funciona contra o Fake Out do Sneasler, que é mais rápido."
+  }
+ ],
+ "montagem": [
+  {
+   "pokemon": "Froslass",
+   "passos": "Natureza Timid, ensinar Aurora Veil e Blizzard. Equipar Froslassite (habilidade base Cursed Body; a Mega ganha Snow Warning sozinha).",
+   "custo": "cerca de 500 VP (natureza) + 250 VP por golpe trocado + 330 VP em SP"
+  },
+  {
+   "pokemon": "Regidrago",
+   "passos": "Natureza Modest, Dragon's Maw (única habilidade). Ensinar Dragon Energy, Draco Meteor, Earth Power e Dragon Pulse. Comprar Choice Specs.",
+   "custo": "cerca de 500 VP (natureza) + 250 VP por golpe trocado + 330 VP em SP + o item"
+  },
+  {
+   "pokemon": "Incineroar",
+   "passos": "Trocar para a oculta Intimidate, natureza Careful. Comprar Sitrus Berry.",
+   "custo": "cerca de 500 VP (habilidade) + 500 VP (natureza) + 400 VP (berry) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Heatran",
+   "passos": "Natureza Modest, Flash Fire. Comprar Shuca Berry.",
+   "custo": "cerca de 500 VP (natureza) + 400 VP (berry) + 330 VP em SP"
+  },
+  {
+   "pokemon": "Rillaboom",
+   "passos": "Trocar para a oculta Grassy Surge, natureza Adamant. Comprar Assault Vest.",
+   "custo": "cerca de 500 VP (habilidade) + 500 VP (natureza) + 330 VP em SP + o item"
+  },
+  {
+   "pokemon": "Flamigo",
+   "passos": "Habilidade Scrappy (normal, não precisa trocar), natureza Jolly, ensinar Wide Guard e Upper Hand. Comprar Focus Sash.",
+   "custo": "cerca de 500 VP (natureza) + 250 VP por golpe trocado + 330 VP em SP"
+  }
+ ],
+ "velocidade_referencias": [
+  "Regieleki",
+  "Raichu",
+  "Sneasler",
+  "Froslass",
+  "Garchomp",
+  "Whimsicott",
+  "Rillaboom",
+  "Regidrago",
+  "Heatran",
+  "Kingambit"
+ ],
+ "velocidade_texto": "Ordem do time: **Mega Froslass 179**, Flamigo 155, Rillaboom 112, Regidrago 101, Heatran 100 e Incineroar 80. A Froslass passa Rillaboom, Regidrago, Heatran, Kingambit, Gholdengo (até 149) e Garchomp Jolly (169); perde para Sneasler Jolly e Mega Salamence (189), Froslass Timid 32 (189), Mega Raichu Y (até 200), Mega Garchomp Z (até 223) e Regieleki. O controle de velocidade é Fake Out duplo + Upper Hand, não Tailwind: o plano é aguentar dentro do Veil, não correr. O Regidrago com 101 passa o Regidrago mais comum (100).",
+ "aberturas": [
+  {
+   "dupla": "**Froslass + Incineroar** (principal)",
+   "banco": "Regidrago + Heatran",
+   "turno1": "Mega Evolução. Aurora Veil + Fake Out no maior perigo (o atacante que mais machuca a Froslass).",
+   "turno2": "Parting Shot no Incineroar: o Regidrago entra com o Veil de pé e o adversário com −1. A Froslass usa Blizzard.",
+   "quando": "Contra times sem Sneasler e sem Kingambit: Rillaboom + Heatran, Incineroar + Regidrago, Garchomp, Raichu."
+  },
+  {
+   "dupla": "**Froslass + Flamigo**",
+   "banco": "Regidrago + Heatran (ou Rillaboom)",
+   "turno1": "Aurora Veil + Brave Bird no Sneasler, Close Combat no Kingambit ou Wide Guard contra golpe em área.",
+   "turno2": "O Flamigo termina o alvo; a Froslass usa Protect se Kingambit ou Heatran mirarem nela.",
+   "quando": "Contra Sneasler, Kingambit, Gholdengo ou atacantes em área (Heat Wave, Make It Rain, Rock Slide). Não contra Raichu Y nem Froslass."
+  },
+  {
+   "dupla": "**Froslass + Rillaboom**",
+   "banco": "Heatran + Regidrago",
+   "turno1": "Aurora Veil + Fake Out no Sneasler ou no atacante físico. High Horsepower no Sneasler, Wood Hammer na Primarina.",
+   "turno2": "Rillaboom segue com Grassy Glide/Wood Hammer; Froslass troca Shadow Ball com a Froslass adversária ou usa Blizzard.",
+   "quando": "Contra Froslass + Sneasler (espelho), Primarina, Basculegion ou chuva."
+  }
+ ],
+ "matriz_turno1": {
+  "abertura": "Froslass + Incineroar contra dupla com atacante de Aço/Fogo/Sombrio + parceiro (ex.: Heatran + Rillaboom, Incineroar + Regidrago)",
+  "planos": [
+   {
+    "nome": "Plano Véu",
+    "acao": "Aurora Veil + Fake Out no atacante que mais ameaça a Froslass"
+   },
+   {
+    "nome": "Plano Ataque",
+    "acao": "Blizzard + Fake Out"
+   }
+  ],
+  "respostas": [
+   "Ataca a Froslass com Aço, Fogo ou Sombrio",
+   "Fake Out no Incineroar e ataca com tudo",
+   "Protect, Tailwind ou Trick Room"
+  ],
+  "resultados": [
+   [
+    "A Froslass (179) é mais rápida: o Veil sobe antes e o dano cai pela metade (Magma Storm de Heatran: 70,9–84,5% com Veil e neve).",
+    "O Veil sobe mesmo assim, porque a Froslass é imune ao Fake Out. Você perde o Fake Out, mas o plano continua.",
+    "Você monta de graça: Veil por 5 turnos e o adversário gastou o turno."
+   ],
+   [
+    "Ela fica exposta: Kowtow Cleave faz 143,2–170,3% sem Veil e neve, e o Magma Storm 106,8–127%. Risco alto.",
+    "Troca de dano por dano, sem Veil para o turno 2.",
+    "O Blizzard pega quem não usou Protect, mas o Veil fica para depois."
+   ]
+  ],
+  "como_misturar": "Padrão: Plano Véu. Use o Plano Ataque só quando a dupla adversária não tiver golpe de Aço, Fogo ou Sombrio (por exemplo Rillaboom + Garchomp, Regidrago + Whimsicott). Contra Sneasler ou Kingambit, troque de abertura (Froslass + Flamigo) em vez de mudar o plano."
+ },
+ "respostas_nucleos": [
+  {
+   "nucleo": "Rillaboom",
+   "uso": "50,2%",
+   "vitoria": "51%",
+   "fonte": "Pikalytics 11/12",
+   "resposta": "Regidrago Dragon Energy 127,1–149,7%; Froslass Blizzard 88,4–105,5% (não erra na neve); Flamigo Brave Bird 103,5–123,6%."
+  },
+  {
+   "nucleo": "Regidrago",
+   "uso": "23,7%",
+   "vitoria": "54,6%",
+   "fonte": "Pikalytics 11/12",
+   "resposta": "Nosso Regidrago é mais rápido (101 x 100) e o Dragon Energy faz 215–252,8%. Froslass Blizzard 74,3–87,9%. O Draco Meteor dele faz 87,2–102,7% na Froslass com Veil e neve."
+  },
+  {
+   "nucleo": "Heatran + Rillaboom",
+   "uso": "25,8%",
+   "vitoria": "42,6%",
+   "fonte": "Oakalytics 07/12",
+   "resposta": "Regidrago Earth Power no Heatran 135,4–159,6% e Dragon Energy no Rillaboom; Heat Wave do Heatran deles faz só 12,1–14,3% no Regidrago com Veil e neve."
+  },
+  {
+   "nucleo": "Kingambit + Sneasler",
+   "uso": "11,6%",
+   "vitoria": "55,2%",
+   "fonte": "Oakalytics 07/12",
+   "resposta": "Abrir Froslass + Flamigo: Froslass é imune a Close Combat e Fake Out; Brave Bird mata o Sneasler (180,9–214%); Close Combat do Flamigo faz 73,4–87,9% no Kingambit; Earth Power do Regidrago 78,3–92,8%."
+  },
+  {
+   "nucleo": "Froslass + Kingambit (lead)",
+   "uso": "—",
+   "vitoria": "73,4% (139 jogos, amostra pequena)",
+   "fonte": "Pikalytics 11/12",
+   "resposta": "Heat Wave do Heatran acerta os dois super efetivo (Kingambit 73,4–87,9%, Froslass 75,7–89,3%); Close Combat do Flamigo 94,9–113% na Froslass; Kowtow faz só 31,3–37,2% no Regidrago com Veil e neve."
+  }
+ ],
+ "exemplos": [
+  {
+   "titulo": "Contra Sneasler + Kingambit (o núcleo que mais vence)",
+   "situacao": "O adversário abre Sneasler + Kingambit, com Rillaboom e Heatran atrás. Você abre Froslass + Flamigo e deixa Regidrago e Heatran no banco.",
+   "turnos": [
+    "Turno 1: a Froslass Mega Evolui. O Sneasler só pode dar Fake Out no Flamigo (a Froslass é Fantasma); a Sash segura. A Froslass (179) é mais rápida que o Kingambit e **levanta o Veil**. O Kowtow Cleave dele faz 62,8–75,7% nela com Veil e neve.",
+    "Turno 2: a Froslass usa **Protect** (o Sucker Punch faria mais 52–62,8%). O Flamigo usa **Close Combat no Kingambit** (73,4–87,9%) ou Brave Bird no Sneasler (180,9–214%), conforme quem for mais perigoso naquele momento.",
+    "Turno 3: a Froslass sai para o Regidrago. Dentro do Veil, o Close Combat do Sneasler faz só 44,8–52,8% nele. O Regidrago usa Dragon Energy: derruba o Sneasler (151–178,3%)."
+   ],
+   "licao": "Contra Sneasler, a Froslass é o escudo (imune a Fake Out e Close Combat). O perigo é o Kingambit: proteja a Froslass e deixe o Flamigo bater nele."
+  },
+  {
+   "titulo": "Contra Rillaboom + Heatran (o par mais usado)",
+   "situacao": "O adversário abre Rillaboom + Heatran, com Regidrago e Incineroar atrás. Você abre Froslass + Incineroar e deixa Regidrago e Heatran no banco.",
+   "turnos": [
+    "Turno 1: Fake Out do nosso Incineroar no Heatran (que ameaça a Froslass com Magma Storm). A Froslass levanta o Veil. O Rillaboom deles dá Fake Out no Incineroar ou Wood Hammer na Froslass (53,4–62,8% com Veil).",
+    "Turno 2: **Parting Shot** no Heatran: o Regidrago entra com o Veil de pé. A Froslass usa **Blizzard** (88,4–105,5% no Rillaboom).",
+    "Turno 3: o Regidrago usa **Earth Power no Heatran** (135,4–159,6%) ou Dragon Energy nos dois. O Earth Power do Heatran faz só 17,7–20,8% nele."
+   ],
+   "licao": "O Veil sobe no turno 1 e o Regidrago entra no turno 2 com o PV cheio, que é quando o Dragon Energy é mais forte."
+  },
+  {
+   "titulo": "Contra Froslass + Sneasler (o espelho)",
+   "situacao": "O adversário abre Froslass + Sneasler. A Froslass dele é mais rápida (189) e o Blizzard dela derruba o Flamigo, então você abre Froslass + Rillaboom.",
+   "turnos": [
+    "Turno 1: Fake Out do Rillaboom no Sneasler (a Froslass dele é imune). A nossa Froslass levanta o Veil, e a deles também. A Froslass deles usa Shadow Ball em nós: 45,9–54,7% com Veil.",
+    "Turno 2: High Horsepower do Rillaboom no Sneasler (110,8–131,2%). A nossa Froslass usa Shadow Ball na deles.",
+    "Turno 3: o Heatran entra (resiste a Gelo) e usa Flash Cannon na Froslass deles (85,9–101,7%)."
+   ],
+   "licao": "No espelho, use o Fake Out no Sneasler e o Heatran para a Froslass adversária. O Flamigo fica no banco."
+  }
+ ],
+ "previa": [
+  {
+   "adversario": "Padrão (Rillaboom, Heatran, Regidrago, Incineroar)",
+   "leve": "Froslass, Incineroar, Regidrago, Heatran",
+   "abertura": "Froslass + Incineroar"
+  },
+  {
+   "adversario": "Sneasler e/ou Kingambit",
+   "leve": "Froslass, Flamigo, Regidrago, Heatran",
+   "abertura": "Froslass + Flamigo"
+  },
+  {
+   "adversario": "Froslass + Sneasler",
+   "leve": "Froslass, Rillaboom, Heatran, Regidrago",
+   "abertura": "Froslass + Rillaboom"
+  },
+  {
+   "adversario": "Gholdengo ou muito golpe em área",
+   "leve": "Froslass, Flamigo, Regidrago, Heatran",
+   "abertura": "Froslass + Flamigo (Wide Guard)"
+  },
+  {
+   "adversario": "Mega Raichu Y",
+   "leve": "Froslass, Incineroar, Regidrago, Heatran",
+   "abertura": "Froslass + Incineroar (sem Flamigo)"
+  },
+  {
+   "adversario": "Primarina, Basculegion ou chuva",
+   "leve": "Froslass, Rillaboom, Regidrago, Incineroar",
+   "abertura": "Froslass + Rillaboom"
+  },
+  {
+   "adversario": "Trick Room (Farigiraf, Indeedee-F)",
+   "leve": "Froslass, Incineroar, Regidrago, Heatran",
+   "abertura": "Froslass + Incineroar (Fake Out no setter)"
+  }
+ ],
+ "matchups": [
+  {
+   "ameaca": "Kingambit",
+   "perigo": "O único do meta que o time não derruba com um golpe; Kowtow Cleave faz 62,8–75,7% na Froslass com Veil e Defiant pune o Intimidate.",
+   "como": "Abrir Froslass + Flamigo (nunca Incineroar). Close Combat do Flamigo 73,4–87,9%, Earth Power do Regidrago 78,3–92,8%, Heat Wave do Heatran 73,4–87,9%."
+  },
+  {
+   "ameaca": "Regidrago adversário",
+   "perigo": "O Draco Meteor dele faz 141,7–166,7% no nosso Regidrago mesmo com Veil, e 87,2–102,7% na Froslass com Veil.",
+   "como": "Nosso Regidrago (101) é mais rápido que o comum (100) e Dragon Energy faz 215–252,8%. Se o dele tiver mais Velocidade, use Blizzard da Froslass (74,3–87,9%) e um segundo golpe."
+  },
+  {
+   "ameaca": "Gholdengo",
+   "perigo": "Make It Rain faz 84,5–99,3% na Froslass mesmo com Veil e neve.",
+   "como": "A Froslass é mais rápida e o Shadow Ball faz 89–106,1%. Wide Guard do Flamigo bloqueia o Make It Rain. Earth Power do Heatran 75,6–89%."
+  },
+  {
+   "ameaca": "Heatran",
+   "perigo": "Magma Storm faz 70,9–84,5% na Froslass com Veil e neve (106,8–127% sem).",
+   "como": "Regidrago Earth Power 135,4–159,6%; Flamigo Close Combat 90,9–107,1%; Fake Out nele no turno 1."
+  },
+  {
+   "ameaca": "Mega Raichu Y",
+   "perigo": "Mais rápida que a Froslass; Zap Cannon derruba o Flamigo (181,3–215%).",
+   "como": "Não levar o Flamigo. Regidrago aguenta Zap Cannon com Veil (15,6–18,4%) e derruba com Dragon Energy (141,9–167,7%)."
+  },
+  {
+   "ameaca": "Sneasler",
+   "perigo": "Rápido e com Fake Out; com White Herb anula o Intimidate e ganha Unburden.",
+   "como": "A Froslass é imune a Fake Out e Close Combat (Rock Slide faz 27,7–33,1% com Veil). Brave Bird 180,9–214%, Dragon Energy 151–178,3%, High Horsepower 110,8–131,2%."
+  },
+  {
+   "ameaca": "Primarina",
+   "perigo": "Moonblast no Regidrago (44,4–52,8% com Veil) e Hyper Voice no Heatran.",
+   "como": "Rillaboom Wood Hammer 144,4–171,1% no Grassy Terrain; Throat Chop do Incineroar cala o Hyper Voice por 2 turnos."
+  },
+  {
+   "ameaca": "Froslass adversária",
+   "perigo": "Timid 32 Vel. (189) é mais rápida que a nossa; Blizzard derruba o Flamigo.",
+   "como": "Heatran Flash Cannon 85,9–101,7%; nossa Shadow Ball 75,7–89,3%; abrir com Rillaboom, não com Flamigo."
+  }
+ ],
+ "calculos": [
+  {
+   "titulo": "Dragon Energy do Regidrago no Rillaboom",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "sp": "13/0/0/32/20/1"
+    },
+    "defensor": {
+     "species": "Rillaboom",
+     "item": "Miracle Seed",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
+     "sp": "24/32/0/0/4/6"
+    },
+    "golpe": "Dragon Energy"
+   },
+   "comentario": "Com o PV cheio, o Regidrago derruba o Pokémon mais usado do formato com um golpe."
+  },
+  {
+   "titulo": "Earth Power do Regidrago no Heatran",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "sp": "13/0/0/32/20/1"
+    },
+    "defensor": {
+     "species": "Heatran",
+     "item": "Leftovers",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0"
+    },
+    "golpe": "Earth Power"
+   },
+   "comentario": "Responde o 2º mais usado com um golpe; por isso o Specs e não o Scarf."
+  },
+  {
+   "titulo": "Earth Power do Heatran no Regidrago com Veil",
+   "entrada": {
+    "atacante": {
+     "species": "Heatran",
+     "item": "Leftovers",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0"
+    },
+    "defensor": {
+     "species": "Regidrago",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "sp": "13/0/0/32/20/1"
+    },
+    "golpe": "Earth Power",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "Dentro do Veil o Regidrago vira tanque: o golpe que mais o ameaçaria entre os comuns tira menos de um quarto."
+  },
+  {
+   "titulo": "Dragon Energy do Regidrago Specs na Froslass com Veil",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0"
+    },
+    "defensor": {
+     "species": "Froslass-Mega",
+     "item": "Froslassite",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "sp": "3/0/0/17/23/23"
+    },
+    "golpe": "Dragon Energy",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "O spread da Froslass foi feito para aguentar este golpe com Veil e neve."
+  },
+  {
+   "titulo": "Kowtow Cleave do Kingambit na Froslass com Veil",
+   "entrada": {
+    "atacante": {
+     "species": "Kingambit",
+     "item": "Chople Berry",
+     "ability": "Defiant",
+     "nature": "Adamant",
+     "sp": "32/25/9/0/0/0"
+    },
+    "defensor": {
+     "species": "Froslass-Mega",
+     "item": "Froslassite",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "sp": "3/0/0/17/23/23"
+    },
+    "golpe": "Kowtow Cleave",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "O Kingambit é a maior ameaça à Froslass: mesmo com Veil, dois golpes a derrubam. Proteja-a."
+  },
+  {
+   "titulo": "Close Combat do Flamigo no Kingambit",
+   "entrada": {
+    "atacante": {
+     "species": "Flamigo",
+     "item": "Focus Sash",
+     "ability": "Scrappy",
+     "nature": "Jolly",
+     "sp": "3/32/0/0/0/31"
+    },
+    "defensor": {
+     "species": "Kingambit",
+     "item": "Chople Berry",
+     "ability": "Defiant",
+     "nature": "Adamant",
+     "sp": "32/25/9/0/0/0"
+    },
+    "golpe": "Close Combat"
+   },
+   "comentario": "Mesmo com a Chople Berry, o Flamigo tira a maior parte do PV do Kingambit."
+  },
+  {
+   "titulo": "Brave Bird do Flamigo no Sneasler",
+   "entrada": {
+    "atacante": {
+     "species": "Flamigo",
+     "item": "Focus Sash",
+     "ability": "Scrappy",
+     "nature": "Jolly",
+     "sp": "3/32/0/0/0/31"
+    },
+    "defensor": {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32"
+    },
+    "golpe": "Brave Bird"
+   },
+   "comentario": "OHKO garantido no Sneasler, o 3º mais usado."
+  },
+  {
+   "titulo": "Make It Rain do Gholdengo na Froslass com Veil",
+   "entrada": {
+    "atacante": {
+     "species": "Gholdengo",
+     "item": "Life Orb",
+     "ability": "Good as Gold",
+     "nature": "Modest",
+     "sp": "2/0/0/32/0/32"
+    },
+    "defensor": {
+     "species": "Froslass-Mega",
+     "item": "Froslassite",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "sp": "3/0/0/17/23/23"
+    },
+    "golpe": "Make It Rain",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "Ela sobrevive por pouco; o Wide Guard do Flamigo bloqueia este golpe."
+  },
+  {
+   "titulo": "Dragon Energy no Regidrago adversário",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "sp": "13/0/0/32/20/1"
+    },
+    "defensor": {
+     "species": "Regidrago",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0"
+    },
+    "golpe": "Dragon Energy",
+    "campo": {
+     "weather": "neve"
+    }
+   },
+   "comentario": "No espelho, quem bate primeiro vence: os 101 de Velocidade importam."
+  },
+  {
+   "titulo": "Rock Slide do Sneasler na Froslass com Veil",
+   "entrada": {
+    "atacante": {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32"
+    },
+    "defensor": {
+     "species": "Froslass-Mega",
+     "item": "Froslassite",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "sp": "3/0/0/17/23/23"
+    },
+    "golpe": "Rock Slide",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "O melhor golpe do Sneasler contra a Froslass mal arranha: por isso ela é o escudo contra ele."
+  }
+ ],
+ "fraquezas_estrategicas": [
+  "**Aço e Fogo antes do Veil:** Kingambit, Heatran e Gholdengo são as ameaças reais à Froslass. Se ela cair antes de levantar o Veil, o Regidrago perde a proteção.",
+  "**Infiltrator** (ex.: Mega Chandelure, Whimsicott com Infiltrator) ignora a Aurora Veil.",
+  "**Regidrago espelho mais rápido** (Timid ou com Scarf) derruba o nosso com Draco Meteor mesmo com Veil.",
+  "**Encore e Protect** contra o Regidrago de Specs: ele fica preso num golpe inútil e precisa trocar.",
+  "**Gastar os turnos de Veil** com Protect e trocas: o Veil dura 5 turnos e a Froslass precisa sair e voltar para renovar."
+ ],
+ "vantagens": [
+  "Veil garantido no turno 1: a Froslass é imune a Fake Out.",
+  "Regidrago Specs derruba Rillaboom, Heatran, Sneasler e Raichu com um golpe e aguenta quase tudo dentro do Veil.",
+  "Blizzard sem errar na neve (respeita a regra do Tony sobre golpes imprecisos).",
+  "Três aberturas para três tipos de time, todas com a Froslass na frente.",
+  "Fake Out duplo (Incineroar e Rillaboom) + Upper Hand e Wide Guard do Flamigo."
+ ],
+ "plano": {
+  "inicio": "Mega Froslass + Veil no turno 1 com o parceiro certo pela prévia (Incineroar, Flamigo ou Rillaboom).",
+  "meio": "Regidrago entra com o Veil de pé (Parting Shot ou troca) e usa Dragon Energy com PV cheio. A Froslass ajuda com Blizzard e Protect, e sai para renovar a neve e o Veil.",
+  "fim": "Heatran e Rillaboom limpam: Earth Power e Flash Cannon contra o que resistir ao Dragão; Grassy Glide de prioridade para terminar."
+ },
+ "erros_comuns": [
+  "Abrir com Incineroar contra Sneasler (White Herb + Unburden) ou Kingambit (Defiant).",
+  "Levar o Flamigo contra Mega Raichu Y ou Froslass adversária.",
+  "Atacar com a Froslass no turno 1 contra Kingambit ou Heatran em vez de levantar o Veil.",
+  "Deixar o Regidrago preso no Specs depois de Encore ou de um Protect previsível: troque.",
+  "Usar Draco Meteor cedo: o −2 de Atq. Esp. tira a força do Regidrago para o resto do jogo; prefira Dragon Energy com PV cheio."
+ ],
+ "ajustes": [
+  "Darkest Lariat no lugar de Throat Chop no Incineroar se a Primarina sair do meta (Lariat faz um pouco mais: 77,2–92,4% contra 73,1–86,3% no Basculegion).",
+  "Froslass com 32 de Vel. (189) para empatar com a Froslass adversária, perdendo o bulk que aguenta Make It Rain e Dragon Energy.",
+  "Icy Wind no lugar de Shadow Ball se o meta ficar mais rápido (mais Raichu Y e Garchomp Z).",
+  "Ninetales-Alola (Light Clay) só se o Regidrago espelho virar o maior problema: é imune a Dragão, mas toma Fake Out e morre para Flash Cannon de Heatran mesmo com Veil (112,8–133,3%)."
+ ],
+ "historico": [
+  "**2026-12-14:** criação do time para o Global Challenge III (Bo1, team sheet fechado, confirmado por Victory Road). Meta de referência: Pikalytics M-D de 11/12/2026 e Oakalytics de 07/12/2026. Zoroark-H testado e trocado pelo Flamigo; Choice Scarf e Ninetales-Alola testados e descartados.",
+  "**Decisão final (23 a 24/12, antes de se inscrever):** git pull e Pikalytics da semana; `node calc/calc.js meta` nos 6; se Regidrago com Scarf ou Timid ficar comum, reavaliar a Velocidade do nosso Regidrago; se Gholdengo ou Kingambit subirem, Flamigo vira o parceiro padrão da Froslass."
+ ]
+}
