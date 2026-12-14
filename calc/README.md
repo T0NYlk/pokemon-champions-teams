@@ -92,6 +92,14 @@ Usa `meta/meta-sets.json` (set mais comum de cada Pokémon do meta, gerado todo 
 
 **Bulk primeiro:** monte o spread começando pelas metas de sobrevivência sugeridas; Velocidade só com alvo concreto; o resto em ataque.
 
+## `nucleos`: o seu time contra os núcleos e leads do meta
+
+```json
+{"time": [ {set com "golpes": [..]}, ... ], "campo": {}}
+```
+
+Lê `meta/nucleos.json`. Para cada membro de cada núcleo/lead: quem do seu time mais o derruba (resposta) e quem ele derruba do seu time. Também lista quem fica **sem OHKO garantido**. Só compara dano.
+
 ## Regras para não errar
 
 1. Use **somente** `node calc/calc.js`. Não instale `@smogon/calc` do npm nem use outra calculadora: a versão do npm não tem a M-D nem todas as mudanças do Champions.

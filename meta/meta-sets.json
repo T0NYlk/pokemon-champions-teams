@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07",
+ "gerado": "2026-12-14",
  "formato": "gen9championsvgc2026regmc",
  "mes": "2026-11",
  "aviso": "⚠️ A Reg M-D ainda não tem um mês completo de estatísticas. Os números abaixo são da regulação anterior (gen9championsvgc2026regmc) e servem só como ponto de partida. Para o meta desta semana, consulte Pikalytics (pikalytics.com) na hora de montar o time.",
@@ -1131,6 +1131,20 @@
     "Superpower"
    ],
    "fonte": "smogon gen9championsvgc2026regmc 2026-11"
+  },
+  {
+   "species": "Zangoose",
+   "uso": null,
+   "nature": "Jolly",
+   "sp": "2/32/0/0/0/32",
+   "item": "Toxic Orb",
+   "ability": "Toxic Boost",
+   "golpes_de_ataque": [
+    "Facade",
+    "Close Combat",
+    "Night Slash"
+   ],
+   "fonte": "assumido (lead Farigiraf + Zangoose no Pikalytics 11/12)"
   },
   {
    "species": "Heatran",

@@ -591,6 +591,18 @@ def gerar(time, saida):
                          [[m.get("ameaca", ""), m.get("perigo", ""), m.get("como", "")] for m in time["matchups"]],
                          [32 * mm, (W - 32 * mm) / 2, (W - 32 * mm) / 2])]
 
+    # ---------- respostas aos núcleos do meta
+    if time.get("respostas_nucleos"):
+        story += [P("Contra os núcleos do meta", "h1"),
+                  P("Uso não é vitória: os números vêm das fontes citadas e a resposta usa a calculadora do projeto.", "pequeno"),
+                  tabela(["Núcleo ou lead", "Uso / vitória", "Como o seu time responde"],
+                         [[f"**{r.get('nucleo', '')}**",
+                           " · ".join(x for x in (f"uso {r['uso']}%" if r.get("uso") else "",
+                                                  f"vitória {r['vitoria']}%" if r.get("vitoria") else "",
+                                                  r.get("fonte", "")) if x),
+                           r.get("resposta", "")] for r in time["respostas_nucleos"]],
+                         [38 * mm, 34 * mm, W - 72 * mm])]
+
     # ---------- cálculos
     if calcs:
         story += [PageBreak(), P("10. Cálculos de dano (calculadora, modo Champions)", "h1"),

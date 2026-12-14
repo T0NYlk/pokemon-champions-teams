@@ -1,6 +1,7 @@
 {
  "descricao": "Sets ASSUMIDOS para Pokémon relevantes que ainda não têm estatística mensal do Smogon (novos da regulação). Só entram em meta-sets.json se o Pokémon não estiver nos dados reais. Revisar na revisão mensal (CLAUDE.md).",
  "sets": [
+  {"species": "Zangoose", "uso": null, "nature": "Jolly", "sp": "2/32/0/0/0/32", "item": "Toxic Orb", "ability": "Toxic Boost", "golpes_de_ataque": ["Facade", "Close Combat", "Night Slash"], "fonte": "assumido (lead Farigiraf + Zangoose no Pikalytics 11/12)"},
   {"species": "Heatran", "uso": null, "nature": "Modest", "sp": "32/0/0/32/2/0", "item": "Leftovers", "ability": "Flash Fire", "golpes_de_ataque": ["Heat Wave", "Earth Power", "Flash Cannon", "Magma Storm"], "fonte": "assumido (Pikalytics M-D dez/2026: 2º mais usado)"},
   {"species": "Regidrago", "uso": null, "nature": "Modest", "sp": "32/0/0/32/2/0", "item": "Choice Specs", "ability": "Dragon's Maw", "golpes_de_ataque": ["Dragon Energy", "Draco Meteor", "Earth Power"], "fonte": "assumido (Pikalytics M-D dez/2026: top 5)"},
   {"species": "Regieleki", "uso": null, "nature": "Timid", "sp": "2/0/0/32/0/32", "item": "Life Orb", "ability": "Transistor", "golpes_de_ataque": ["Thunderbolt", "Electroweb", "Volt Switch"], "fonte": "assumido (Pikalytics M-D dez/2026: top 10)"},

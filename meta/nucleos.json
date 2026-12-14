@@ -1,0 +1,29 @@
+{
+ "atualizado": "2026-12-13",
+ "aviso": "Fontes medem coisas diferentes (uso, vitória e base de partidas). Nunca trate uma como fato fechado; confira as duas e o tamanho da amostra.",
+ "fontes": {
+  "oakalytics": {"url": "https://www.oakalytics.com/guides/pokemon-champions-regulation-m-d-december-2026", "data": "2026-12-07", "nota": "guia do Reg M-D; a metodologia da vitória média não é informada"},
+  "pikalytics": {"url": "https://www.pikalytics.com/tier-list", "data": "2026-12-11", "nota": "23.774 partidas ranqueadas do Showdown, 02 a 09/12"}
+ },
+ "nucleos": [
+  {"nome": "Heatran + Rillaboom", "membros": ["Heatran", "Rillaboom"], "uso": 25.8, "vitoria": 42.6, "fonte": "oakalytics", "papel": "mais usado; precisa de resposta"},
+  {"nome": "Rillaboom + Sneasler", "membros": ["Rillaboom", "Sneasler"], "uso": 23.5, "vitoria": 47.6, "fonte": "oakalytics"},
+  {"nome": "Incineroar + Rillaboom", "membros": ["Incineroar", "Rillaboom"], "uso": 17.5, "vitoria": 48.7, "fonte": "oakalytics"},
+  {"nome": "Primarina + Rillaboom", "membros": ["Primarina", "Rillaboom"], "uso": 14.6, "vitoria": 44.3, "fonte": "oakalytics"},
+  {"nome": "Raichu + Rillaboom", "membros": ["Raichu-Mega-Y", "Rillaboom"], "uso": 13.3, "vitoria": 43.7, "fonte": "oakalytics"},
+  {"nome": "Basculegion + Rillaboom", "membros": ["Basculegion", "Rillaboom"], "uso": 12.2, "vitoria": 50.1, "fonte": "oakalytics", "papel": "vitória acima de 50%: base possível"},
+  {"nome": "Kingambit + Sneasler", "membros": ["Kingambit", "Sneasler"], "uso": 11.6, "vitoria": 55.2, "fonte": "oakalytics", "papel": "melhor vitória: base possível ou ameaça"},
+  {"nome": "Regidrago + Whimsicott", "membros": ["Regidrago", "Whimsicott"], "uso": 10.1, "vitoria": 44.3, "fonte": "oakalytics"},
+  {"nome": "Kingambit + Rillaboom", "membros": ["Kingambit", "Rillaboom"], "uso": 9.9, "vitoria": 51.8, "fonte": "oakalytics", "papel": "base possível"},
+  {"nome": "Garchomp + Rillaboom", "membros": ["Garchomp", "Rillaboom"], "uso": 9.4, "vitoria": 43.7, "fonte": "oakalytics"}
+ ],
+ "leads": [
+  {"nome": "Froslass + Kingambit", "membros": ["Froslass-Mega", "Kingambit"], "vitoria": 73.4, "partidas": 139, "fonte": "pikalytics", "papel": "amostra pequena; estrutura Aurora Veil + Kingambit"},
+  {"nome": "Farigiraf + Zangoose", "membros": ["Farigiraf", "Zangoose"], "vitoria": 71.6, "partidas": 116, "fonte": "pikalytics", "papel": "amostra pequena"},
+  {"nome": "Incineroar + Regidrago", "membros": ["Incineroar", "Regidrago"], "vitoria": 68.2, "partidas": 148, "fonte": "pikalytics"},
+  {"nome": "Primarina + Raichu", "membros": ["Primarina", "Raichu-Mega-Y"], "vitoria": 63.2, "partidas": 190, "fonte": "pikalytics"},
+  {"nome": "Raichu + Regidrago", "membros": ["Raichu-Mega-Y", "Regidrago"], "vitoria": 62.6, "partidas": 454, "fonte": "pikalytics"},
+  {"nome": "Froslass + Sneasler", "membros": ["Froslass-Mega", "Sneasler"], "vitoria": 60.7, "partidas": 639, "fonte": "pikalytics", "papel": "lead com amostra grande"}
+ ],
+ "prioridade_de_resposta": ["Rillaboom", "Regidrago", "Heatran + Rillaboom", "Kingambit + Sneasler", "Froslass + Kingambit"]
+}

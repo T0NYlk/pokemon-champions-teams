@@ -114,5 +114,16 @@ const todosAlvos = Object.values(ma.grupos).flat().map(x => x.alvo).join(' ');
 ok(/Regieleki/.test(todosAlvos) && /Heatran/.test(todosAlvos), 'meta inclui os Pokémon novos da regulação (sets assumidos)');
 ok(ma.grupos['imune ou sem dano'].length > 0, 'meta ataque separa imunes (Voador/Levitate)', ma.grupos['imune ou sem dano'].length);
 
+// 10. Núcleos do meta contra o seu time
+const {cmdNucleos} = require('./calc.js');
+const nu = cmdNucleos({time: [
+  {species: 'Heatran', nature: 'Modest', sp: '32/0/0/32/2/0', ability: 'Flash Fire', golpes: ['Earth Power', 'Heat Wave']},
+  {species: 'Garchomp', nature: 'Jolly', sp: '2/32/0/0/0/32', golpes: ['Earthquake', 'Dragon Claw']},
+]});
+ok(nu.grupos.length >= 10 && !nu.erros, 'núcleos: avalia núcleos e leads sem erro', nu.erros);
+const hr = nu.grupos.find(g => g.nome === 'Heatran + Rillaboom');
+ok(!!hr && hr.membros.every(m => m.resposta && m.resposta.length), 'núcleos: há respostas para Heatran + Rillaboom', hr && hr.membros.map(m => m.ameaca));
+ok(Array.isArray(nu.sem_ohko_garantido), 'núcleos: lista quem fica sem OHKO garantido', nu.sem_ohko_garantido);
+
 console.log(falhas ?`\n${falhas} teste(s) falharam` : '\nTodos os testes passaram');
 process.exit(falhas ? 1 : 0);

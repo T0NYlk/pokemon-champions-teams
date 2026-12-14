@@ -12,6 +12,10 @@ O usuário pede times de estilos diferentes. Identifique o estilo (ou pergunte s
 | **Melhorar o meu time** | Ajustar um time dado pelo usuário | Diagnóstico primeiro (fraquezas, velocidade, função de cada um), mudanças mínimas, e explicar o que cada troca resolve. | tudo |
 | **Para iniciantes / fácil de jogar** | Jogável sem decisões difíceis | Planos simples (Tailwind + atacantes, Trick Room direto), poucos Pokémon dependentes de leitura do adversário. | `docs/fundamentos-doubles.md` |
 
+## Meta + anti-meta (pedido frequente)
+
+"Um time focado no que está bom e no que é bom contra o meta": use as duas lentes de `INSTRUCOES-DO-PROJETO.md` (seção Meta e anti-meta). Entregue dois blocos: **o que aproveita do meta** (Pokémon e núcleos com uso e vitória) e **o que pune o meta** (respostas com números para Rillaboom, Regidrago, Heatran + Rillaboom, Kingambit + Sneasler e Froslass + Kingambit).
+
 ## Perguntas que valem a pena fazer antes (só quando faltar algo)
 
 - Tem algum Pokémon que você quer ou não quer no time?

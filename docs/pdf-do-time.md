@@ -44,6 +44,7 @@ O PDF é para alguém ler e entender o time **sem ter visto a conversa**. Então
 | `velocidade_texto` | não | Comentário sobre a ordem de velocidade |
 | `aberturas` | sim | `[{dupla, banco, turno1, turno2, quando}]`, mínimo 3 |
 | `matriz_turno1` | sim | `{abertura, planos: [{nome, acao}], respostas: [...], resultados: [[texto por resposta] por plano], como_misturar}`: o que acontece em cada cruzamento plano x resposta do adversário e quando alternar |
+| `respostas_nucleos` | sim | `[{nucleo, uso, vitoria, fonte, resposta}]`: como o time responde a cada núcleo/lead de `meta/nucleos.json` (ao menos as `prioridade_de_resposta`); `resposta` cita quem, qual golpe e o número de `node calc/calc.js nucleos` |
 | `exemplos` | sim | `[{titulo, situacao, turnos: [...], licao}]`, mínimo 2 |
 | `previa` | sim | `[{adversario, leve, abertura}]` |
 | `matchups` | sim | `[{ameaca, perigo, como}]`, as ~6–8 maiores ameaças |

@@ -49,6 +49,15 @@ Se um arquivo não estiver no conhecimento do Projeto, leia a versão mais nova 
 
 5. **Jogadas mistas.** Em Doubles os dois lados escolhem ao mesmo tempo: não existe "a jogada certa" sempre. Para a abertura principal, apresente uma **matriz de decisão do turno 1** (2 planos x 2 ou 3 respostas do adversário, com o que acontece em cada cruzamento) e diga quando alternar entre os planos. No PDF, isso é o campo `matriz_turno1`.
 
+## Meta e anti-meta (obrigatório em todo time novo)
+
+Todo time é avaliado por duas lentes: **o que está bom** e **o que vence o que está bom**.
+1. Leia `meta/meta-atual.md` e `meta/nucleos.json` e, se tiver busca na web, confira Pikalytics (tier list) e Oakalytics do dia. Cite fonte e data.
+2. **Uso não é vitória.** Compare uso com taxa de vitória. Não copie o núcleo mais usado só por ser usado; prefira bases com vitória alta (mesmo com uso menor) quando fizer sentido. Fontes medem coisas diferentes: quando divergirem, diga, e não trate nenhuma como fato fechado. Aponte amostra pequena (menos de ~300 partidas).
+3. Rode `node calc/calc.js nucleos` com os 6 sets do time (campo `golpes`). Use o resultado para achar buracos (quem fica sem resposta, quem derruba o seu time). Ele só compara dano: some ordem de ação, Fake Out, Protect, clima e Follow Me na análise.
+4. Explique respostas concretas para as `prioridade_de_resposta` (hoje: Rillaboom, Regidrago, Heatran + Rillaboom, Kingambit + Sneasler, Froslass + Kingambit): quem leva, qual golpe e com quais números.
+5. Na proposta, explique: lead, controle de velocidade, qual é a Mega e por quê, e o que o adversário faria para vencer o time.
+
 ## Sobre o usuário
 
 Joga o ranked Doubles do Champions (sem team sheet aberto). Gosta de surpresa e de mecânicas novas, mas quer times jogáveis. Acha Tailwind comum demais (use quando for o melhor, explicando o porquê). Não gosta de Mega Abomasnow nem de golpes imprecisos como Hurricane. Gosta de H-Zoroark. Quer explicações completas como as do CybertronVGC antes da gameplay.

@@ -44,5 +44,6 @@ Checklist que todo time precisa passar antes de ser entregue.
 - [ ] Spreads saíram do otimizador (`node calc/calc.js spread`) com metas reais; somam até 66 SP, no máximo 32 por atributo.
 - [ ] Velocidades calculadas e comparadas com o meta real.
 - [ ] Existe resposta para Trick Room, Tailwind, Commander e Fadas.
+- [ ] `node calc/calc.js nucleos` rodado; há resposta explícita para Rillaboom, Regidrago e os núcleos de `meta/nucleos.json` → `prioridade_de_resposta`.
 - [ ] Nenhum tipo acerta 3 ou mais com dano dobrado sem resistência no time.
 - [ ] Usou as mudanças do Champions (`data/champions-changes.md`) e não os valores de SV.

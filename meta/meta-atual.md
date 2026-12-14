@@ -1,6 +1,6 @@
 # Meta atual — análise (Reg M-D)
 
-> Escrito pelo Claude. Última revisão: **2026-12-05** (Reg M-D começou em 02/12/2026, ainda com poucos dados).
+> Escrito pelo Claude. Última revisão: **2026-12-13** (Reg M-D começou em 02/12/2026, ainda com poucos dados).
 > Revisado todo mês pela tarefa automática e quando sai patch ou regulação nova.
 > Números de uso completos e automáticos: `meta/uso-showdown.md`. Para o meta da semana, consulte o Pikalytics na hora.
 
@@ -47,6 +47,35 @@ Ordem de uso (do mais usado ao menos), com taxa de vitória:
 **Mais levados quando estão no time:** Pelipper 84%, Archaludon 79%, Whimsicott 77%, Regidrago 77%, Dondozo 76%, Tatsugiri 76%.
 
 **Time campeão mais recente:** Sneasler, Rillaboom, Mega Salamence, Heatran, Mega Raichu Y, Primarina (12-0, torneio "Covert Cloak Champions #1").
+
+## Atualização de 07 a 11/12/2026: uso não é vitória
+
+Duas fontes, com métricas diferentes. **Nunca** trate uma como fato fechado. Dados em formato legível pela calculadora: `meta/nucleos.json`.
+
+**Oakalytics (guia de 07/12; metodologia da vitória não informada)** — vitória média: Rillaboom 45,9%, Heatran 42%, Sneasler 48,8%, Whimsicott 45,1%, Regidrago 42%, Regieleki 38,7%, Primarina 44,9%, Garchomp 45,6%, Froslass 44,3%, Raichu 40,4%.
+
+| Núcleo (Oakalytics) | Uso | Vitória média |
+|---|---|---|
+| Heatran + Rillaboom | 25,8% | 42,6% |
+| Rillaboom + Sneasler | 23,5% | 47,6% |
+| Incineroar + Rillaboom | 17,5% | 48,7% |
+| Primarina + Rillaboom | 14,6% | 44,3% |
+| Raichu + Rillaboom | 13,3% | 43,7% |
+| Basculegion + Rillaboom | 12,2% | 50,1% |
+| Kingambit + Sneasler | 11,6% | **55,2%** |
+| Regidrago + Whimsicott | 10,1% | 44,3% |
+| Kingambit + Rillaboom | 9,9% | 51,8% |
+| Garchomp + Rillaboom | 9,4% | 43,7% |
+
+**Pikalytics (tier list de 11/12; 23.774 partidas ranqueadas do Showdown, 02 a 09/12)** — Tier S: Rillaboom (50,2% de uso, 51% de vitória), Heatran (33%, 50,4%), Sneasler (33,2%, 51,1%), Regidrago (23,7%, 54,6%, o S que mais vence). Kingambit 12,1% / 53,1%. Leads: Froslass + Kingambit 73,4% (139 jogos, amostra pequena), Farigiraf + Zangoose 71,6% (116), Incineroar + Regidrago 68,2% (148), Primarina + Raichu 63,2% (190), Raichu + Regidrago 62,6% (454), Froslass + Sneasler 60,7% (639).
+
+**Onde as fontes divergem:** a Oakalytics vê Heatran + Rillaboom vencendo pouco (42,6%); na Pikalytics os dois ficam perto de 50-51% isoladamente.
+
+**Leitura prática para montar time:**
+- Ter resposta clara para **Rillaboom** (está em quase todo time) e para **Regidrago** (S que mais vence).
+- Heatran + Rillaboom: responder, sem assumir que é fraco.
+- **Kingambit + Sneasler** é base possível ou ameaça. Kingambit + Rillaboom e Basculegion + Rillaboom também vencem acima de 50%.
+- **Mega Froslass (Aurora Veil) + Kingambit** é uma estrutura de lead a considerar.
 
 ## Visão da IA do Wisp Coach (consultado em 07/12/2026)
 

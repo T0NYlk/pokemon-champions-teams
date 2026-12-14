@@ -354,6 +354,70 @@ function cmdMeta(input) {
   };
 }
 
+// ---------------------------------------------------------------- núcleos do meta contra o seu time
+function cmdNucleos(input) {
+  const file = path.join(__dirname, '..', 'meta', 'nucleos.json');
+  if (!fs.existsSync(file)) throw new Error('meta/nucleos.json não encontrado');
+  const dados = JSON.parse(fs.readFileSync(file, 'utf8'));
+  const {sets} = metaSets(999);
+  const byName = Object.fromEntries(sets.map(s => [toId(s.species), s]));
+  const time = input.time || [];
+  if (!time.length) throw new Error('falta "time": lista de sets com "golpes" (ou "moves")');
+  time.forEach(p => makePokemon(p, 'time'));
+  const golpesDe = p => p.golpes || p.moves || [];
+  const grupos = [...(dados.nucleos || []).map(g => ({...g, tipo: 'núcleo'})), ...(dados.leads || []).map(g => ({...g, tipo: 'lead'}))];
+  const erros = [];
+  const cache = {};
+  function avaliar(nome) {
+    if (cache[nome]) return cache[nome];
+    const meta = byName[toId(nome)];
+    if (!meta) return (cache[nome] = {ameaca: nome, erro: 'sem set em meta/meta-sets.json'});
+    const inimigo = metaSetToPokemon(meta);
+    const ataques = [];
+    for (const p of time) {
+      for (const g of golpesDe(p)) {
+        try {
+          const r = describe(calc(p, inimigo, g, input.campo));
+          if (r.porcentagem[1] > 0) ataques.push({quem: p.species, golpe: g, porcentagem: r.porcentagem, faixa: faixa(...r.porcentagem)});
+        } catch (e) { erros.push(`${p.species}/${g}: ${e.message}`); }
+      }
+    }
+    ataques.sort((a, b) => b.porcentagem[0] - a.porcentagem[0]);
+    const perigo = [];
+    for (const p of time) {
+      let pior = null;
+      for (const g of (meta.golpes_de_ataque || [])) {
+        try {
+          const r = describe(calc(inimigo, p, g, input.campo));
+          if (!pior || r.porcentagem[1] > pior.porcentagem[1]) pior = {golpe: g, porcentagem: r.porcentagem};
+        } catch (e) { erros.push(`${nome}/${g}: ${e.message}`); }
+      }
+      if (pior && pior.porcentagem[1] >= 100) {
+        perigo.push({seu: p.species, golpe: pior.golpe, porcentagem: pior.porcentagem, faixa: faixa(...pior.porcentagem)});
+      }
+    }
+    const melhores = ataques.filter(a => a.porcentagem[1] >= 50).slice(0, 4);
+    return (cache[nome] = {
+      ameaca: `${meta.species} (${meta.nature} ${meta.sp}${inimigo.item ? ' @ ' + inimigo.item : ''})`,
+      fonte_do_set: meta.fonte,
+      resposta: melhores.length ? melhores : ataques.slice(0, 2),
+      tem_ohko_garantido: ataques.some(a => a.porcentagem[0] >= 100),
+      derruba_do_seu_time: perigo,
+    });
+  }
+  const saida = grupos.map(g => ({
+    tipo: g.tipo, nome: g.nome, uso: g.uso, vitoria: g.vitoria, partidas: g.partidas, fonte: g.fonte,
+    membros: g.membros.map(avaliar),
+  }));
+  const semResposta = [...new Set(saida.flatMap(g => g.membros).filter(m => !m.erro && !m.tem_ohko_garantido).map(m => m.ameaca.split(' (')[0]))];
+  return {
+    fontes: dados.fontes, aviso: dados.aviso, prioridade_de_resposta: dados.prioridade_de_resposta,
+    sem_ohko_garantido: semResposta,
+    nota: 'Só compara dano (sem ordem de ação, velocidade, Fake Out, Protect ou Follow Me). Use para achar buracos.',
+    grupos: saida, erros: erros.length ? erros : undefined,
+  };
+}
+
 // ---------------------------------------------------------------- velocidade
 function cmdVelocidade(input) {
   const list = Array.isArray(input) ? input : (input.pokemon ? [].concat(input.pokemon) : [input]);
@@ -543,9 +607,10 @@ function main() {
     else if (cmd === 'spread') out = cmdSpread(readInput(arg));
     else if (cmd === 'stats') out = statsOf(readInput(arg));
     else if (cmd === 'meta') out = cmdMeta(readInput(arg));
+    else if (cmd === 'nucleos') out = cmdNucleos(readInput(arg));
     else if (cmd === 'velocidade') out = cmdVelocidade(arg && !arg.trim().startsWith('{') && !arg.trim().startsWith('[') && !fs.existsSync(arg) ? arg.split(',').map(s => s.trim()) : readInput(arg));
     else {
-      console.log('Uso: node calc/calc.js <dano|spread|stats|velocidade|meta> <arquivo.json | json>. Veja calc/README.md');
+      console.log('Uso: node calc/calc.js <dano|spread|stats|velocidade|meta|nucleos> <arquivo.json | json>. Veja calc/README.md');
       process.exit(1);
     }
     console.log(JSON.stringify(out, null, 2));
@@ -556,4 +621,4 @@ function main() {
 }
 
 if (require.main === module) main();
-module.exports = {cmdDano, cmdSpread, cmdVelocidade, cmdMeta, statsOf, calc, describe, damageRange};
+module.exports = {cmdDano, cmdSpread, cmdVelocidade, cmdMeta, cmdNucleos, statsOf, calc, describe, damageRange};
