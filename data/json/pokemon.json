@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-05 21:56 UTC",
+ "generated": "2026-12-15 06:02 UTC",
  "regulation": "M-D",
- "showdown_commit": "7aa073fb2e466ad984fa24619312f87e42543a46",
+ "showdown_commit": "a458f9d8c3b5782eb1053bd1a6b317f3163ea5a1",
  "pokemon": [
   {
    "id": "venusaur",
@@ -37729,7 +37729,7 @@
       {
        "name": "Special Order",
        "description": "On switch-in, this Pokemon's Sp. Atk is raised by 1 stage.",
-       "changed_in_champions": false,
+       "changed_in_champions": true,
        "slot": "0"
       }
      ],
@@ -37792,7 +37792,7 @@
       {
        "name": "Special Order",
        "description": "On switch-in, this Pokemon's Sp. Atk is raised by 1 stage.",
-       "changed_in_champions": false,
+       "changed_in_champions": true,
        "slot": "0"
       }
      ],
@@ -37855,7 +37855,7 @@
       {
        "name": "Special Order",
        "description": "On switch-in, this Pokemon's Sp. Atk is raised by 1 stage.",
-       "changed_in_champions": false,
+       "changed_in_champions": true,
        "slot": "0"
       }
      ],

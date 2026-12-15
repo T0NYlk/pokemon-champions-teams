@@ -1,6 +1,6 @@
 # Habilidades (texto do Champions quando difere)
 
-> Gerado automaticamente em 2026-12-05 21:56 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-15 06:02 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 | Habilidade | Efeito | Alterada no Champions? | Quem tem |
 |---|---|---|---|
@@ -181,7 +181,7 @@
 | Solar Power | If Sun is active, this Pokemon's Sp. Atk is 1.5x; loses 1/8 max HP per turn. |  | Charizard, Heliolisk, Houndoom-Mega |
 | Solid Rock | This Pokemon receives 3/4 damage from supereffective attacks. |  | Camerupt, Rhyperior |
 | Soundproof | This Pokemon is immune to sound-based moves, unless it used the move. |  | Abomasnow, Bastiodon, Kommo-o, Mr. Mime |
-| Special Order | On switch-in, this Pokemon's Sp. Atk is raised by 1 stage. |  | Tatsugiri-Curly-Mega, Tatsugiri-Droopy-Mega, Tatsugiri-Stretchy-Mega |
+| Special Order | On switch-in, this Pokemon's Sp. Atk is raised by 1 stage. | ⚠️ sim | Tatsugiri-Curly-Mega, Tatsugiri-Droopy-Mega, Tatsugiri-Stretchy-Mega |
 | Speed Boost | This Pokemon's Speed is raised 1 stage at the end of each full turn on the field. |  | Blaziken, Blaziken-Mega, Espathra, Scolipede, Sharpedo |
 | Spicy Spray | If this Pokemon is hit by an attack, the attacker becomes burned. | ⚠️ sim | Scovillain-Mega |
 | Stakeout | This Pokemon's offensive stat is doubled against a target that switched in this turn. |  | Mabosstiff, Thievul |

@@ -1,6 +1,6 @@
 # Mudanças do Champions em relação a Scarlet/Violet (detectadas no código do Showdown)
 
-> Gerado automaticamente em 2026-12-05 21:56 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-15 06:02 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 Golpes e habilidades que funcionam diferente no Champions. Sempre use estes valores, nunca os de SV.
 
@@ -79,25 +79,113 @@ Golpes e habilidades que funcionam diferente no Champions. Sempre use estes valo
 
 | Habilidade | Texto no Champions | Texto em SV | Nova? |
 |---|---|---|---|
+| Air Lock | While this Pokemon is active, the effects of weather conditions are disabled. | While this Pokemon is active, the effects of weather conditions are disabled. |  |
 | Anger Shell | At 1/2 or less of this Pokemon's max HP: +1 Atk, Sp. Atk, Spe, and -1 Def, Sp. Def. | At 1/2 or less of this Pokemon's max HP: +1 Atk, Sp. Atk, Spe, and -1 Def, Sp. Def. |  |
+| Arena Trap | Prevents opposing Pokemon from choosing to switch out unless they are airborne. | Prevents opposing Pokemon from choosing to switch out unless they are airborne. |  |
+| As One (Glastrier) | Combination of the Unnerve and Chilling Neigh Abilities. | Combination of the Unnerve and Chilling Neigh Abilities. |  |
+| As One (Spectrier) | Combination of the Unnerve and Grim Neigh Abilities. | Combination of the Unnerve and Grim Neigh Abilities. |  |
+| Aura Break | While this Pokemon is active, the Dark Aura and Fairy Aura power modifier is 0.75x. | While this Pokemon is active, the Dark Aura and Fairy Aura power modifier is 0.75×. |  |
 | Aura Guard | This Pokemon receives 1/2 damage from contact moves. | This Pokemon receives 1/2 damage from contact moves. | sim |
+| Bad Dreams | Causes sleeping foes to lose 1/8 of their max HP at the end of each turn. | Causes sleeping foes to lose 1/8 of their max HP at the end of each turn. |  |
+| Ball Fetch | No competitive use. | No competitive use. |  |
+| Battery | This Pokemon's allies have the power of their special attacks multiplied by 1.3. | This Pokemon's allies have the power of their special attacks multiplied by 1.3. |  |
+| Beads of Ruin | Active Pokemon without this Ability have their Special Defense multiplied by 0.75. | Active Pokemon without this Ability have their Special Defense multiplied by 0.75. |  |
+| Beast Boost | This Pokemon's highest stat is raised by 1 if it attacks and KOes another Pokemon. | This Pokemon's highest stat is raised by 1 if it attacks and KOes another Pokemon. |  |
 | Berserk | This Pokemon's Sp. Atk is raised by 1 when it reaches 1/2 or less of its max HP. | This Pokemon's Sp. Atk is raised by 1 when it reaches 1/2 or less of its max HP. |  |
+| Chilling Neigh | This Pokemon's Attack is raised by 1 stage if it attacks and KOes another Pokemon. | This Pokemon's Attack is raised by 1 stage if it attacks and KOes another Pokemon. |  |
+| Comatose | This Pokemon cannot be statused, and is considered to be asleep. | This Pokemon cannot be statused, and is considered to be asleep. |  |
+| Cotton Down | If this Pokemon is hit, it lowers the Speed of all other Pokemon on the field 1 stage. | If this Pokemon is hit, it lowers the Speed of all other Pokemon on the field 1 stage. |  |
+| Dancer | After another Pokemon uses a dance move, this Pokemon uses the same move. | After another Pokemon uses a dance move, this Pokemon uses the same move. |  |
+| Dark Aura | While this Pokemon is active, a Dark move used by any Pokemon has 1.33x power. | While this Pokemon is active, a Dark move used by any Pokemon has 1.33× power. |  |
+| Dauntless Shield | On switch-in, this Pokemon's Defense is raised by 1 stage. Once per battle. | On switch-in, this Pokemon's Defense is raised by 1 stage. Once per battle. |  |
+| Dazzling | This Pokemon and its allies are protected from opposing priority moves. | This Pokemon and its allies are protected from opposing priority moves. |  |
+| Defeatist | While this Pokemon has 1/2 or less of its max HP, its Attack and Sp. Atk are halved. | While this Pokemon has 1/2 or less of its max HP, its Attack and Sp. Atk are halved. |  |
+| Delta Stream | On switch-in, strong winds begin until this Ability is not active in battle. | On switch-in, strong winds begin until this Ability is not active in battle. |  |
+| Desolate Land | On switch-in, extremely harsh sunlight begins until this Ability is not active in battle. | On switch-in, extremely harsh sunlight begins until this Ability is not active in battle. |  |
 | Dragonize | This Pokemon's Normal-type moves become Dragon type and have 1.2x power. | This Pokemon's Normal-type moves become Dragon type and have 1.2× power. | sim |
 | Eelevate | This Pokemon is immune to Ground; +1 to highest stat if it KOes another Pokemon. | This Pokemon is immune to Ground; +1 to highest stat if it KOes another Pokemon. | sim |
+| Embody Aspect (Cornerstone) | Terastallized Cornerstone Mask Ogerpon: On switch-in, Defense is raised by 1 stage. | Terastallized Cornerstone Mask Ogerpon: On switch-in, Defense is raised by 1 stage. |  |
+| Embody Aspect (Hearthflame) | Terastallized Hearthflame Mask Ogerpon: On switch-in, Attack is raised by 1 stage. | Terastallized Hearthflame Mask Ogerpon: On switch-in, Attack is raised by 1 stage. |  |
+| Embody Aspect (Teal) | Terastallized Teal Mask Ogerpon: On switch-in, Speed is raised by 1 stage. | Terastallized Teal Mask Ogerpon: On switch-in, Speed is raised by 1 stage. |  |
+| Embody Aspect (Wellspring) | Terastallized Wellspring Mask Ogerpon: On switch-in, Special Defense is raised by 1 stage. | Terastallized Wellspring Mask Ogerpon: On switch-in, Special Defense is raised by 1 stage. |  |
 | Emergency Exit | This Pokemon switches out when it reaches 1/2 or less of its maximum HP. | This Pokemon switches out when it reaches 1/2 or less of its maximum HP. |  |
 | Fire Mane | This Pokemon's offensive stat is multiplied by 1.5 while using a Fire-type attack. | This Pokemon's offensive stat is multiplied by 1.5 while using a Fire-type attack. | sim |
+| Flare Boost | While this Pokemon is burned, its special attacks have 1.5x power. | While this Pokemon is burned, its special attacks have 1.5× power. |  |
 | Flash Fire | This Pokemon's Fire attacks do 1.5x damage if hit by one Fire move; Fire immunity. | This Pokemon's Fire attacks do 1.5× damage if hit by one Fire move; Fire immunity. |  |
+| Flower Gift | If user is Cherrim and Sun is active, it and allies' Attack and Sp. Def are 1.5x. | If user is Cherrim and Sun is active, it and allies' Attack and Sp. Def are 1.5×. |  |
+| Full Metal Body | Prevents other Pokemon from lowering this Pokemon's stat stages. | Prevents other Pokemon from lowering this Pokemon's stat stages. |  |
+| Galvanize | This Pokemon's Normal-type moves become Electric type and have 1.2x power. | This Pokemon's Normal-type moves become Electric type and have 1.2× power. |  |
+| Gorilla Tactics | This Pokemon's Attack is 1.5x, but it can only select the first move it executes. | This Pokemon's Attack is 1.5×, but it can only select the first move it executes. |  |
+| Grim Neigh | This Pokemon's Sp. Atk is raised by 1 stage if it attacks and KOes another Pokemon. | This Pokemon's Sp. Atk is raised by 1 stage if it attacks and KOes another Pokemon. |  |
+| Gulp Missile | When hit after Surf/Dive, attacker takes 1/4 max HP and -1 Defense or paralysis. | When hit after Surf/Dive, attacker takes 1/4 max HP and -1 Defense or paralysis. |  |
+| Hadron Engine | On switch-in, summons Electric Terrain. During Electric Terrain, Sp. Atk is 1.3333x. | On switch-in, summons Electric Terrain. During Electric Terrain, Sp. Atk is 1.3333×. |  |
 | Healer | 50% chance this Pokemon's ally has its status cured at the end of each turn. | 30% chance this Pokemon's ally has its status cured at the end of each turn. |  |
+| Honey Gather | No competitive use. | No competitive use. |  |
+| Ice Face | If Eiscue, the first physical hit it takes deals 0 damage. Effect is restored in Snow. | If Eiscue, the first physical hit it takes deals 0 damage. Effect is restored in Snow. |  |
+| Ice Scales | This Pokemon receives 1/2 damage from special attacks. | This Pokemon receives 1/2 damage from special attacks. |  |
+| Intrepid Sword | On switch-in, this Pokemon's Attack is raised by 1 stage. Once per battle. | On switch-in, this Pokemon's Attack is raised by 1 stage. Once per battle. |  |
+| Iron Barbs | Pokemon making contact with this Pokemon lose 1/8 of their max HP. | Pokemon making contact with this Pokemon lose 1/8 of their max HP. |  |
+| Lingering Aroma | Making contact with this Pokemon has the attacker's Ability become Lingering Aroma. | Making contact with this Pokemon has the attacker's Ability become Lingering Aroma. |  |
+| Magnet Pull | Prevents opposing Steel-type Pokemon from choosing to switch out. | Prevents opposing Steel-type Pokemon from choosing to switch out. |  |
 | Mega Sol | This Pokemon's moves are used as if the effects of Sun were active. | This Pokemon's moves are used as if the effects of Sun were active. | sim |
+| Mind's Eye | Fighting, Normal moves hit Ghost. Accuracy can't be lowered, ignores evasiveness. | Fighting, Normal moves hit Ghost. Accuracy can't be lowered, ignores evasiveness. |  |
+| Misty Surge | On switch-in, this Pokemon summons Misty Terrain. | On switch-in, this Pokemon summons Misty Terrain. |  |
+| Multitype | If this Pokemon is an Arceus, its type changes to match its held Plate. | If this Pokemon is an Arceus, its type changes to match its held Plate. |  |
+| Mycelium Might | This Pokemon's Status moves go last in their priority bracket and ignore Abilities. | This Pokemon's Status moves go last in their priority bracket and ignore Abilities. |  |
 | Natural Cure | This Pokemon has its non-volatile status condition cured when it switches out. | This Pokemon has its non-volatile status condition cured when it switches out. |  |
+| Neuroforce | This Pokemon's attacks that are super effective against the target do 1.25x damage. | This Pokemon's attacks that are super effective against the target do 1.25× damage. |  |
+| Neutralizing Gas | While this Pokemon is active, Abilities have no effect. | While this Pokemon is active, Abilities have no effect. |  |
+| Normalize | This Pokemon's moves are changed to be Normal type and have 1.2x power. | This Pokemon's moves are changed to be Normal type and have 1.2× power. |  |
+| Orichalcum Pulse | On switch-in, summons Sun. During Sun, Attack is 1.3333x. | On switch-in, summons Sun. During Sun, Attack is 1.3333×. |  |
+| Pastel Veil | This Pokemon and its allies cannot be poisoned. On switch-in, cures poisoned allies. | This Pokemon and its allies cannot be poisoned. On switch-in, cures poisoned allies. |  |
+| Perish Body | Making contact with this Pokemon starts the Perish Song effect for it and the attacker. | Making contact with this Pokemon starts the Perish Song effect for it and the attacker. |  |
 | Piercing Drill | This Pokemon's contact moves ignore a target's protection and deal 1/4 the usual damage. | This Pokemon's contact moves ignore a target's protection and deal 1/4 the usual damage. | sim |
+| Poison Puppeteer | Pecharunt: If this Pokemon poisons a target, the target also becomes confused. | Pecharunt: If this Pokemon poisons a target, the target also becomes confused. |  |
+| Power Construct | If Zygarde 10%/50%, changes to Complete if at 1/2 max HP or less at end of turn. | If Zygarde 10%/50%, changes to Complete if at 1/2 max HP or less at end of turn. |  |
+| Power Spot | This Pokemon's allies have the power of their moves multiplied by 1.3. | This Pokemon's allies have the power of their moves multiplied by 1.3. |  |
+| Power of Alchemy | This Pokemon copies the Ability of an ally that faints. | This Pokemon copies the Ability of an ally that faints. |  |
+| Primordial Sea | On switch-in, heavy rain begins until this Ability is not active in battle. | On switch-in, heavy rain begins until this Ability is not active in battle. |  |
+| Prism Armor | This Pokemon receives 3/4 damage from supereffective attacks. | This Pokemon receives 3/4 damage from supereffective attacks. |  |
+| Propeller Tail | This Pokemon's moves cannot be redirected to a different target by any effect. | This Pokemon's moves cannot be redirected to a different target by any effect. |  |
+| Protosynthesis | Sun active or Booster Energy used: highest stat is 1.3x, or 1.5x if Speed. | Sun active or Booster Energy used: highest stat is 1.3×, or 1.5× if Speed. |  |
+| Quark Drive | Electric Terrain active or Booster Energy used: highest stat is 1.3x, or 1.5x if Speed. | Electric Terrain active or Booster Energy used: highest stat is 1.3×, or 1.5× if Speed. |  |
+| RKS System | If this Pokemon is a Silvally, its type changes to match its held Memory. | If this Pokemon is a Silvally, its type changes to match its held Memory. |  |
 | Regenerator | This Pokemon restores 1/3 of its maximum HP, rounded down, when it switches out. | This Pokemon restores 1/3 of its maximum HP, rounded down, when it switches out. |  |
+| Rocky Payload | This Pokemon's offensive stat is multiplied by 1.5 while using a Rock-type attack. | This Pokemon's offensive stat is multiplied by 1.5 while using a Rock-type attack. |  |
 | Run Away | No competitive use. | No competitive use. |  |
+| Schooling | If user is Wishiwashi, changes to School Form if it has > 1/4 max HP, else Solo Form. | If user is Wishiwashi, changes to School Form if it has > 1/4 max HP, else Solo Form. |  |
+| Serene Grace | This Pokemon's moves have their secondary effect chance doubled. | This Pokemon's moves have their secondary effect chance doubled. |  |
+| Shadow Shield | If this Pokemon is at full HP, damage taken from attacks is halved. | If this Pokemon is at full HP, damage taken from attacks is halved. |  |
+| Shields Down | If Minior, switch-in/end of turn it changes to Core at 1/2 max HP or less, else Meteor. | If Minior, switch-in/end of turn it changes to Core at 1/2 max HP or less, else Meteor. |  |
+| Soul-Heart | This Pokemon's Special Attack is raised by 1 stage when another Pokemon faints. | This Pokemon's Special Attack is raised by 1 stage when another Pokemon faints. |  |
+| Special Order | On switch-in, this Pokemon's Sp. Atk is raised by 1 stage. | On switch-in, this Pokemon's Sp. Atk is raised by 1 stage. | sim |
 | Spicy Spray | If this Pokemon is hit by an attack, the attacker becomes burned. | If this Pokemon is hit by an attack, the attacker becomes burned. | sim |
 | Stalwart | This Pokemon's moves ignore substitutes and cannot be redirected by any effect. | This Pokemon's moves cannot be redirected to a different target by any effect. |  |
+| Steam Engine | This Pokemon's Speed is raised by 6 stages after it is damaged by Fire/Water moves. | This Pokemon's Speed is raised by 6 stages after it is damaged by Fire/Water moves. |  |
+| Steelworker | This Pokemon's offensive stat is multiplied by 1.5 while using a Steel-type attack. | This Pokemon's offensive stat is multiplied by 1.5 while using a Steel-type attack. |  |
+| Sword of Ruin | Active Pokemon without this Ability have their Defense multiplied by 0.75. | Active Pokemon without this Ability have their Defense multiplied by 0.75. |  |
+| Tablets of Ruin | Active Pokemon without this Ability have their Attack multiplied by 0.75. | Active Pokemon without this Ability have their Attack multiplied by 0.75. |  |
+| Tangling Hair | Pokemon making contact with this Pokemon have their Speed lowered by 1 stage. | Pokemon making contact with this Pokemon have their Speed lowered by 1 stage. |  |
+| Tera Shell | Terapagos: If full HP, attacks taken have 0.5x effectiveness unless naturally immune. | Terapagos: If full HP, attacks taken have 0.5× effectiveness unless naturally immune. |  |
+| Tera Shift | If this Pokemon is a Terapagos, it transforms into its Terastal Form on entry. | If this Pokemon is a Terapagos, it transforms into its Terastal Form on entry. |  |
+| Teraform Zero | Terapagos: Terastallizing ends the effects of weather and terrain. Once per battle. | Terapagos: Terastallizing ends the effects of weather and terrain. Once per battle. |  |
+| Teravolt | This Pokemon's moves and their effects ignore the Abilities of other Pokemon. | This Pokemon's moves and their effects ignore the Abilities of other Pokemon. |  |
+| Tinted Lens | This Pokemon's attacks that are not very effective on a target deal double damage. | This Pokemon's attacks that are not very effective on a target deal double damage. |  |
 | Toxic Boost | While this Pokemon is poisoned, its physical attacks have 2x power. | While this Pokemon is poisoned, its physical attacks have 1.5× power. |  |
+| Toxic Chain | This Pokemon's attacks have a 30% chance of badly poisoning. | This Pokemon's attacks have a 30% chance of badly poisoning. |  |
+| Triage | This Pokemon's healing moves have their priority increased by 3. | This Pokemon's healing moves have their priority increased by 3. |  |
+| Truant | This Pokemon skips every other turn instead of using a move. | This Pokemon skips every other turn instead of using a move. |  |
+| Turboblaze | This Pokemon's moves and their effects ignore the Abilities of other Pokemon. | This Pokemon's moves and their effects ignore the Abilities of other Pokemon. |  |
 | Unseen Fist | This Pokemon's contact moves ignore a target's protection and deal 1/4 the usual damage. | This Pokemon's contact moves ignore the target's protection, except Max Guard. |  |
+| Vessel of Ruin | Active Pokemon without this Ability have their Special Attack multiplied by 0.75. | Active Pokemon without this Ability have their Special Attack multiplied by 0.75. |  |
+| Victory Star | This Pokemon and its allies' moves have their accuracy multiplied by 1.1. | This Pokemon and its allies' moves have their accuracy multiplied by 1.1. |  |
+| Well-Baked Body | This Pokemon's Defense is raised 2 stages if hit by a Fire move; Fire immunity. | This Pokemon's Defense is raised 2 stages if hit by a Fire move; Fire immunity. |  |
 | Wimp Out | This Pokemon switches out when it reaches 1/2 or less of its maximum HP. | This Pokemon switches out when it reaches 1/2 or less of its maximum HP. |  |
+| Wind Power | This Pokemon gains the Charge effect when hit by a wind move or Tailwind begins. | This Pokemon gains the Charge effect when hit by a wind move or Tailwind begins. |  |
+| Wind Rider | Attack raised by 1 if hit by a wind move or Tailwind begins. Wind move immunity. | Attack raised by 1 if hit by a wind move or Tailwind begins. Wind move immunity. |  |
+| Wonder Guard | This Pokemon can only be damaged by supereffective moves and indirect damage. | This Pokemon can only be damaged by supereffective moves and indirect damage. |  |
+| Wonder Skin | Status moves with accuracy checks are 50% accurate when used on this Pokemon. | Status moves with accuracy checks are 50% accurate when used on this Pokemon. |  |
+| Zen Mode | If Darmanitan, at end of turn changes Mode to Standard if > 1/2 max HP, else Zen. | If Darmanitan, at end of turn changes Mode to Standard if > 1/2 max HP, else Zen. |  |
 
 ## Regras gerais do sistema (Champions)
 

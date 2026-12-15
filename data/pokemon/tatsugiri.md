@@ -1,6 +1,6 @@
 # Tatsugiri (#978)
 
-> Gerado automaticamente em 2026-12-05 21:56 UTC a partir do Pokémon Showdown (mod `champions`, commit `7aa073fb2e`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-15 06:02 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 **Novo na Reg M-D.**
 
@@ -25,7 +25,7 @@
 - **No nível 50:** PV 143–175 · Velocidade: 100 (natureza −, 0 SP) · 112 (0 SP) · 144 (32 SP neutra) · **158** (32 SP, natureza +)
 - **Peso:** 24 kg (afeta Low Kick, Grass Knot, Heavy Slam, Heat Crash)
 - **Habilidades:**
-  - **Special Order** (0): On switch-in, this Pokemon's Sp. Atk is raised by 1 stage.
+  - **Special Order** (0): On switch-in, this Pokemon's Sp. Atk is raised by 1 stage. ⚠️ _alterada no Champions_
 - **Efetividade dos tipos contra ele** (sem considerar habilidade):
 - **2x**: Dragão, Fada
 - **½x**: Aço
@@ -38,7 +38,7 @@
 - **No nível 50:** PV 143–175 · Velocidade: 100 (natureza −, 0 SP) · 112 (0 SP) · 144 (32 SP neutra) · **158** (32 SP, natureza +)
 - **Peso:** 24 kg (afeta Low Kick, Grass Knot, Heavy Slam, Heat Crash)
 - **Habilidades:**
-  - **Special Order** (0): On switch-in, this Pokemon's Sp. Atk is raised by 1 stage.
+  - **Special Order** (0): On switch-in, this Pokemon's Sp. Atk is raised by 1 stage. ⚠️ _alterada no Champions_
 - **Efetividade dos tipos contra ele** (sem considerar habilidade):
 - **2x**: Dragão, Fada
 - **½x**: Aço
@@ -51,7 +51,7 @@
 - **No nível 50:** PV 143–175 · Velocidade: 100 (natureza −, 0 SP) · 112 (0 SP) · 144 (32 SP neutra) · **158** (32 SP, natureza +)
 - **Peso:** 24 kg (afeta Low Kick, Grass Knot, Heavy Slam, Heat Crash)
 - **Habilidades:**
-  - **Special Order** (0): On switch-in, this Pokemon's Sp. Atk is raised by 1 stage.
+  - **Special Order** (0): On switch-in, this Pokemon's Sp. Atk is raised by 1 stage. ⚠️ _alterada no Champions_
 - **Efetividade dos tipos contra ele** (sem considerar habilidade):
 - **2x**: Dragão, Fada
 - **½x**: Aço
