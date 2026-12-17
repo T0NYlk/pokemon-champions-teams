@@ -1,6 +1,6 @@
 # Wyrdeer (#899)
 
-> Gerado automaticamente em 2026-12-15 06:02 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Wyrdeer
 

@@ -146,14 +146,18 @@ def learnset(sid):
     cands = [sid]
     if sp.get("changesFrom"):
         cands.append(to_id(sp["changesFrom"]))
+    # Megas de formas especiais (ex.: Floette-Mega vem de Floette-Eternal): a forma de origem vem antes da espécie base
+    bo = sp.get("battleOnly")
+    for b in (bo if isinstance(bo, list) else [bo] if bo else []):
+        cands.append(to_id(b))
     if sp.get("baseSpecies"):
         cands.append(to_id(sp["baseSpecies"]))
-    out = set()
     for c in cands:
         if c in mod_learn and isinstance(mod_learn[c].get("learnset"), dict):
-            out = set(mod_learn[c]["learnset"].keys())
-            break
-    return sorted(m for m in out if m in legal_moves)
+            out = sorted(m for m in mod_learn[c]["learnset"] if m in legal_moves)
+            if out:
+                return out
+    return []
 
 
 TYPES = [t for t in typechart]

@@ -1,6 +1,6 @@
 # Mudanças do Champions em relação a Scarlet/Violet (detectadas no código do Showdown)
 
-> Gerado automaticamente em 2026-12-15 06:02 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 Golpes e habilidades que funcionam diferente no Champions. Sempre use estes valores, nunca os de SV.
 

@@ -1,6 +1,6 @@
 # Learnsets compactos (todos os Pokémon, uma linha cada)
 
-> Gerado automaticamente em 2026-12-15 06:02 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 Lista completa: se o golpe não aparece na linha do Pokémon, ele não aprende no Champions.
 
@@ -326,7 +326,7 @@ Lista completa: se o golpe não aparece na linha do Pokémon, ele não aprende n
 
 **Floette-Eternal** (Fairy): Alluring Voice, Baton Pass, Calm Mind, Charm, Chilling Water, Copycat, Dazzling Gleam, Draining Kiss, Endeavor, Endure, Energy Ball, Facade, Giga Drain, Grass Knot, Grassy Terrain, Helping Hand, Hyper Beam, Light of Ruin, Light Screen, Misty Terrain, Moonblast, Petal Blizzard, Petal Dance, Pollen Puff, Protect, Psychic, Rain Dance, Rest, Safeguard, Seed Bomb, Skill Swap, Sleep Talk, Solar Beam, Stored Power, Substitute, Sunny Day, Synthesis, Tearful Look, Trailblaze, Trick, Wish
 
-**Floette-Mega** (Fairy): 
+**Floette-Mega** (Fairy): Alluring Voice, Baton Pass, Calm Mind, Charm, Chilling Water, Copycat, Dazzling Gleam, Draining Kiss, Endeavor, Endure, Energy Ball, Facade, Giga Drain, Grass Knot, Grassy Terrain, Helping Hand, Hyper Beam, Light of Ruin, Light Screen, Misty Terrain, Moonblast, Petal Blizzard, Petal Dance, Pollen Puff, Protect, Psychic, Rain Dance, Rest, Safeguard, Seed Bomb, Skill Swap, Sleep Talk, Solar Beam, Stored Power, Substitute, Sunny Day, Synthesis, Tearful Look, Trailblaze, Trick, Wish
 
 **Florges** (Fairy): Alluring Voice, Baton Pass, Calm Mind, Charm, Chilling Water, Copycat, Dazzling Gleam, Draining Kiss, Endeavor, Endure, Energy Ball, Facade, Giga Drain, Giga Impact, Grass Knot, Grassy Glide, Grassy Terrain, Helping Hand, Hyper Beam, Light Screen, Misty Explosion, Misty Terrain, Moonblast, Petal Blizzard, Petal Dance, Pollen Puff, Protect, Psychic, Psychic Noise, Rain Dance, Rest, Round, Safeguard, Seed Bomb, Skill Swap, Sleep Talk, Snore, Solar Beam, Stored Power, Substitute, Sunny Day, Synthesis, Tearful Look, Trailblaze, Trick, Wish
 

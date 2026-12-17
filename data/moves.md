@@ -1,6 +1,6 @@
 # Golpes do Champions (valores já com as mudanças do Champions)
 
-> Gerado automaticamente em 2026-12-15 06:02 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon legal aprende.
 
@@ -16,7 +16,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Agility | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Speed by 2. | 75 |
 | Air Cutter | Voador | Especial | 60 | 95 | 20 | 0 | 2 adversários (área) | High critical hit ratio. Hits adjacent foes. | 24 |
 | Air Slash | Voador | Especial | 75 | 95 | 16 | 0 | 1 alvo (qualquer) | 30% chance to make the target flinch. | 38 |
-| Alluring Voice | Fada | Especial | 80 | 100 | 12 | 0 | 1 alvo | 100% confuse target that had a stat rise this turn. | 28 |
+| Alluring Voice | Fada | Especial | 80 | 100 | 12 | 0 | 1 alvo | 100% confuse target that had a stat rise this turn. | 29 |
 | Ally Switch | Psíquico | Status | — | — | 16 | +2 | si mesmo | User and ally swap positions; using again can fail. | 25 |
 | Amnesia | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Def by 2. | 34 |
 | Ancient Power | Pedra | Especial | 60 | 100 | 8 | 0 | 1 alvo | 10% chance to raise all stats by 1 (not acc/eva). | 33 |
@@ -38,7 +38,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Baby-Doll Eyes | Fada | Status | — | 100 | 20 | +1 | 1 alvo | Lowers the target's Attack by 1. | 19 |
 | Baneful Bunker | Veneno | Status | — | — | 8 | +4 | si mesmo | Protects from moves. Contact: poison. | 1 |
 | Barb Barrage | Veneno | Físico | 60 | 100 | 12 | 0 | 1 alvo | 50% psn. 2x power if target already poisoned. | 2 |
-| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo | User switches, passing stat changes and more. | 58 |
+| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo | User switches, passing stat changes and more. | 59 |
 | Beak Blast | Voador | Físico | 120 | 100 | 8 | -3 | 1 alvo | Burns on contact with the user before it moves. | 1 |
 | Beat Up | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | All healthy allies aid in damaging the target. | 22 |
 | Belch | Veneno | Especial | 120 | 90 | 12 | 0 | 1 alvo | Fails unless the user has eaten a Berry. | 17 |
@@ -68,12 +68,12 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Bullet Seed | Grama | Físico | 25 | 100 | 20 | 0 | 1 alvo | Hits 2-5 times in one turn. | 30 |
 | Burn Up | Fogo | Especial | 130 | 100 | 8 | 0 | 1 alvo | User's Fire type becomes typeless; must be Fire. | 6 |
 | Burning Jealousy | Fogo | Especial | 70 | 100 | 8 | 0 | 2 adversários (área) | 100% burns a target that had a stat rise this turn. | 25 |
-| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk and Sp. Def by 1. | 68 |
+| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk and Sp. Def by 1. | 69 |
 | Ceaseless Edge | Sombrio | Físico | 65 | 90 | 16 | 0 | 1 alvo | Sets a layer of Spikes on the opposing side. | 1 |
 | Charge | Elétrico | Status | — | — | 20 | 0 | si mesmo | +1 SpD, user's next Electric move 2x power. | 19 |
 | Charge Beam | Elétrico | Especial | 50 | 90 | 12 | 0 | 1 alvo | 70% chance to raise the user's Sp. Atk by 1. | 39 |
-| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack by 2. | 64 |
-| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Attack by 1. | 70 |
+| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack by 2. | 65 |
+| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Attack by 1. | 71 |
 | Chilly Reception | Gelo | Status | — | — | 12 | 0 | campo todo | Starts Snow. User switches out. | 1 |
 | Circle Throw | Lutador | Físico | 60 | 90 | 12 | -6 | 1 alvo | Forces the target to switch to a random ally. | 7 |
 | Clanging Scales | Dragão | Especial | 110 | 100 | 8 | 0 | 2 adversários (área) | Lowers the user's Defense by 1. | 1 |
@@ -86,7 +86,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Confuse Ray | Fantasma | Status | — | 100 | 12 | 0 | 1 alvo | Confuses the target. | 50 |
 | Conversion | Normal | Status | — | — | 20 | 0 | si mesmo | Changes user's type to match its first move. | 1 |
 | Conversion 2 | Normal | Status | — | — | 20 | 0 | 1 alvo | Changes user's type to resist target's last move. | 1 |
-| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo | Uses the last move used in the battle. | 27 |
+| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo | Uses the last move used in the battle. | 28 |
 | Corrosive Gas | Veneno | Status | — | 100 | 20 | 0 | todos ao redor (inclui aliado) | Removes adjacent Pokemon's held items. | 6 |
 | Cosmic Power | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Defense and Sp. Def by 1. | 6 |
 | Cotton Guard | Grama | Status | — | — | 12 | 0 | si mesmo | Raises the user's Defense by 3. | 6 |
@@ -103,7 +103,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Curse | Fantasma | Status | — | — | 12 | 0 | 1 alvo | Curses if Ghost, else -1 Spe, +1 Atk, +1 Def. | 95 |
 | Dark Pulse | Sombrio | Especial | 80 | 100 | 16 | 0 | 1 alvo (qualquer) | 20% chance to make the target flinch. | 67 |
 | Darkest Lariat | Sombrio | Físico | 85 | 100 | 12 | 0 | 1 alvo | Ignores the target's stat stage changes. | 4 |
-| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. | 44 |
+| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. | 45 |
 | Decorate | Fada | Status | — | — | 16 | 0 | 1 alvo | Raises the target's Attack and Sp. Atk by 2. | 1 |
 | Defog | Voador | Status | — | — | 16 | 0 | 1 alvo | -1 evasion; ends user and target hazards/terrain. | 11 |
 | Destiny Bond | Fantasma | Status | — | — | 8 | 0 | si mesmo | If an opponent knocks out the user, it also faints. | 22 |
@@ -128,7 +128,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Dragon Rush | Dragão | Físico | 100 | 75 | 12 | 0 | 1 alvo | 20% chance to make the target flinch. | 18 |
 | Dragon Tail | Dragão | Físico | 60 | 90 | 12 | -6 | 1 alvo | Forces the target to switch to a random ally. | 33 |
 | Drain Punch | Lutador | Físico | 75 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. | 50 |
-| Draining Kiss | Fada | Especial | 50 | 100 | 12 | 0 | 1 alvo | User recovers 75% of the damage dealt. | 33 |
+| Draining Kiss | Fada | Especial | 50 | 100 | 12 | 0 | 1 alvo | User recovers 75% of the damage dealt. | 34 |
 | Drill Peck | Voador | Físico | 80 | 100 | 20 | 0 | 1 alvo (qualquer) | No additional effect. | 5 |
 | Drill Run | Terra | Físico | 80 | 95 | 12 | 0 | 1 alvo | High critical hit ratio. | 11 |
 | Drum Beating | Grama | Físico | 80 | 100 | 12 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. | 1 |
@@ -144,16 +144,16 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Electro Shot | Elétrico | Especial | 130 | 100 | 12 | 0 | 1 alvo | Raises Sp. Atk by 1, hits turn 2. Rain: no charge. | 1 |
 | Electroweb | Elétrico | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Speed by 1. | 21 |
 | Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo | Target repeats its last move for its next 3 turns. | 53 |
-| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | Lowers the target's HP to the user's HP. | 75 |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. | 253 |
-| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. | 65 |
+| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | Lowers the target's HP to the user's HP. | 76 |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. | 254 |
+| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. | 66 |
 | Entrainment | Normal | Status | — | 100 | 16 | 0 | 1 alvo | The target's Ability changes to match the user's. | 10 |
 | Eruption | Fogo | Especial | 150 | 100 | 8 | 0 | 2 adversários (área) | Less power as user's HP decreases. Hits foe(s). | 3 |
 | Expanding Force | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo | User on Psychic Terrain: 1.5x power, hits foes. | 27 |
 | Explosion | Normal | Físico | 250 | 100 | 8 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. The user faints. | 14 |
-| Extrasensory | Psíquico | Especial | 80 | 100 | 20 | 0 | 1 alvo | 10% chance to make the target flinch. | 11 |
+| Extrasensory | Psíquico | Especial | 80 | 100 | 20 | 0 | 1 alvo | 10% chance to make the target flinch. | 12 |
 | Extreme Speed | Normal | Físico | 80 | 100 | 8 | +2 | 1 alvo | Nearly always goes first. | 4 |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. | 250 |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. | 251 |
 | Fairy Lock | Fada | Status | — | — | 12 | 0 | campo todo | Prevents all Pokemon from switching next turn. | 1 |
 | Fake Out | Normal | Físico | 40 | 100 | 12 | +3 | 1 alvo | Hits first. First turn out only. 100% flinch chance. | 31 |
 | Fake Tears | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Sp. Def by 2. | 48 |
@@ -190,16 +190,16 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Freeze-Dry | Gelo | Especial | 70 | 100 | 20 | 0 | 1 alvo | Super effective on Water. | 9 |
 | Frenzy Plant | Grama | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. | 9 |
 | Frost Breath | Gelo | Especial | 60 | 100 | 12 | 0 | 1 alvo | Always results in a critical hit. | 10 |
-| Future Sight | Psíquico | Especial | 120 | 100 | 12 | 0 | 1 alvo | Hits two turns after being used. | 27 |
+| Future Sight | Psíquico | Especial | 120 | 100 | 12 | 0 | 1 alvo | Hits two turns after being used. | 28 |
 | Gastro Acid | Veneno | Status | — | 100 | 12 | 0 | 1 alvo | Nullifies the target's Ability. | 7 |
-| Giga Drain | Grama | Especial | 75 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. | 50 |
+| Giga Drain | Grama | Especial | 75 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. | 51 |
 | Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. | 238 |
 | Gigaton Hammer | Aço | Físico | 160 | 100 | 8 | 0 | 1 alvo | Cannot be selected the turn after it's used. | 1 |
 | Glaive Rush | Dragão | Físico | 120 | 100 | 8 | 0 | 1 alvo | User takes sure-hit 2x damage until its next turn. | 1 |
 | Glare | Normal | Status | — | 100 | 20 | 0 | 1 alvo | Paralyzes the target. | 6 |
-| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. | 89 |
+| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. | 90 |
 | Grassy Glide | Grama | Físico | 55 | 100 | 20 | 0 | 1 alvo | User on Grassy Terrain: +1 priority. | 27 |
-| Grassy Terrain | Grama | Status | — | — | 12 | 0 | campo todo | 5 turns. Grounded: +Grass power, +1/16 max HP. | 24 |
+| Grassy Terrain | Grama | Status | — | — | 12 | 0 | campo todo | 5 turns. Grounded: +Grass power, +1/16 max HP. | 25 |
 | Grav Apple | Grama | Físico | 90 | 100 | 12 | 0 | 1 alvo | Target: 100% -1 Def. During Gravity: 1.5x power. | 1 |
 | Gravity | Psíquico | Status | — | — | 8 | 0 | campo todo | 5 turns: no Ground immunities, 1.67x accuracy. | 26 |
 | Growth | Grama | Status | — | — | 20 | 0 | si mesmo | Raises user's Attack and Sp. Atk by 1; 2 in Sun. | 18 |
@@ -219,7 +219,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Heat Crash | Fogo | Físico | — | 100 | 12 | 0 | 1 alvo | More power the heavier the user than the target. | 13 |
 | Heat Wave | Fogo | Especial | 95 | 90 | 12 | 0 | 2 adversários (área) | 10% chance to burn the foe(s). | 37 |
 | Heavy Slam | Aço | Físico | — | 100 | 12 | 0 | 1 alvo | More power the heavier the user than the target. | 38 |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. | 164 |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. | 165 |
 | Hex | Fantasma | Especial | 65 | 100 | 12 | 0 | 1 alvo | Power doubles if the target has a status ailment. | 40 |
 | High Horsepower | Terra | Físico | 95 | 95 | 12 | 0 | 1 alvo | No additional effect. | 36 |
 | High Jump Kick | Lutador | Físico | 130 | 90 | 12 | 0 | 1 alvo | User is hurt by 50% of its max HP if it misses. | 8 |
@@ -229,7 +229,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Hurricane | Voador | Especial | 110 | 70 | 12 | 0 | 1 alvo (qualquer) | 30% chance to confuse target. Can't miss in rain. | 24 |
 | Hydro Cannon | Água | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. | 9 |
 | Hydro Pump | Água | Especial | 110 | 80 | 8 | 0 | 1 alvo | No additional effect. | 48 |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. | 236 |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. | 237 |
 | Hyper Voice | Normal | Especial | 90 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. | 60 |
 | Hypnosis | Psíquico | Status | — | 60 | 20 | 0 | 1 alvo | Causes the target to fall asleep. | 20 |
 | Ice Beam | Gelo | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to freeze the target. | 70 |
@@ -264,8 +264,8 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Leech Life | Inseto | Físico | 80 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. | 12 |
 | Leech Seed | Grama | Status | — | 90 | 12 | 0 | 1 alvo | 1/8 of target's HP is restored to user every turn. | 21 |
 | Life Dew | Água | Status | — | — | 12 | 0 | seu time | Heals the user and its allies by 1/4 their max HP. | 12 |
-| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, special damage to allies is halved. | 93 |
-| Light of Ruin | Fada | Especial | 140 | 90 | 8 | 0 | 1 alvo | Has 1/2 recoil. | 1 |
+| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, special damage to allies is halved. | 94 |
+| Light of Ruin | Fada | Especial | 140 | 90 | 8 | 0 | 1 alvo | Has 1/2 recoil. | 2 |
 | Liquidation | Água | Físico | 85 | 100 | 12 | 0 | 1 alvo | 20% chance to lower the target's Defense by 1. | 40 |
 | Lock-On | Normal | Status | — | — | 8 | 0 | 1 alvo | User's next move will not miss the target. | 6 |
 | Low Kick | Lutador | Físico | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. | 66 |
@@ -295,8 +295,8 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Mirror Coat | Psíquico | Especial | — | 100 | 20 | -5 | especial | If hit by special attack, returns double damage. | 16 |
 | Mist Ball | Psíquico | Especial | 95 | 100 | 8 | 0 | 1 alvo | 50% chance to lower the target's Sp. Atk by 1. | 1 |
 | Misty Explosion | Fada | Especial | 100 | 100 | 8 | 0 | todos ao redor (inclui aliado) | User faints. User on Misty Terrain: 1.5x power. | 12 |
-| Misty Terrain | Fada | Status | — | — | 12 | 0 | campo todo | 5 turns. Can't status,-Dragon power vs grounded. | 24 |
-| Moonblast | Fada | Especial | 95 | 100 | 16 | 0 | 1 alvo | 10% chance to lower the target's Sp. Atk by 1. | 14 |
+| Misty Terrain | Fada | Status | — | — | 12 | 0 | campo todo | 5 turns. Can't status,-Dragon power vs grounded. | 25 |
+| Moonblast | Fada | Especial | 95 | 100 | 16 | 0 | 1 alvo | 10% chance to lower the target's Sp. Atk by 1. | 15 |
 | Moonlight | Fada | Status | — | — | 8 | 0 | si mesmo | Heals the user by a weather-dependent amount. | 5 |
 | Morning Sun | Normal | Status | — | — | 8 | 0 | si mesmo | Heals the user by a weather-dependent amount. | 4 |
 | Mortal Spin | Veneno | Físico | 30 | 100 | 16 | 0 | 2 adversários (área) | Poisons foes, frees user from hazards/bind/leech. | 1 |
@@ -322,8 +322,8 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Parting Shot | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Lowers target's Atk, Sp. Atk by 1. User switches. | 8 |
 | Payback | Sombrio | Físico | 50 | 100 | 12 | 0 | 1 alvo | Power doubles if the user moves after the target. | 84 |
 | Perish Song | Normal | Status | — | — | 8 | 0 | campo todo | All active Pokemon will faint in 3 turns. | 7 |
-| Petal Blizzard | Grama | Físico | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) | No additional effect. Hits adjacent Pokemon. | 10 |
-| Petal Dance | Grama | Especial | 120 | 100 | 12 | 0 | adversário aleatório | Lasts 2-3 turns. Confuses the user afterwards. | 7 |
+| Petal Blizzard | Grama | Físico | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) | No additional effect. Hits adjacent Pokemon. | 11 |
+| Petal Dance | Grama | Especial | 120 | 100 | 12 | 0 | adversário aleatório | Lasts 2-3 turns. Confuses the user afterwards. | 8 |
 | Phantom Force | Fantasma | Físico | 90 | 100 | 12 | 0 | 1 alvo | Disappears turn 1. Hits turn 2. Breaks protection. | 21 |
 | Pin Missile | Inseto | Físico | 25 | 95 | 20 | 0 | 1 alvo | Hits 2-5 times in one turn. | 14 |
 | Play Rough | Fada | Físico | 90 | 90 | 12 | 0 | 1 alvo | 10% chance to lower the target's Attack by 1. | 49 |
@@ -331,7 +331,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Poison Fang | Veneno | Físico | 50 | 100 | 16 | 0 | 1 alvo | 50% chance to badly poison the target. | 8 |
 | Poison Jab | Veneno | Físico | 80 | 100 | 20 | 0 | 1 alvo | 30% chance to poison the target. | 61 |
 | Poison Powder | Veneno | Status | — | 75 | 20 | 0 | 1 alvo | Poisons the target. | 6 |
-| Pollen Puff | Inseto | Especial | 90 | 100 | 16 | 0 | 1 alvo | If the target is an ally, heals 50% of its max HP. | 9 |
+| Pollen Puff | Inseto | Especial | 90 | 100 | 16 | 0 | 1 alvo | If the target is an ally, heals 50% of its max HP. | 10 |
 | Poltergeist | Fantasma | Físico | 110 | 90 | 8 | 0 | 1 alvo | Fails if the target has no held item. | 22 |
 | Population Bomb | Normal | Físico | 20 | 90 | 12 | 0 | 1 alvo | Hits 10 times. Each hit can miss. | 1 |
 | Pounce | Inseto | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. | 32 |
@@ -341,9 +341,9 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Power Trick | Psíquico | Status | — | — | 12 | 0 | si mesmo | Switches user's Attack and Defense stats. | 3 |
 | Power Trip | Sombrio | Físico | 20 | 100 | 12 | 0 | 1 alvo |  + 20 power for each of the user's stat boosts. | 7 |
 | Power Whip | Grama | Físico | 120 | 85 | 12 | 0 | 1 alvo | No additional effect. | 13 |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. | 253 |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. | 254 |
 | Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo | Copies the target's current stat stages. | 84 |
-| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. | 66 |
+| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. | 67 |
 | Psychic Fangs | Psíquico | Físico | 85 | 100 | 12 | 0 | 1 alvo | Destroys screens, unless the target is immune. | 27 |
 | Psychic Noise | Psíquico | Especial | 75 | 100 | 12 | 0 | 1 alvo | For 2 turns, the target is prevented from healing. | 26 |
 | Psychic Terrain | Psíquico | Status | — | — | 12 | 0 | campo todo | 5 turns. Grounded: +Psychic power, priority-safe. | 21 |
@@ -359,14 +359,14 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Rage Powder | Inseto | Status | — | — | 20 | +2 | si mesmo | The foes' moves target the user on the turn used. | 5 |
 | Raging Bull | Normal | Físico | 90 | 100 | 12 | 0 | 1 alvo | Destroys screens. Type depends on user's form. | 1 |
 | Raging Fury | Fogo | Físico | 120 | 100 | 12 | 0 | adversário aleatório | Lasts 2-3 turns. Confuses the user afterwards. | 2 |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. | 183 |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. | 184 |
 | Rapid Spin | Normal | Físico | 50 | 100 | 20 | 0 | 1 alvo | Free user from hazards/bind/Leech Seed; +1 Spe. | 13 |
 | Razor Shell | Água | Físico | 75 | 95 | 12 | 0 | 1 alvo | 50% chance to lower the target's Defense by 1. | 5 |
 | Recover | Normal | Status | — | — | 8 | 0 | si mesmo | Heals the user by 50% of its max HP. | 19 |
 | Recycle | Normal | Status | — | — | 12 | 0 | si mesmo | Restores the item the user last used. | 13 |
 | Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, physical damage to allies is halved. | 77 |
 | Reflect Type | Normal | Status | — | — | 16 | 0 | 1 alvo | User becomes the same type as the target. | 3 |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. | 253 |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. | 254 |
 | Reversal | Lutador | Físico | — | 100 | 16 | 0 | 1 alvo | More power the less HP the user has left. | 63 |
 | Revival Blessing | Normal | Status | — | — | 1 | 0 | si mesmo | Revives a fainted Pokemon to 50% HP. | 1 |
 | Rising Voltage | Elétrico | Especial | 70 | 100 | 20 | 0 | 1 alvo | 2x power if target is grounded in Electric Terrain. | 15 |
@@ -380,7 +380,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Roost | Voador | Status | — | — | 8 | 0 | si mesmo | Heals 50% HP. Flying-type removed 'til turn ends. | 27 |
 | Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. | 217 |
 | Sacred Sword | Lutador | Físico | 90 | 100 | 16 | 0 | 1 alvo | Ignores the target's stat stage changes. | 6 |
-| Safeguard | Normal | Status | — | — | 20 | 0 | seu lado | For 5 turns, protects user's party from status. | 59 |
+| Safeguard | Normal | Status | — | — | 20 | 0 | seu lado | For 5 turns, protects user's party from status. | 60 |
 | Salt Cure | Pedra | Físico | 40 | 100 | 16 | 0 | 1 alvo | Deals 1/16 max HP each turn; 1/8 on Steel, Water. | 1 |
 | Sand Tomb | Terra | Físico | 35 | 85 | 16 | 0 | 1 alvo | Traps and damages the target for 4-5 turns. | 23 |
 | Sandstorm | Pedra | Status | — | — | 8 | 0 | campo todo | For 5 turns, a sandstorm rages. Rock: 1.5x SpD. | 64 |
@@ -389,7 +389,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Scary Face | Normal | Status | — | 100 | 12 | 0 | 1 alvo | Lowers the target's Speed by 2. | 113 |
 | Scorching Sands | Terra | Especial | 70 | 100 | 12 | 0 | 1 alvo | 30% chance to burn the target. Thaws target. | 31 |
 | Screech | Normal | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Defense by 2. | 54 |
-| Seed Bomb | Grama | Físico | 80 | 100 | 16 | 0 | 1 alvo | No additional effect. | 52 |
+| Seed Bomb | Grama | Físico | 80 | 100 | 16 | 0 | 1 alvo | No additional effect. | 53 |
 | Seismic Toss | Lutador | Físico | — | 100 | 20 | 0 | 1 alvo | Does damage equal to the user's level. | 8 |
 | Self-Destruct | Normal | Físico | 200 | 100 | 8 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. The user faints. | 31 |
 | Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Sp. Def by 1. | 98 |
@@ -404,13 +404,13 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Shift Gear | Aço | Status | — | — | 12 | 0 | si mesmo | Raises the user's Speed by 2 and Attack by 1. | 1 |
 | Simple Beam | Normal | Status | — | 100 | 16 | 0 | 1 alvo | The target's Ability becomes Simple. | 5 |
 | Sing | Normal | Status | — | 55 | 16 | 0 | 1 alvo | Causes the target to fall asleep. | 7 |
-| Skill Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo | The user and the target trade Abilities. | 44 |
+| Skill Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo | The user and the target trade Abilities. | 45 |
 | Skitter Smack | Inseto | Físico | 70 | 90 | 12 | 0 | 1 alvo | 100% chance to lower target's Sp. Atk by 1. | 35 |
 | Sky Attack | Voador | Físico | 140 | 90 | 8 | 0 | 1 alvo (qualquer) | Charges, then hits turn 2. 30% flinch. High crit. | 13 |
 | Slack Off | Normal | Status | — | — | 8 | 0 | si mesmo | Heals the user by 50% of its max HP. | 8 |
 | Slash | Normal | Físico | 80 | 100 | 20 | 0 | 1 alvo | High critical hit ratio. | 38 |
 | Sleep Powder | Grama | Status | — | 75 | 16 | 0 | 1 alvo | Causes the target to fall asleep. | 5 |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. | 253 |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. | 254 |
 | Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo | 30% chance to poison the target. | 43 |
 | Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) | 10% chance to poison adjacent Pokemon. | 28 |
 | Smack Down | Pedra | Físico | 50 | 100 | 16 | 0 | 1 alvo | Removes the target's Ground immunity. | 41 |
@@ -421,7 +421,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. | 216 |
 | Snowscape | Gelo | Status | — | — | 8 | 0 | campo todo | For 5 turns, snow falls. Ice: 1.5x Def. | 32 |
 | Soak | Água | Status | — | 100 | 20 | 0 | 1 alvo | Changes the target's type to Water. | 10 |
-| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo | Charges turn 1. Hits turn 2. No charge in sunlight. | 85 |
+| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo | Charges turn 1. Hits turn 2. No charge in sunlight. | 86 |
 | Solar Blade | Grama | Físico | 125 | 100 | 12 | 0 | 1 alvo | Charges turn 1. Hits turn 2. No charge in sunlight. | 16 |
 | Sparkling Aria | Água | Especial | 90 | 100 | 12 | 0 | todos ao redor (inclui aliado) | The target is cured of its burn. | 1 |
 | Speed Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo | Swaps Speed stat with target. | 4 |
@@ -441,16 +441,16 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Stomping Tantrum | Terra | Físico | 75 | 100 | 12 | 0 | 1 alvo | Power doubles if the user's last move failed. | 74 |
 | Stone Axe | Pedra | Físico | 65 | 90 | 16 | 0 | 1 alvo | Sets Stealth Rock on the target's side. | 1 |
 | Stone Edge | Pedra | Físico | 100 | 80 | 8 | 0 | 1 alvo | High critical hit ratio. | 66 |
-| Stored Power | Psíquico | Especial | 20 | 100 | 12 | 0 | 1 alvo |  + 20 power for each of the user's stat boosts. | 46 |
+| Stored Power | Psíquico | Especial | 20 | 100 | 12 | 0 | 1 alvo |  + 20 power for each of the user's stat boosts. | 47 |
 | Storm Throw | Lutador | Físico | 60 | 100 | 12 | 0 | 1 alvo | Always results in a critical hit. | 6 |
 | Strength Sap | Grama | Status | — | 100 | 8 | 0 | 1 alvo | User heals HP=target's Atk stat. Lowers Atk by 1. | 5 |
 | String Shot | Inseto | Status | — | 95 | 20 | 0 | 2 adversários (área) | Lowers the foe(s) Speed by 2. | 5 |
 | Struggle Bug | Inseto | Especial | 50 | 100 | 20 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Sp. Atk by 1. | 10 |
 | Stuff Cheeks | Normal | Status | — | — | 12 | 0 | si mesmo | Fails unless a Berry is held. User eats Berry, Def +2. | 4 |
 | Stun Spore | Grama | Status | — | 75 | 20 | 0 | 1 alvo | Paralyzes the target. | 6 |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. | 253 |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. | 254 |
 | Sucker Punch | Sombrio | Físico | 70 | 100 | 8 | +1 | 1 alvo | Usually goes first. Fails if target is not attacking. | 40 |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. | 182 |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. | 183 |
 | Super Fang | Normal | Físico | — | 90 | 12 | 0 | 1 alvo | Does damage equal to 1/2 target's current HP. | 15 |
 | Supercell Slam | Elétrico | Físico | 100 | 95 | 16 | 0 | 1 alvo | User is hurt by 50% of its max HP if it misses. | 11 |
 | Superpower | Lutador | Físico | 120 | 100 | 8 | 0 | 1 alvo | Lowers the user's Attack and Defense by 1. | 63 |
@@ -461,12 +461,12 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Sweet Scent | Normal | Status | — | 100 | 20 | 0 | 2 adversários (área) | Lowers the foe(s) evasiveness by 2. | 16 |
 | Switcheroo | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo | User switches its held item with the target's. | 19 |
 | Swords Dance | Normal | Status | — | — | 20 | 0 | si mesmo | Raises the user's Attack by 2. | 82 |
-| Synthesis | Grama | Status | — | — | 8 | 0 | si mesmo | Heals the user by a weather-dependent amount. | 17 |
+| Synthesis | Grama | Status | — | — | 8 | 0 | si mesmo | Heals the user by a weather-dependent amount. | 18 |
 | Syrup Bomb | Grama | Especial | 60 | 90 | 12 | 0 | 1 alvo | Target's Speed is lowered by 1 stage for 3 turns. | 1 |
 | Tail Slap | Normal | Físico | 25 | 85 | 12 | 0 | 1 alvo | Hits 2-5 times in one turn. | 4 |
 | Tailwind | Voador | Status | — | — | 16 | 0 | seu lado | For 4 turns, allies' Speed is doubled. | 26 |
 | Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Target can't use status moves its next 3 turns. | 101 |
-| Tearful Look | Normal | Status | — | — | 20 | 0 | 1 alvo | Lowers the target's Attack and Sp. Atk by 1. | 6 |
+| Tearful Look | Normal | Status | — | — | 20 | 0 | 1 alvo | Lowers the target's Attack and Sp. Atk by 1. | 7 |
 | Teatime | Normal | Status | — | — | 12 | 0 | campo todo | All active Pokemon consume held Berries. | 1 |
 | Teeter Dance | Normal | Status | — | 100 | 20 | 0 | todos ao redor (inclui aliado) | Confuses adjacent Pokemon. | 6 |
 | Temper Flare | Fogo | Físico | 75 | 100 | 12 | 0 | 1 alvo | Power doubles if the user's last move failed. | 24 |
@@ -488,10 +488,10 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Toxic | Veneno | Status | — | 90 | 12 | 0 | 1 alvo | Badly poisons the target. Poison types can't miss. | 32 |
 | Toxic Spikes | Veneno | Status | — | — | 20 | 0 | lado adversário | Poisons grounded foes on switch-in. Max 2 layers. | 27 |
 | Toxic Thread | Veneno | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Speed by 2 and poisons it. | 1 |
-| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to raise the user's Speed by 1. | 102 |
+| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to raise the user's Speed by 1. | 103 |
 | Transform | Normal | Status | — | — | 12 | 0 | 1 alvo | Copies target's stats, moves, types, and Ability. | 1 |
 | Tri Attack | Normal | Especial | 80 | 100 | 12 | 0 | 1 alvo | 20% chance to paralyze or burn or freeze target. | 14 |
-| Trick | Psíquico | Status | — | 100 | 12 | 0 | 1 alvo | User switches its held item with the target's. | 52 |
+| Trick | Psíquico | Status | — | 100 | 12 | 0 | 1 alvo | User switches its held item with the target's. | 53 |
 | Trick Room | Psíquico | Status | — | — | 8 | -7 | campo todo | Goes last. For 5 turns, turn order is reversed. | 42 |
 | Trick-or-Treat | Fantasma | Status | — | 100 | 20 | 0 | 1 alvo | Adds Ghost to the target's type(s). | 1 |
 | Triple Arrows | Lutador | Físico | 90 | 100 | 12 | 0 | 1 alvo | High crit. Target: 50% -1 Defense, 30% flinch. | 1 |
@@ -516,7 +516,7 @@ PP já está no sistema do Champions. Só aparecem golpes que algum Pokémon leg
 | Wide Guard | Pedra | Status | — | — | 12 | +3 | seu lado | Protects allies from multi-target moves this turn. | 21 |
 | Wild Charge | Elétrico | Físico | 90 | 100 | 16 | 0 | 1 alvo | Has 1/4 recoil. | 31 |
 | Will-O-Wisp | Fogo | Status | — | 85 | 16 | 0 | 1 alvo | Burns the target. | 45 |
-| Wish | Normal | Status | — | — | 8 | 0 | si mesmo | Next turn, 50% of the user's max HP is restored. | 26 |
+| Wish | Normal | Status | — | — | 8 | 0 | si mesmo | Next turn, 50% of the user's max HP is restored. | 27 |
 | Wonder Room | Psíquico | Status | — | — | 12 | 0 | campo todo | For 5 turns, all Defense and Sp. Def stats switch. | 32 |
 | Wood Hammer | Grama | Físico | 120 | 100 | 16 | 0 | 1 alvo | Has 33% recoil. | 7 |
 | Worry Seed | Grama | Status | — | 100 | 12 | 0 | 1 alvo | The target's Ability becomes Insomnia. | 11 |
