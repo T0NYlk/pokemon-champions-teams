@@ -16,7 +16,7 @@ Base de dados completa e sempre atualizada do **Pokémon Champions** (regulaçã
 | `meta/uso-showdown.md` | Uso, itens, golpes, spreads e parceiros mais comuns no Showdown | Automático, mensal |
 | `meta/meta-atual.md`, `meta/patches.md` | Análise do meta e histórico de patches | Claude, mensal |
 | `times/` | Um documento completo (estilo Cybertron) para cada time finalizado | Claude, quando o time fica pronto |
-| `calc/` | Calculadora de dano e otimizador de spread (motor oficial do Smogon/Showdown, modo Champions) | Automático, toda segunda |
+| `calc/` | Calculadora de dano, otimizador de spread e conferência de set (`checar`: o Pokémon aprende o golpe?), com o motor oficial do Smogon/Showdown em modo Champions | Automático, toda segunda |
 | `docs/` | Regras, mecânicas, modelo de apresentação de time, tipos de pedido, fundamentos | Manual |
 | `INSTRUCOES-DO-PROJETO.md` | Texto das instruções do Projeto no claude.ai | Manual |
 
@@ -30,7 +30,7 @@ Conferência feita em 05/12/2026: os learnsets bateram 100% com o Champions Pok�
 
 ## Atualização
 
-- **Toda segunda-feira** o GitHub Actions baixa o Showdown, regenera `data/` e `meta/uso-showdown.md` e faz commit se algo mudou. Não gasta nada do Claude. Para rodar na hora: aba **Actions** → *Atualizar dados do Champions* → **Run workflow**.
-- **Uma vez por mês** uma tarefa do Claude revisa `meta/meta-atual.md` e `meta/patches.md`.
+- **Toda segunda-feira** o GitHub Actions baixa o Showdown, regenera `data/` e `meta/uso-showdown.md`, faz commit se algo mudou e reconfere todos os times de `times/`. Se um time deixou de valer, a execução falha e o GitHub avisa por e-mail. Não gasta nada do Claude. Para rodar na hora: aba **Actions** → *Atualizar dados do Champions* → **Run workflow**.
+- **Uma vez por mês** uma tarefa do Claude revisa `meta/meta-atual.md`, `meta/patches.md` e `meta/nucleos.json`, seguindo a seção *Revisão mensal do meta* do `CLAUDE.md`.
 
 O jogo muda de regulação a cada ~3 meses (patch grande x.y.0) e tem patches de correção entre elas. O Showdown costuma aplicar as mudanças em horas, então a base fica atualizada em até uma semana.
