@@ -1,18 +1,18 @@
 # Meta atual — análise (Reg M-D)
 
-> Escrito pelo Claude. Última revisão: **2026-12-17** (Reg M-D começou em 02/12/2026, ainda com poucos dados).
+> Escrito pelo Claude. Última revisão: **2026-12-17** (Reg M-D começou em 02/12/2026; dados de 2 semanas).
 > Revisado todo mês pela tarefa automática e quando sai patch ou regulação nova.
 > Números de uso completos e automáticos: `meta/uso-showdown.md`. Para o meta da semana, consulte o Pikalytics na hora.
 
 ## Situação
 
-- **Aviso da revisão de 17/12/2026:** Pikalytics, Serebii, Wisp Coach, Victory Road e Oakalytics não puderam ser acessados (domínios bloqueados na rede da tarefa). Uma busca geral não achou patch posterior ao 1.3.0 nem regulação nova. Os números abaixo são os de 05 a 11/12; nada foi inventado. `data/` (Showdown de 17/12, M-D) não mudou de regulação.
+- **Revisão de 17/12/2026:** Pikalytics e Serebii acessados; o Serebii não lista patch posterior ao 1.3.0 e nenhuma regulação nova foi anunciada (a M-D vai até 03/03/2027). Wisp Coach: só a descrição da página era acessível (ranking é pago), então a seção do Wisp segue a de 07/12. Oakalytics: o guia M-D mais novo é o de 07/12 (sem números novos). `data/` (Showdown de 17/12) segue na M-D.
 
 - **Regulação:** M-D, de 02/12/2026 (02:00 UTC) a 03/03/2027 (01:59 UTC). Temporada ranked M-9 vai de 02/12/2026 a 06/01/2027.
 - **O que entrou:** 24 Pokémon (Grumpig, Flygon, Zangoose, Seviper, Kecleon, Regirock, Regice, Registeel, Latias, Latios, Porygon-Z, Heatran, Regigigas, Cryogonal, Cobalion, Terrakion, Virizion, Greninja-Bond, Regieleki, Regidrago, Grafaiai, Flamigo, Dondozo, Tatsugiri), 4 Megas (Latias, Latios, Heatran, Tatsugiri) e 8 itens (Choice Band, Choice Specs, Assault Vest, Weakness Policy, Mirror Herb, Flame Orb, Toxic Orb, Adrenaline Orb).
-- **Amostra:** 3 dias de formato. Tudo abaixo é tendência inicial, não meta consolidado.
+- **Amostra:** 2 semanas de formato. Ainda é tendência, não meta consolidado.
 
-## Primeiros números da M-D (Pikalytics, 05/12/2026, 9.056 jogos no Showdown)
+## Primeiros números da M-D (histórico; Pikalytics, 05/12/2026, 9.056 jogos no Showdown)
 
 Ordem de uso (do mais usado ao menos), com taxa de vitória:
 
@@ -49,6 +49,20 @@ Ordem de uso (do mais usado ao menos), com taxa de vitória:
 **Mais levados quando estão no time:** Pelipper 84%, Archaludon 79%, Whimsicott 77%, Regidrago 77%, Dondozo 76%, Tatsugiri 76%.
 
 **Time campeão mais recente:** Sneasler, Rillaboom, Mega Salamence, Heatran, Mega Raichu Y, Primarina (12-0, torneio "Covert Cloak Champions #1").
+
+## Pikalytics, tier list de 16/12/2026 (51.989 partidas do Showdown, 02 a 16/12, mais 6.240 times de torneio)
+
+Uso = % dos times; vitória = quando levado.
+
+| Tier | Pokémon (uso / vitória) |
+|---|---|
+| S | Rillaboom (52,9% / 50,2%), Sneasler (40,3% / 50,8%), Heatran (31% / 50%) |
+| A | Regidrago (21,7% / **54,1%**), Basculegion (27,6% / 51,7%), Whimsicott (20,9% / 50,9%), Kingambit (16,1% / 53,6%), Raichu (16,7% / 50,7%), Froslass (18,6% / 50,6%), Primarina (16,5% / 50,5%), Garchomp (19,7% / 48,3%) |
+| B | Incineroar (23,7% / 48,6%), Regieleki (17,7% / 47,3%), Charizard (14% / 50,1%), Farigiraf (12,5% / 52%), Salamence (15,5% / 50,4%), Staraptor (9,5% / 51,3%), Pelipper (9,1% / 51,3%), Golisopod (3,7% / **57,5%**, subiu), Latias (6% / 46,7%, caiu) |
+
+**Aberturas (amostra):** Kingambit + Salamence 66,7% (273 jogos), Golisopod + Pelipper 65,8% (234), Basculegion + Pelipper 64,7% (334), Froslass + Kingambit 64,4% (303), Ninetales-Alola + Raichu 64% (297), Regidrago + Sneasler 61,9% (831, a de maior amostra).
+
+**Mudanças da semana 3 vs 2:** sobem Golisopod, Sinistcha, Flamigo; caem Latias, Dragapult, Zangoose. Regieleki é levado em só 45,3% das vezes em que está no time; Annihilape vence 45,2% levado e 54,6% quando fica no banco.
 
 ## Atualização de 07 a 11/12/2026: uso não é vitória
 
@@ -113,6 +127,7 @@ O Wisp Coach (wispcoach.com) é uma IA que joga a M-D e evoluiu times em 170 mil
 
 ## O que acompanhar
 
-- Primeira tier list da M-D com resultados de torneio (prevista para 09/12/2026).
+- Golisopod (57,5%) e o lead Kingambit + Salamence: confirmar se a vitória se mantém com mais amostra.
+- Nova regulação esperada em março de 2027.
 - Se Heatran continuar no top 2, usuários de Earth Power e Close Combat sobem.
 - Se Regidrago dominar, Fadas (Mega Floette, Sylveon, Whimsicott) e Icy Wind sobem.
