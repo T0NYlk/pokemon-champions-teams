@@ -9,6 +9,7 @@
  *   node calc/calc.js dano   <arquivo.json | 'json'>
  *   node calc/calc.js spread <arquivo.json | 'json'>
  *   node calc/calc.js stats  <arquivo.json | 'json'>
+ *   node calc/calc.js checar "Incineroar: Knock Off, Fake Out"   (aprende? habilidade/item valem?)
  * Formato dos JSON: calc/README.md
  */
 'use strict';
@@ -57,6 +58,80 @@ function checkSP(sp, label) {
 }
 
 const toId = s => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
+
+// ---------------------------------------------------------------- legalidade (dados do repositório)
+// O motor conhece todos os Pokémon, golpes e habilidades do Champions, mas não sabe quem aprende o quê
+// nem o que vale na regulação atual. Isso vem de data/json (gerado do Showdown toda segunda).
+let LEGAL = null;
+function legal() {
+  if (LEGAL) return LEGAL;
+  const dir = path.join(__dirname, '..', 'data', 'json');
+  const poke = JSON.parse(fs.readFileSync(path.join(dir, 'pokemon.json'), 'utf8'));
+  const items = JSON.parse(fs.readFileSync(path.join(dir, 'items.json'), 'utf8'));
+  const forms = new Map();
+  for (const sp of poke.pokemon) {
+    const naoMega = sp.forms.filter(f => !f.is_mega);
+    const golpesDaEspecie = new Set(naoMega.flatMap(f => f.learnset));
+    const habBase = new Set(naoMega.flatMap(f => f.abilities.map(a => toId(a.name))));
+    for (const f of sp.forms) {
+      const learn = new Set(f.learnset.length ? f.learnset : golpesDaEspecie);
+      const hab = new Set(f.abilities.map(a => toId(a.name)));
+      if (f.is_mega) habBase.forEach(h => hab.add(h)); // aceita a habilidade de antes de Mega Evoluir
+      forms.set(toId(f.name), {nome: f.name, learn, hab, habNomes: f.abilities.map(a => a.name)});
+    }
+  }
+  LEGAL = {forms, items: new Set(Object.keys(items)), regulacao: poke.regulation};
+  return LEGAL;
+}
+
+function acharForma(nome) {
+  const L = legal();
+  const k = toId(nome);
+  if (L.forms.has(k)) return L.forms.get(k);
+  // formas só cosméticas (ex.: Tatsugiri-Droopy) -> espécie base
+  const base = String(nome).includes('-') ? toId(String(nome).replace(/-[^-]*$/, '')) : null;
+  return base && L.forms.has(base) ? L.forms.get(base) : null;
+}
+
+// Devolve a lista de avisos (vazia se o set é legal). Não bloqueia o cálculo: contas hipotéticas continuam possíveis.
+function avisosDoSet(set, golpes, label) {
+  if (!set || !set.species) return [];
+  let L;
+  try { L = legal(); } catch (e) { return []; }
+  const f = acharForma(set.species);
+  const quem = label ? `${label} ${set.species}` : set.species;
+  if (!f) return [`${quem} não é legal na Reg ${L.regulacao}`];
+  const av = [];
+  for (const g of golpes || []) {
+    const nome = typeof g === 'string' ? g : g && g.name;
+    if (nome && !f.learn.has(toId(nome))) av.push(`${quem} NÃO aprende ${nome} no Champions`);
+  }
+  if (set.ability && !f.hab.has(toId(set.ability))) {
+    av.push(`${quem} não tem a habilidade ${set.ability} (tem: ${f.habNomes.join(', ')})`);
+  }
+  if (set.item && !L.items.has(toId(set.item))) av.push(`o item ${set.item} não existe na Reg ${L.regulacao}`);
+  return av;
+}
+
+function cmdChecar(input) {
+  // aceita "Incineroar: Knock Off, Fake Out", {species, golpes, ability, item} ou uma lista deles
+  const list = typeof input === 'string' ? input.split(';').map(x => x.trim()).filter(Boolean) : (Array.isArray(input) ? input : [input]);
+  return list.map(x => {
+    let set = x;
+    if (typeof x === 'string') {
+      const [sp, resto] = x.split(':');
+      set = {species: sp.trim(), golpes: (resto || '').split(',').map(g => g.trim()).filter(Boolean)};
+    }
+    const golpes = set.golpes || set.moves || [];
+    const f = acharForma(set.species);
+    const out = {pokemon: set.species, legal_na_regulacao: !!f};
+    if (f && golpes.length) out.golpes = Object.fromEntries(golpes.map(g => [g, f.learn.has(toId(g)) ? 'aprende' : 'NÃO aprende']));
+    const av = avisosDoSet(set, golpes);
+    out.ok = av.length === 0;
+    if (av.length) out.avisos = av;
+    return out;
+  });
+}
 
 const STATUS = {psn: 'psn', tox: 'tox', brn: 'brn', par: 'par', slp: 'slp', frz: 'frz',
   envenenado: 'psn', queimado: 'brn', paralisado: 'par'};
@@ -263,6 +338,14 @@ function cmdDano(input) {
     let txt = `${koText(res)} — condições: ${res.condicoes.join('; ')}.`;
     if (res.sem_condicoes) txt += ` SEM ${situ.join(', ')}: ${koText(res.sem_condicoes)}.`;
     if (res.outra_forma_defensor) txt += ` Contra ${res.outra_forma_defensor.forma}: ${koText(res.outra_forma_defensor)}.`;
+    const atk = c.atacante || c.attacker;
+    const mv = c.golpe || c.move;
+    const avisos = [...avisosDoSet(atk, [typeof mv === 'string' ? mv : mv && mv.name], 'atacante'),
+      ...avisosDoSet(d, [], 'defensor')];
+    if (avisos.length) {
+      res.avisos = avisos;
+      txt = `⚠️ SET ILEGAL: ${avisos.join('; ')}. ` + txt;
+    }
     res.texto_para_o_time = txt;
     out.push(res);
   }
@@ -595,6 +678,11 @@ function cmdSpread(input) {
     });
   }
   resultados.sort((a, b) => (b.possivel - a.possivel));
+  const avisos = [
+    ...avisosDoSet(base, metas.filter(m => m.tipo === 'nocautear').map(m => m.golpe), 'seu'),
+    ...metas.filter(m => m.tipo === 'aguentar').flatMap(m => avisosDoSet(m.atacante, [m.golpe], 'atacante')),
+  ];
+  if (avisos.length) return {avisos: [...new Set(avisos)], resultados};
   return resultados;
 }
 
@@ -608,9 +696,10 @@ function main() {
     else if (cmd === 'stats') out = statsOf(readInput(arg));
     else if (cmd === 'meta') out = cmdMeta(readInput(arg));
     else if (cmd === 'nucleos') out = cmdNucleos(readInput(arg));
+    else if (cmd === 'checar') out = cmdChecar(arg && !arg.trim().startsWith('{') && !arg.trim().startsWith('[') && !fs.existsSync(arg) ? arg : readInput(arg));
     else if (cmd === 'velocidade') out = cmdVelocidade(arg && !arg.trim().startsWith('{') && !arg.trim().startsWith('[') && !fs.existsSync(arg) ? arg.split(',').map(s => s.trim()) : readInput(arg));
     else {
-      console.log('Uso: node calc/calc.js <dano|spread|stats|velocidade|meta|nucleos> <arquivo.json | json>. Veja calc/README.md');
+      console.log('Uso: node calc/calc.js <dano|spread|stats|velocidade|meta|nucleos|checar> <arquivo.json | json>. Veja calc/README.md');
       process.exit(1);
     }
     console.log(JSON.stringify(out, null, 2));
@@ -621,4 +710,4 @@ function main() {
 }
 
 if (require.main === module) main();
-module.exports = {cmdDano, cmdSpread, cmdVelocidade, cmdMeta, cmdNucleos, statsOf, calc, describe, damageRange};
+module.exports = {cmdDano, cmdChecar, avisosDoSet, cmdSpread, cmdVelocidade, cmdMeta, cmdNucleos, statsOf, calc, describe, damageRange};

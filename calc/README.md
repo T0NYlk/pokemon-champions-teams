@@ -7,6 +7,7 @@ node calc/calc.js dano   '<json>'      # ou caminho de um arquivo .json
 node calc/calc.js spread '<json>'
 node calc/calc.js stats  '<json>'
 node calc/calc.js velocidade "Incineroar, Primarina"   # faixa de velocidade, forma normal e Mega
+node calc/calc.js checar "Incineroar: Knock Off, Fake Out"   # aprende? (várias: separe com ;)
 node calc/test.js                      # testes
 ```
 
@@ -34,6 +35,17 @@ node calc/test.js                      # testes
 ```
 
 O padrão é Doubles: golpes em área já levam a redução de 0,75x.
+
+## `checar`: o Pokémon aprende o golpe? O set vale na regulação?
+
+```
+node calc/calc.js checar "Incineroar: Knock Off, Fake Out; Floette-Mega: Moonblast"
+node calc/calc.js checar '{"species": "Incineroar", "ability": "Intimidate", "item": "Sitrus Berry", "golpes": ["Fake Out"]}'
+```
+
+Responde em poucas linhas, sem precisar ler a ficha inteira em `data/pokemon/`: `"aprende"` ou `"NÃO aprende"` para cada golpe, e `avisos` se a habilidade não é do Pokémon, se o item não existe na regulação ou se o Pokémon não é legal. Use antes de citar qualquer golpe.
+
+Os comandos `dano` e `spread` fazem a mesma checagem: se o set for ilegal, a saída traz `avisos` e o `texto_para_o_time` começa com **⚠️ SET ILEGAL**. O cálculo sai mesmo assim (para contas hipotéticas), mas **nunca** use esse número num time.
 
 ## `dano`
 

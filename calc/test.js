@@ -125,5 +125,18 @@ const hr = nu.grupos.find(g => g.nome === 'Heatran + Rillaboom');
 ok(!!hr && hr.membros.every(m => m.resposta && m.resposta.length), 'núcleos: há respostas para Heatran + Rillaboom', hr && hr.membros.map(m => m.ameaca));
 ok(Array.isArray(nu.sem_ohko_garantido), 'núcleos: lista quem fica sem OHKO garantido', nu.sem_ohko_garantido);
 
+// 11. Legalidade: golpe que não aprende, habilidade errada, Mega herda os golpes da forma de origem
+const {cmdChecar} = require('./calc.js');
+const ch = cmdChecar('Incineroar: Knock Off, Fake Out');
+ok(ch[0].golpes['Knock Off'] === 'NÃO aprende' && ch[0].golpes['Fake Out'] === 'aprende' && !ch[0].ok,
+  'checar: Incineroar não aprende Knock Off, aprende Fake Out', ch[0].golpes);
+const hab = cmdChecar({species: 'Incineroar', ability: 'Huge Power', golpes: []});
+ok(!hab[0].ok && /Huge Power/.test(hab[0].avisos[0]), 'checar: habilidade que o Pokémon não tem', hab[0].avisos);
+const fl = cmdChecar('Floette-Mega: Moonblast, Protect');
+ok(fl[0].ok, 'checar: Mega Floette aprende os golpes da Floette-Eternal', fl[0].golpes);
+const ilegal = cmdDano({atacante: {species: 'Incineroar'}, defensor: def, golpe: 'Knock Off'});
+ok(ilegal[0].avisos && /^⚠️ SET ILEGAL/.test(ilegal[0].texto_para_o_time), 'dano: avisa set ilegal na frase do time', ilegal[0].avisos);
+ok(!d[0].avisos, 'dano: set legal não gera aviso');
+
 console.log(falhas ?`\n${falhas} teste(s) falharam` : '\nTodos os testes passaram');
 process.exit(falhas ? 1 : 0);
