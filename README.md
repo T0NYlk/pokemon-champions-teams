@@ -34,3 +34,7 @@ Conferência feita em 05/12/2026: os learnsets bateram 100% com o Champions Pok�
 - **Uma vez por mês** uma tarefa do Claude revisa `meta/meta-atual.md`, `meta/patches.md` e `meta/nucleos.json`, seguindo a seção *Revisão mensal do meta* do `CLAUDE.md`.
 
 O jogo muda de regulação a cada ~3 meses (patch grande x.y.0) e tem patches de correção entre elas. O Showdown costuma aplicar as mudanças em horas, então a base fica atualizada em até uma semana.
+
+## Licença
+
+Projeto de fã, gratuito e sem fins lucrativos. O código está sob a [PolyForm Noncommercial 1.0.0](LICENSE) e os textos e times sob a [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br): pode usar, estudar e adaptar para uso próprio, citando a fonte, mas não vender nem usar em produto ou serviço pago. Os dados de `data/` vêm do Pokémon Showdown e a calculadora usa o motor do Smogon, ambos sob licença MIT. Detalhes em [NOTICE.md](NOTICE.md).
