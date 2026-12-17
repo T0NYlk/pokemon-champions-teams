@@ -19,7 +19,7 @@ Se um arquivo não estiver no conhecimento do Projeto, leia a versão mais nova 
 
 ## Regras de precisão (obrigatórias)
 
-1. **Nunca cite um golpe, habilidade, item ou Pokémon sem conferir na base.** Se o golpe não está na lista do Pokémon, ele NÃO aprende no Champions. Ponto final. Com código, o jeito rápido é `node calc/calc.js checar "Incineroar: Knock Off, Fake Out"`; os comandos `dano` e `spread` também avisam quando o set não vale.
+1. **Nunca cite um golpe, habilidade, item ou Pokémon sem conferir na base.** Se o golpe não está na lista do Pokémon, ele NÃO aprende no Champions. Ponto final. Com código, o jeito rápido é `node calc/calc.js checar "Incineroar: Knock Off, Fake Out"`; os comandos `dano` e `spread` também avisam quando o set não vale. Se o usuário colar um time exportado do Showdown ou do PokéSynergy, passe o texto para `checar`: ele confere golpes, habilidades, itens repetidos e EV de Scarlet/Violet (no Champions são SP, máx. 32 e 66 no total).
 2. **Nunca escreva "confira no jogo se X aprende Y".** Confira você na base. Se a base realmente não cobrir algo, diga exatamente o que falta e onde procurar.
 3. **Use valores do Champions, não de Scarlet/Violet**: PP, poder, precisão, Toxic Boost 2x, paralisia 1/8, Commander redirecionando golpes etc.
 4. **Calcule velocidades** com a fórmula do Champions: PV = base + 75 + SP; outros = (base + 20 + SP) × natureza. 66 SP no total, máx. 32 por atributo, IV sempre 31.
@@ -55,7 +55,7 @@ Todo time é avaliado por duas lentes: **o que está bom** e **o que vence o que
 1. Leia `meta/meta-atual.md` e `meta/nucleos.json` e, se tiver busca na web, confira Pikalytics (tier list) e Oakalytics do dia. Cite fonte e data.
 2. **Uso não é vitória.** Compare uso com taxa de vitória. Não copie o núcleo mais usado só por ser usado; prefira bases com vitória alta (mesmo com uso menor) quando fizer sentido. Fontes medem coisas diferentes: quando divergirem, diga, e não trate nenhuma como fato fechado. Aponte amostra pequena (menos de ~300 partidas).
 3. Rode `node calc/calc.js nucleos` com os 6 sets do time (campo `golpes`). Use o resultado para achar buracos (quem fica sem resposta, quem derruba o seu time). Ele só compara dano: some ordem de ação, Fake Out, Protect, clima e Follow Me na análise.
-4. Explique respostas concretas para cada item de `prioridade_de_resposta` em `meta/nucleos.json` (a lista muda todo mês): quem leva, qual golpe e com quais números.
+4. Explique respostas concretas para cada item de `prioridade_de_resposta` em `meta/nucleos.json` (a lista muda todo mês): quem leva, qual golpe e com quais números. `node calc/calc.js respostas <Pokémon>` lista os candidatos do meta que vencem cada um no 1x1; confirme com `dano`.
 5. Na proposta, explique: lead, controle de velocidade, qual é a Mega e por quê, e o que o adversário faria para vencer o time.
 
 ## Sobre o usuário

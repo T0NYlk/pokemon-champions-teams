@@ -8,6 +8,8 @@ node calc/calc.js spread '<json>'
 node calc/calc.js stats  '<json>'
 node calc/calc.js velocidade "Incineroar, Primarina"   # faixa de velocidade, forma normal e Mega
 node calc/calc.js checar "Incineroar: Knock Off, Fake Out"   # aprende? (várias: separe com ;)
+node calc/calc.js checar time.txt                          # time colado do Showdown/PokéSynergy
+node calc/calc.js respostas Rillaboom                      # quem do meta vence a ameaça no 1x1
 node calc/test.js                      # testes
 ```
 
@@ -45,7 +47,20 @@ node calc/calc.js checar '{"species": "Incineroar", "ability": "Intimidate", "it
 
 Responde em poucas linhas, sem precisar ler a ficha inteira em `data/pokemon/`: `"aprende"` ou `"NÃO aprende"` para cada golpe, e `avisos` se a habilidade não é do Pokémon, se o item não existe na regulação ou se o Pokémon não é legal. Use antes de citar qualquer golpe.
 
+Também aceita o **time exportado do Showdown ou do PokéSynergy** (o texto com `@ Item`, `Ability:`, `EVs:` e `- golpe`), colado entre aspas ou salvo num arquivo `.txt`. Além do learnset, ele avisa:
+- valores que parecem **EV de Scarlet/Violet** (252/508): no Champions são SP, máx. 32 por atributo e 66 no total;
+- **Item Clause** e **Species Clause** (item ou espécie repetida no time).
+
 Os comandos `dano` e `spread` fazem a mesma checagem: se o set for ilegal, a saída traz `avisos` e o `texto_para_o_time` começa com **⚠️ SET ILEGAL**. O cálculo sai mesmo assim (para contas hipotéticas), mas **nunca** use esse número num time.
+
+## `respostas`: quem vence uma ameaça do meta?
+
+```
+node calc/calc.js respostas Rillaboom
+node calc/calc.js respostas '{"ameaca": "Regidrago", "quantos": 5, "campo": {"weather": "Rain"}}'
+```
+
+Usa o set do meta da ameaça (`meta/meta-sets.json`) e testa cada set do meta contra ela: o melhor golpe de cada lado, quem age primeiro e se ganha o 1x1 de dano. Devolve as `respostas` (até 10) e quem pressiona mas perde o 1x1 (`pressionam_mas_perdem_o_1x1`). Só conta dano e velocidade (sem Protect, Fake Out, Intimidate ou parceiro): serve para achar candidatos a counter, que depois você confere com `dano`. Para uma ameaça que não está no meta, passe o set em `"set"`.
 
 ## `dano`
 

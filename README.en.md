@@ -29,6 +29,8 @@ The explanations, team write-ups and instructions are in Brazilian Portuguese. M
 
 ```
 node calc/calc.js checar "Incineroar: Knock Off, Fake Out"
+node calc/calc.js checar team.txt        # a team exported from Showdown or PokéSynergy
+node calc/calc.js respostas Rillaboom    # which meta sets beat this threat 1v1
 node calc/calc.js velocidade "Incineroar"
 ```
 

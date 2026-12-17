@@ -138,5 +138,32 @@ const ilegal = cmdDano({atacante: {species: 'Incineroar'}, defensor: def, golpe:
 ok(ilegal[0].avisos && /^⚠️ SET ILEGAL/.test(ilegal[0].texto_para_o_time), 'dano: avisa set ilegal na frase do time', ilegal[0].avisos);
 ok(!d[0].avisos, 'dano: set legal não gera aviso');
 
+// 12. Colar o time exportado do Showdown/PokéSynergy, EV de SV e Item Clause
+const {lerPaste, cmdRespostas} = require('./calc.js');
+const paste = `Incineroar @ Sitrus Berry
+Ability: Intimidate
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Fake Out
+- Parting Shot
+
+Kingambit @ Sitrus Berry
+Ability: Defiant
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Kowtow Cleave
+- Sucker Punch`;
+const lp = lerPaste(paste);
+ok(lp.length === 2 && lp[0].species === 'Incineroar' && lp[1].golpes.length === 2, 'paste: lê 2 Pokémon com golpes', lp);
+const cp = cmdChecar(paste);
+ok(cp[0].avisos && cp[0].avisos.some(a => /Scarlet\/Violet/.test(a)), 'paste: avisa EV de Scarlet/Violet', cp[0].avisos);
+ok(cp[1].ok, 'paste: Kingambit com 66 SP é legal', cp[1]);
+ok(cp.some(x => x.time && x.avisos.some(a => /Item Clause/.test(a))), 'paste: avisa item repetido');
+
+// 13. Respostas a uma ameaça do meta
+const rs = cmdRespostas({ameaca: 'Rillaboom', quantos: 5});
+ok(rs.respostas.length === 5 && !rs.erros, 'respostas: devolve 5 respostas sem erro', rs.erros);
+ok(rs.respostas.every(r => r.ganha_no_1x1_de_dano), 'respostas: as primeiras ganham o 1x1', rs.respostas.map(r => r.resposta));
+
 console.log(falhas ?`\n${falhas} teste(s) falharam` : '\nTodos os testes passaram');
 process.exit(falhas ? 1 : 0);

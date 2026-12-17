@@ -46,4 +46,8 @@ Checklist que todo time precisa passar antes de ser entregue.
 - [ ] Existe resposta para Trick Room, Tailwind, Commander e Fadas.
 - [ ] `node calc/calc.js nucleos` rodado; há resposta explícita para Rillaboom, Regidrago e os núcleos de `meta/nucleos.json` → `prioridade_de_resposta`.
 - [ ] Nenhum tipo acerta 3 ou mais com dano dobrado sem resistência no time.
+- [ ] Cada ameaça do topo do meta tem ao menos 2 respostas no time (`node calc/calc.js respostas <ameaça>` ajuda a achar candidatos).
+- [ ] Prévia: para cada arquétipo comum (Trick Room, Tailwind, Sol, Chuva) existe uma escolha de 4 definida.
+- [ ] Há pelo menos uma forma de trocar com vantagem (Parting Shot, U-turn, Volt Switch, Eject Button ou Fake Out + troca).
+- [ ] Há resposta para o clima do adversário (seu próprio clima, habilidade ou golpe que não depende dele).
 - [ ] Usou as mudanças do Champions (`data/champions-changes.md`) e não os valores de SV.

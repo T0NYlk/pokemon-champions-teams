@@ -113,10 +113,58 @@ function avisosDoSet(set, golpes, label) {
   return av;
 }
 
+// Lê um time no formato de texto do Showdown (export do Showdown, PokéSynergy, Pikalytics...):
+//   Apelido (Espécie) (M) @ Item / Ability: X / EVs: 2 HP / 32 Atk ... / Adamant Nature / - Golpe
+function lerPaste(txt) {
+  const sets = [];
+  for (const bloco of String(txt).replace(/\r/g, '').split(/\n\s*\n/)) {
+    const linhas = bloco.split('\n').map(l => l.trim()).filter(Boolean);
+    if (!linhas.length) continue;
+    let [cab, item] = linhas[0].split(' @ ');
+    cab = cab.replace(/\s*\((M|F)\)\s*$/, '').trim();
+    const m = cab.match(/\(([^()]+)\)\s*$/);
+    const set = {species: m ? m[1].trim() : cab, golpes: []};
+    if (item) set.item = item.trim();
+    for (const l of linhas.slice(1)) {
+      if (/^ability:/i.test(l)) set.ability = l.replace(/^ability:\s*/i, '');
+      else if (/^(evs|sps?):/i.test(l)) {
+        const sp = Object.fromEntries(STATS.map(x => [x, 0]));
+        const nomes = {hp: 'hp', atk: 'atk', def: 'def', spa: 'spa', spd: 'spd', spe: 'spe'};
+        for (const parte of l.replace(/^[a-z]+:\s*/i, '').split('/')) {
+          const [v, st] = parte.trim().split(/\s+/);
+          const k = nomes[toId(st || '')];
+          if (k) sp[k] = parseInt(v, 10) || 0;
+        }
+        set.sp = sp;
+      } else if (/ nature$/i.test(l)) set.nature = l.replace(/ nature$/i, '');
+      else if (l.startsWith('-')) set.golpes.push(l.replace(/^-\s*/, '').split(' / ')[0].replace(/\s*\[[^\]]*\]$/, '').trim());
+    }
+    sets.push(set);
+  }
+  return sets;
+}
+
+function avisosDeSP(set) {
+  if (!set.sp) return [];
+  const sp = parseSP(set.sp);
+  const total = STATS.reduce((a, x) => a + (sp[x] || 0), 0);
+  const maior = Math.max(...STATS.map(x => sp[x] || 0));
+  if (total > MAX_TOTAL && maior > MAX_STAT) {
+    return [`${set.species}: ${total} pontos, parece EV de Scarlet/Violet (até 252/508); no Champions são SP: máx. ${MAX_STAT} por atributo e ${MAX_TOTAL} no total`];
+  }
+  const av = [];
+  if (maior > MAX_STAT) av.push(`${set.species}: SP acima de ${MAX_STAT} em algum atributo`);
+  if (total > MAX_TOTAL) av.push(`${set.species}: ${total} SP no total (máx. ${MAX_TOTAL})`);
+  return av;
+}
+
 function cmdChecar(input) {
-  // aceita "Incineroar: Knock Off, Fake Out", {species, golpes, ability, item} ou uma lista deles
-  const list = typeof input === 'string' ? input.split(';').map(x => x.trim()).filter(Boolean) : (Array.isArray(input) ? input : [input]);
-  return list.map(x => {
+  // aceita "Incineroar: Knock Off, Fake Out", {species, golpes, ability, item}, uma lista deles
+  // ou um time colado no formato do Showdown
+  const ehPaste = typeof input === 'string' && /\n\s*-\s|\n\s*ability:/i.test(input);
+  const list = ehPaste ? lerPaste(input)
+    : typeof input === 'string' ? input.split(';').map(x => x.trim()).filter(Boolean) : (Array.isArray(input) ? input : [input]);
+  const res = list.map(x => {
     let set = x;
     if (typeof x === 'string') {
       const [sp, resto] = x.split(':');
@@ -126,11 +174,20 @@ function cmdChecar(input) {
     const f = acharForma(set.species);
     const out = {pokemon: set.species, legal_na_regulacao: !!f};
     if (f && golpes.length) out.golpes = Object.fromEntries(golpes.map(g => [g, f.learn.has(toId(g)) ? 'aprende' : 'NÃO aprende']));
-    const av = avisosDoSet(set, golpes);
+    const av = [...avisosDoSet(set, golpes), ...avisosDeSP(set)];
     out.ok = av.length === 0;
     if (av.length) out.avisos = av;
     return out;
   });
+  if (list.length > 1) {
+    const esp = list.map(x => toId(typeof x === 'string' ? x.split(':')[0] : x.species).replace(/mega[xy]?$/, ''));
+    const itens = list.map(x => typeof x === 'object' && x.item ? toId(x.item) : null).filter(Boolean);
+    const clausulas = [];
+    if (new Set(esp).size !== esp.length) clausulas.push('Species Clause: espécie repetida no time');
+    if (new Set(itens).size !== itens.length) clausulas.push('Item Clause: item repetido no time');
+    if (clausulas.length) res.push({time: true, ok: false, avisos: clausulas});
+  }
+  return res;
 }
 
 const STATUS = {psn: 'psn', tox: 'tox', brn: 'brn', par: 'par', slp: 'slp', frz: 'frz',
@@ -501,6 +558,70 @@ function cmdNucleos(input) {
   };
 }
 
+// ---------------------------------------------------------------- respostas (counter picks) a uma ameaça
+// Para cada set do meta: o melhor golpe dele contra a ameaça e o pior golpe da ameaça contra ele.
+// "Ganha no 1x1 de dano" quando derruba antes de ser derrubado (conta quem é mais rápido).
+function cmdRespostas(input) {
+  if (typeof input === 'string') input = {ameaca: input};
+  const {info, sets} = metaSets(input.top || 999);
+  let alvoSet = input.set;
+  let alvoMeta = null;
+  if (!alvoSet) {
+    alvoMeta = sets.find(s => toId(s.species) === toId(input.ameaca));
+    if (!alvoMeta) throw new Error(`${input.ameaca} não tem set em meta/meta-sets.json; passe "set" com species, nature, sp, item e golpes`);
+    alvoSet = metaSetToPokemon(alvoMeta);
+  }
+  makePokemon(alvoSet, 'ameaca');
+  const golpesAlvo = alvoSet.golpes || (alvoMeta && alvoMeta.golpes_de_ataque) || [];
+  const velAlvo = speedOf(alvoSet);
+  const out = [];
+  const erros = [];
+  for (const s of sets) {
+    if (toId(s.species) === toId(alvoSet.species)) continue;
+    const eu = metaSetToPokemon(s);
+    let ataque = null, defesa = null;
+    for (const g of (s.golpes_de_ataque || [])) {
+      try {
+        const r = describe(calc(eu, alvoSet, g, input.campo));
+        if (!ataque || r.porcentagem[0] > ataque.porcentagem[0]) ataque = {golpe: g, porcentagem: r.porcentagem};
+      } catch (e) { erros.push(`${s.species}/${g}: ${e.message}`); }
+    }
+    for (const g of golpesAlvo) {
+      try {
+        const r = describe(calc(alvoSet, eu, g, input.campo));
+        if (!defesa || r.porcentagem[1] > defesa.porcentagem[1]) defesa = {golpe: g, porcentagem: r.porcentagem};
+      } catch (e) { erros.push(`${alvoSet.species}/${g}: ${e.message}`); }
+    }
+    if (!ataque || ataque.porcentagem[0] <= 0) continue;
+    const hitsDou = Math.ceil(100 / ataque.porcentagem[0]);
+    const hitsLevo = defesa && defesa.porcentagem[1] > 0 ? Math.ceil(100 / defesa.porcentagem[1]) : Infinity;
+    const vel = speedOf(eu);
+    const primeiro = vel > velAlvo ? 'ele' : vel < velAlvo ? 'ameaça' : 'empate';
+    const ganha = hitsDou < hitsLevo || (hitsDou === hitsLevo && primeiro === 'ele');
+    out.push({
+      resposta: `${s.species} (${s.nature} ${s.sp}${eu.item ? ' @ ' + eu.item : ''})`, uso: s.uso,
+      bate: `${ataque.golpe}: ${ataque.porcentagem[0]}–${ataque.porcentagem[1]}% (${faixa(...ataque.porcentagem)})`,
+      apanha: defesa ? `${defesa.golpe}: ${defesa.porcentagem[0]}–${defesa.porcentagem[1]}% (${faixa(...defesa.porcentagem)})` : 'nada',
+      _min: ataque.porcentagem[0],
+      velocidade: `${vel} x ${velAlvo} (${primeiro === 'ele' ? 'age antes' : primeiro === 'ameaça' ? 'age depois' : 'empate'})`,
+      ganha_no_1x1_de_dano: ganha, _ordem: [ganha ? 0 : 1, hitsDou, -(hitsLevo === Infinity ? 99 : hitsLevo), -(s.uso || 0)],
+    });
+  }
+  out.sort((a, b) => { for (let i = 0; i < 4; i++) if (a._ordem[i] !== b._ordem[i]) return a._ordem[i] - b._ordem[i]; return 0; });
+  const pressionam = out.filter(o => !o.ganha_no_1x1_de_dano && o._min >= 50).slice(0, 5);
+  out.forEach(o => { delete o._ordem; delete o._min; });
+  const n = input.quantos || 10;
+  return {
+    ameaca: `${formLabel(alvoSet.species)} (${alvoSet.nature || 'Hardy'} ${typeof alvoSet.sp === 'string' ? alvoSet.sp : JSON.stringify(alvoSet.sp || {})}${alvoSet.item ? ' @ ' + alvoSet.item : ''})`,
+    velocidade: velAlvo,
+    base_do_meta: `${sets.length} sets de meta/meta-sets.json (${info.formato}, ${info.mes})` + (info.aviso ? ' — ATENÇÃO: ' + info.aviso : ''),
+    nota: 'Só dano e velocidade (sem Protect, Fake Out, Intimidate, redirecionamento ou o parceiro). Use para achar candidatos e confirme com dano.',
+    respostas: out.filter(o => o.ganha_no_1x1_de_dano).slice(0, n),
+    pressionam_mas_perdem_o_1x1: pressionam,
+    erros: erros.length ? erros.slice(0, 10) : undefined,
+  };
+}
+
 // ---------------------------------------------------------------- velocidade
 function cmdVelocidade(input) {
   const list = Array.isArray(input) ? input : (input.pokemon ? [].concat(input.pokemon) : [input]);
@@ -696,10 +817,14 @@ function main() {
     else if (cmd === 'stats') out = statsOf(readInput(arg));
     else if (cmd === 'meta') out = cmdMeta(readInput(arg));
     else if (cmd === 'nucleos') out = cmdNucleos(readInput(arg));
-    else if (cmd === 'checar') out = cmdChecar(arg && !arg.trim().startsWith('{') && !arg.trim().startsWith('[') && !fs.existsSync(arg) ? arg : readInput(arg));
+    else if (cmd === 'checar') {
+      const txt = arg && fs.existsSync(arg) ? fs.readFileSync(arg, 'utf8') : (arg || '');
+      out = cmdChecar(/^\s*[[{]/.test(txt) ? JSON.parse(txt) : txt);
+    }
+    else if (cmd === 'respostas') out = cmdRespostas(arg && !arg.trim().startsWith('{') && !fs.existsSync(arg) ? arg : readInput(arg));
     else if (cmd === 'velocidade') out = cmdVelocidade(arg && !arg.trim().startsWith('{') && !arg.trim().startsWith('[') && !fs.existsSync(arg) ? arg.split(',').map(s => s.trim()) : readInput(arg));
     else {
-      console.log('Uso: node calc/calc.js <dano|spread|stats|velocidade|meta|nucleos|checar> <arquivo.json | json>. Veja calc/README.md');
+      console.log('Uso: node calc/calc.js <dano|spread|stats|velocidade|meta|nucleos|checar|respostas> <arquivo.json | json>. Veja calc/README.md');
       process.exit(1);
     }
     console.log(JSON.stringify(out, null, 2));
@@ -710,4 +835,4 @@ function main() {
 }
 
 if (require.main === module) main();
-module.exports = {cmdDano, cmdChecar, avisosDoSet, cmdSpread, cmdVelocidade, cmdMeta, cmdNucleos, statsOf, calc, describe, damageRange};
+module.exports = {cmdDano, cmdChecar, cmdRespostas, lerPaste, avisosDoSet, cmdSpread, cmdVelocidade, cmdMeta, cmdNucleos, statsOf, calc, describe, damageRange};
