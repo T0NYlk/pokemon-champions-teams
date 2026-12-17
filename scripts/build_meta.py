@@ -59,9 +59,22 @@ fallback_note = ""
 if not found:
     # previous regulation: same year, previous letter
     reg = info["regulation"]
-    prev_letter = chr(ord(reg[-1]) - 1)
-    prev_fmt = re.sub(r"reg[a-z]{2}$", f"reg{reg[0].lower()}{prev_letter.lower()}", fmt)
-    found = find(prev_fmt)
+    prev_fmt = None
+    if reg[-1].upper() > "A":
+        prev_letter = chr(ord(reg[-1]) - 1)
+        prev_fmt = re.sub(r"reg[a-z]{2}$", f"reg{reg[0].lower()}{prev_letter.lower()}", fmt)
+        found = find(prev_fmt)
+    if not found:
+        # Reg *-A (não há letra anterior) ou anterior sem dados: usa o formato do mesmo
+        # jogo mais recente que tenha estatística
+        base = re.sub(r"reg[a-z]{2}$", "reg", fmt)
+        for m in months:
+            nomes = sorted(set(re.findall(rf'href="({re.escape(base)}[a-z]{{2}})-\d+\.json"',
+                                          get(f"{BASE}{m}/chaos/"))) - {fmt}, reverse=True)
+            if nomes:
+                prev_fmt = nomes[0]
+                found = find(prev_fmt)
+                break
     fallback_note = (f"⚠️ **A Reg {reg} ainda não tem um mês completo de estatísticas.** "
                      f"Os números abaixo são da regulação anterior ({prev_fmt}) e servem só como ponto de partida. "
                      "Para o meta desta semana, consulte Pikalytics (pikalytics.com) na hora de montar o time.\n")
