@@ -1,10 +1,12 @@
 # Meta atual — análise (Reg M-D)
 
-> Escrito pelo Claude. Última revisão: **2026-12-13** (Reg M-D começou em 02/12/2026, ainda com poucos dados).
+> Escrito pelo Claude. Última revisão: **2026-12-17** (Reg M-D começou em 02/12/2026, ainda com poucos dados).
 > Revisado todo mês pela tarefa automática e quando sai patch ou regulação nova.
 > Números de uso completos e automáticos: `meta/uso-showdown.md`. Para o meta da semana, consulte o Pikalytics na hora.
 
 ## Situação
+
+- **Aviso da revisão de 17/12/2026:** Pikalytics, Serebii, Wisp Coach, Victory Road e Oakalytics não puderam ser acessados (domínios bloqueados na rede da tarefa). Uma busca geral não achou patch posterior ao 1.3.0 nem regulação nova. Os números abaixo são os de 05 a 11/12; nada foi inventado. `data/` (Showdown de 17/12, M-D) não mudou de regulação.
 
 - **Regulação:** M-D, de 02/12/2026 (02:00 UTC) a 03/03/2027 (01:59 UTC). Temporada ranked M-9 vai de 02/12/2026 a 06/01/2027.
 - **O que entrou:** 24 Pokémon (Grumpig, Flygon, Zangoose, Seviper, Kecleon, Regirock, Regice, Registeel, Latias, Latios, Porygon-Z, Heatran, Regigigas, Cryogonal, Cobalion, Terrakion, Virizion, Greninja-Bond, Regieleki, Regidrago, Grafaiai, Flamigo, Dondozo, Tatsugiri), 4 Megas (Latias, Latios, Heatran, Tatsugiri) e 8 itens (Choice Band, Choice Specs, Assault Vest, Weakness Policy, Mirror Herb, Flame Orb, Toxic Orb, Adrenaline Orb).
