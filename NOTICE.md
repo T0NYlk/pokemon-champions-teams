@@ -7,7 +7,7 @@ Este repositório é um projeto de fã, gratuito e sem fins lucrativos. Ele tem 
 | Parte | Licença | O que pode e o que não pode |
 |---|---|---|
 | Código: `scripts/`, `calc/` (fora de `calc/vendor/`), `.github/workflows/` | [PolyForm Noncommercial 1.0.0](LICENSE) | Pode usar, estudar, copiar e modificar para uso pessoal, estudo ou hobby. **Não pode** usar em produto, site ou serviço pago, nem vender. |
-| Textos e times: `docs/`, `meta/meta-atual.md`, `meta/patches.md`, `meta/nucleos.json`, `meta/meta-sets-extra.json`, `times/`, `INSTRUCOES-DO-PROJETO.md`, `CLAUDE.md`, `README.md` | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br) | Pode compartilhar e adaptar, citando T0NYlk e este repositório. **Não pode** usar para fins comerciais. |
+| Textos e times: `docs/`, `meta/meta-atual.md`, `meta/patches.md`, `meta/nucleos.json`, `meta/meta-sets-extra.json`, `times/`, `INSTRUCOES-DO-PROJETO.md`, `CLAUDE.md`, `README.md`, `README.en.md` | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br) | Pode compartilhar e adaptar, citando T0NYlk e este repositório. **Não pode** usar para fins comerciais. |
 | `data/` (gerado) | MIT, do Pokémon Showdown (texto abaixo) | Vem dos arquivos do Pokémon Showdown e continua sob a licença dele. |
 | `meta/uso-showdown.md` (gerado) | Estatísticas públicas do Smogon (smogon.com/stats) | Números de uso publicados pelo Smogon. |
 | `calc/vendor/` (gerado) | MIT, do @smogon/calc ([texto](calc/vendor/smogon-calc/LICENSE)) | Motor de cálculo do Smogon, compilado sem mudanças. |

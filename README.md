@@ -1,5 +1,7 @@
 # Pokémon Champions: base para montar times (Ranked Doubles)
 
+*[English version](README.en.md)*
+
 Base de dados completa e sempre atualizada do **Pokémon Champions** (regulação atual do VGC/ranked Doubles), feita para montar times com o Claude sem erros do tipo "Incineroar tem Knock Off".
 
 ## O que tem aqui
