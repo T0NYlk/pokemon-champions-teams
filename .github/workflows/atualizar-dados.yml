@@ -43,3 +43,20 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "dados: atualização automática $(date -u +%Y-%m-%d) (Reg $(python3 -c "import json;print(json.load(open('data/json/meta.json'))['regulation'])"))"
           git push
+
+      # Depois do commit, para um time ilegal nunca impedir a atualização dos dados.
+      # Se algum time deixou de valer (patch, nova regulação), este passo falha e o
+      # GitHub manda e-mail; o resumo da execução diz qual time e por quê.
+      - name: Reconferir os times com os dados novos
+        run: |
+          set +e
+          python scripts/validar_time.py > "$RUNNER_TEMP/times.txt" 2>&1
+          rc=$?
+          cat "$RUNNER_TEMP/times.txt"
+          {
+            if [ $rc -eq 0 ]; then echo "### Times: todos valem"; else echo "### ⚠️ Time que deixou de valer"; fi
+            echo '```'
+            cat "$RUNNER_TEMP/times.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $rc
