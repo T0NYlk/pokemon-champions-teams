@@ -1,6 +1,6 @@
 # Grafaiai (#945)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 **Novo na Reg M-D.**
 
@@ -21,65 +21,65 @@
 
 ## Golpes que aprende no Champions (55)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Pounce | Inseto | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. _[contato]_ |
-| Skitter Smack | Inseto | Físico | 70 | 90 | 12 | 0 | 1 alvo | 100% chance to lower target's Sp. Atk by 1. _[contato]_ |
-| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | User switches out after damaging the target. _[contato]_ |
-| X-Scissor | Inseto | Físico | 80 | 100 | 16 | 0 | 1 alvo | No additional effect. _[contato, corte]_ |
-| Bite | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | 30% chance to make the target flinch. _[contato, mordida]_ |
-| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | Flings the user's item at the target. Power varies. |
-| Foul Play | Sombrio | Físico | 95 | 100 | 16 | 0 | 1 alvo | Uses target's Attack stat in damage calculation. _[contato]_ |
-| Knock Off | Sombrio | Físico | 65 | 100 | 20 | 0 | 1 alvo | 1.5x damage if foe holds an item. Removes item. _[contato]_ |
-| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Throat Chop | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | For 2 turns, the target cannot use sound moves. _[contato]_ |
-| Flatter | Sombrio | Status | — | 100 | 16 | 0 | 1 alvo | Raises the target's Sp. Atk by 1 and confuses it. |
-| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk by 2. |
-| Parting Shot | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Lowers target's Atk, Sp. Atk by 1. User switches. _[som]_ |
-| Switcheroo | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo | User switches its held item with the target's. |
-| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Target can't use status moves its next 3 turns. |
-| Low Kick | Lutador | Físico | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. _[contato]_ |
-| Low Sweep | Lutador | Físico | 65 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. _[contato]_ |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Acrobatics | Voador | Físico | 55 | 100 | 16 | 0 | 1 alvo (qualquer) | Power doubles if the user has no held item. _[contato]_ |
-| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | High critical hit ratio. _[contato, corte]_ |
-| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to raise the user's Speed by 1. _[contato]_ |
-| Dig | Terra | Físico | 80 | 100 | 12 | 0 | 1 alvo | Digs underground turn 1, strikes turn 2. _[contato]_ |
-| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
-| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo | 100% chance to lower the target's accuracy by 1. |
-| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | Has 33% recoil. _[contato]_ |
-| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | Lowers the target's HP to the user's HP. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Slash | Normal | Físico | 80 | 100 | 20 | 0 | 1 alvo | High critical hit ratio. _[contato, corte]_ |
-| Super Fang | Normal | Físico | — | 90 | 12 | 0 | 1 alvo | Does damage equal to 1/2 target's current HP. _[contato]_ |
-| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo | User switches, passing stat changes and more. |
-| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo | Uses the last move used in the battle. |
-| Doodle | Normal | Status | — | 100 | 12 | 0 | 1 adversário | User and ally's Abilities become target's Ability. |
-| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo | Target repeats its last move for its next 3 turns. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo | Copies the target's current stat stages. |
-| Scary Face | Normal | Status | — | 100 | 12 | 0 | 1 alvo | Lowers the target's Speed by 2. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Swagger | Normal | Status | — | 85 | 16 | 0 | 1 alvo | Raises the target's Attack by 2 and confuses it. |
-| Swords Dance | Normal | Status | — | — | 20 | 0 | si mesmo | Raises the user's Attack by 2. |
-| Acid Spray | Veneno | Especial | 40 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Sp. Def by 2. |
-| Cross Poison | Veneno | Físico | 70 | 100 | 20 | 0 | 1 alvo | High critical hit ratio. 10% chance to poison. _[contato, corte]_ |
-| Gunk Shot | Veneno | Físico | 120 | 80 | 8 | 0 | 1 alvo | 30% chance to poison the target. |
-| Poison Fang | Veneno | Físico | 50 | 100 | 16 | 0 | 1 alvo | 50% chance to badly poison the target. _[contato, mordida]_ |
-| Poison Jab | Veneno | Físico | 80 | 100 | 20 | 0 | 1 alvo | 30% chance to poison the target. _[contato]_ |
-| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo | 30% chance to poison the target. |
-| Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) | 10% chance to poison adjacent Pokemon. |
-| Venoshock | Veneno | Especial | 65 | 100 | 12 | 0 | 1 alvo | Power doubles if the target is poisoned. |
-| Toxic | Veneno | Status | — | 90 | 12 | 0 | 1 alvo | Badly poisons the target. Poison types can't miss. |
-| Toxic Spikes | Veneno | Status | — | — | 20 | 0 | lado adversário | Poisons grounded foes on switch-in. Max 2 layers. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Pounce | Inseto | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Skitter Smack | Inseto | Físico | 70 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| X-Scissor | Inseto | Físico | 80 | 100 | 16 | 0 | 1 alvo | _[contato, corte]_ |
+| Bite | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato, mordida]_ |
+| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo |  |
+| Foul Play | Sombrio | Físico | 95 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Knock Off | Sombrio | Físico | 65 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Throat Chop | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Flatter | Sombrio | Status | — | 100 | 16 | 0 | 1 alvo |  |
+| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo |  |
+| Parting Shot | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | _[som]_ |
+| Switcheroo | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Low Kick | Lutador | Físico | — | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Low Sweep | Lutador | Físico | 65 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Acrobatics | Voador | Físico | 55 | 100 | 16 | 0 | 1 alvo (qualquer) | _[contato]_ |
+| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | _[contato, corte]_ |
+| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Dig | Terra | Físico | 80 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo |  |
+| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo |  |
+| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Slash | Normal | Físico | 80 | 100 | 20 | 0 | 1 alvo | _[contato, corte]_ |
+| Super Fang | Normal | Físico | — | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Doodle | Normal | Status | — | 100 | 12 | 0 | 1 adversário |  |
+| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
+| Scary Face | Normal | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Swagger | Normal | Status | — | 85 | 16 | 0 | 1 alvo |  |
+| Swords Dance | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Acid Spray | Veneno | Especial | 40 | 100 | 20 | 0 | 1 alvo |  |
+| Cross Poison | Veneno | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato, corte]_ |
+| Gunk Shot | Veneno | Físico | 120 | 80 | 8 | 0 | 1 alvo |  |
+| Poison Fang | Veneno | Físico | 50 | 100 | 16 | 0 | 1 alvo | _[contato, mordida]_ |
+| Poison Jab | Veneno | Físico | 80 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) |  |
+| Venoshock | Veneno | Especial | 65 | 100 | 12 | 0 | 1 alvo |  |
+| Toxic | Veneno | Status | — | 90 | 12 | 0 | 1 alvo |  |
+| Toxic Spikes | Veneno | Status | — | — | 20 | 0 | lado adversário |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

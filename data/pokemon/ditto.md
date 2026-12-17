@@ -1,6 +1,6 @@
 # Ditto (#132)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Ditto
 
@@ -17,11 +17,11 @@
 
 ## Golpes que aprende no Champions (1)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Transform | Normal | Status | — | — | 12 | 0 | 1 alvo | Copies target's stats, moves, types, and Ability. |
+| Transform | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

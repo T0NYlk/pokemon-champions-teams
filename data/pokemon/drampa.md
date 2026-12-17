@@ -1,6 +1,6 @@
 # Drampa (#780)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Drampa
 
@@ -32,77 +32,77 @@
 
 ## Golpes que aprende no Champions (67)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | Flings the user's item at the target. Power varies. |
-| Lash Out | Sombrio | Físico | 75 | 100 | 8 | 0 | 1 alvo | 2x power if the user had a stat lowered this turn. _[contato]_ |
-| Snarl | Sombrio | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Sp. Atk by 1. _[som]_ |
-| Breaking Swipe | Dragão | Físico | 60 | 100 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Attack by 1. _[contato]_ |
-| Draco Meteor | Dragão | Especial | 130 | 90 | 8 | 0 | 1 alvo | Lowers the user's Sp. Atk by 2. |
-| Dragon Claw | Dragão | Físico | 80 | 100 | 16 | 0 | 1 alvo | No additional effect. _[contato, corte]_ |
-| Dragon Pulse | Dragão | Especial | 85 | 100 | 12 | 0 | 1 alvo (qualquer) | No additional effect. |
-| Dragon Rush | Dragão | Físico | 100 | 75 | 12 | 0 | 1 alvo | 20% chance to make the target flinch. _[contato]_ |
-| Outrage | Dragão | Físico | 120 | 100 | 12 | 0 | adversário aleatório | Lasts 2-3 turns. Confuses the user afterwards. _[contato]_ |
-| Scale Shot | Dragão | Físico | 25 | 90 | 20 | 0 | 1 alvo | Hits 2-5 times. User: -1 Def, +1 Spe after last hit. |
-| Dragon Cheer | Dragão | Status | — | — | 16 | 0 | aliado | Ally: Crit ratio +1, or +2 if ally is Dragon type. _[som]_ |
-| Dragon Dance | Dragão | Status | — | — | 20 | 0 | si mesmo | Raises the user's Attack and Speed by 1. |
-| Thunder | Elétrico | Especial | 110 | 70 | 12 | 0 | 1 alvo | 30% chance to paralyze. Can't miss in rain. |
-| Thunderbolt | Elétrico | Especial | 90 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. |
-| Thunder Wave | Elétrico | Status | — | 90 | 20 | 0 | 1 alvo | Paralyzes the target. |
-| Play Rough | Fada | Físico | 90 | 90 | 12 | 0 | 1 alvo | 10% chance to lower the target's Attack by 1. _[contato]_ |
-| Focus Blast | Lutador | Especial | 120 | 70 | 8 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Superpower | Lutador | Físico | 120 | 100 | 8 | 0 | 1 alvo | Lowers the user's Attack and Defense by 1. _[contato]_ |
-| Fire Blast | Fogo | Especial | 110 | 85 | 8 | 0 | 1 alvo | 10% chance to burn the target. |
-| Flamethrower | Fogo | Especial | 90 | 100 | 16 | 0 | 1 alvo | 10% chance to burn the target. |
-| Heat Wave | Fogo | Especial | 95 | 90 | 12 | 0 | 2 adversários (área) | 10% chance to burn the foe(s). |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Fly | Voador | Físico | 90 | 95 | 16 | 0 | 1 alvo (qualquer) | Flies up on first turn, then strikes the next turn. _[contato]_ |
-| Hurricane | Voador | Especial | 110 | 70 | 12 | 0 | 1 alvo (qualquer) | 30% chance to confuse target. Can't miss in rain. |
-| Roost | Voador | Status | — | — | 8 | 0 | si mesmo | Heals 50% HP. Flying-type removed 'til turn ends. |
-| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Sp. Def by 1. |
-| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | High critical hit ratio. _[contato, corte]_ |
-| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. _[contato]_ |
-| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo | Charges turn 1. Hits turn 2. No charge in sunlight. |
-| Bulldoze | Terra | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) | 100% chance lower adjacent Pkmn Speed by 1. |
-| Earth Power | Terra | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Earthquake | Terra | Físico | 100 | 100 | 12 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. Double damage on Dig. |
-| Stomping Tantrum | Terra | Físico | 75 | 100 | 12 | 0 | 1 alvo | Power doubles if the user's last move failed. _[contato]_ |
-| Blizzard | Gelo | Especial | 110 | 70 | 8 | 0 | 2 adversários (área) | 10% chance to freeze foe(s). Can't miss in Snow. |
-| Ice Beam | Gelo | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to freeze the target. |
-| Icy Wind | Gelo | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Speed by 1. |
-| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | 30% chance to paralyze the target. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Hyper Voice | Normal | Especial | 90 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. _[som]_ |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| Tri Attack | Normal | Especial | 80 | 100 | 12 | 0 | 1 alvo | 20% chance to paralyze or burn or freeze target. |
-| Uproar | Normal | Especial | 90 | 100 | 12 | 0 | adversário aleatório | Lasts 3 turns. Active Pokemon cannot fall asleep. _[som]_ |
-| Attract | Normal | Status | — | 100 | 16 | 0 | 1 alvo | A target of the opposite gender gets infatuated. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Glare | Normal | Status | — | 100 | 20 | 0 | 1 alvo | Paralyzes the target. |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo | Copies the target's current stat stages. |
-| Safeguard | Normal | Status | — | — | 20 | 0 | seu lado | For 5 turns, protects user's party from status. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Tickle | Normal | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack and Defense by 1. |
-| Whirlwind | Normal | Status | — | — | 20 | -6 | 1 alvo | Forces the target to switch to a random ally. |
-| Extrasensory | Psíquico | Especial | 80 | 100 | 20 | 0 | 1 alvo | 10% chance to make the target flinch. |
-| Amnesia | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Def by 2. |
-| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk and Sp. Def by 1. |
-| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, special damage to allies is halved. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | 20% chance to make the foe(s) flinch. |
-| Steel Wing | Aço | Físico | 70 | 100 | 20 | 0 | 1 alvo | 10% chance to raise the user's Defense by 1. _[contato]_ |
-| Hydro Pump | Água | Especial | 110 | 80 | 8 | 0 | 1 alvo | No additional effect. |
-| Surf | Água | Especial | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. Double damage on Dive. |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo |  |
+| Lash Out | Sombrio | Físico | 75 | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Snarl | Sombrio | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | _[som]_ |
+| Breaking Swipe | Dragão | Físico | 60 | 100 | 16 | 0 | 2 adversários (área) | _[contato]_ |
+| Draco Meteor | Dragão | Especial | 130 | 90 | 8 | 0 | 1 alvo |  |
+| Dragon Claw | Dragão | Físico | 80 | 100 | 16 | 0 | 1 alvo | _[contato, corte]_ |
+| Dragon Pulse | Dragão | Especial | 85 | 100 | 12 | 0 | 1 alvo (qualquer) |  |
+| Dragon Rush | Dragão | Físico | 100 | 75 | 12 | 0 | 1 alvo | _[contato]_ |
+| Outrage | Dragão | Físico | 120 | 100 | 12 | 0 | adversário aleatório | _[contato]_ |
+| Scale Shot | Dragão | Físico | 25 | 90 | 20 | 0 | 1 alvo |  |
+| Dragon Cheer | Dragão | Status | — | — | 16 | 0 | aliado | _[som]_ |
+| Dragon Dance | Dragão | Status | — | — | 20 | 0 | si mesmo |  |
+| Thunder | Elétrico | Especial | 110 | 70 | 12 | 0 | 1 alvo |  |
+| Thunderbolt | Elétrico | Especial | 90 | 100 | 16 | 0 | 1 alvo |  |
+| Thunder Wave | Elétrico | Status | — | 90 | 20 | 0 | 1 alvo |  |
+| Play Rough | Fada | Físico | 90 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Focus Blast | Lutador | Especial | 120 | 70 | 8 | 0 | 1 alvo |  |
+| Superpower | Lutador | Físico | 120 | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Fire Blast | Fogo | Especial | 110 | 85 | 8 | 0 | 1 alvo |  |
+| Flamethrower | Fogo | Especial | 90 | 100 | 16 | 0 | 1 alvo |  |
+| Heat Wave | Fogo | Especial | 95 | 90 | 12 | 0 | 2 adversários (área) |  |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Fly | Voador | Físico | 90 | 95 | 16 | 0 | 1 alvo (qualquer) | _[contato]_ |
+| Hurricane | Voador | Especial | 110 | 70 | 12 | 0 | 1 alvo (qualquer) |  |
+| Roost | Voador | Status | — | — | 8 | 0 | si mesmo |  |
+| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | _[contato, corte]_ |
+| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo |  |
+| Bulldoze | Terra | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) |  |
+| Earth Power | Terra | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Earthquake | Terra | Físico | 100 | 100 | 12 | 0 | todos ao redor (inclui aliado) |  |
+| Stomping Tantrum | Terra | Físico | 75 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Blizzard | Gelo | Especial | 110 | 70 | 8 | 0 | 2 adversários (área) |  |
+| Ice Beam | Gelo | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Icy Wind | Gelo | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) |  |
+| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Hyper Voice | Normal | Especial | 90 | 100 | 12 | 0 | 2 adversários (área) | _[som]_ |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Tri Attack | Normal | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Uproar | Normal | Especial | 90 | 100 | 12 | 0 | adversário aleatório | _[som]_ |
+| Attract | Normal | Status | — | 100 | 16 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Glare | Normal | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
+| Safeguard | Normal | Status | — | — | 20 | 0 | seu lado |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Tickle | Normal | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Whirlwind | Normal | Status | — | — | 20 | -6 | 1 alvo |  |
+| Extrasensory | Psíquico | Especial | 80 | 100 | 20 | 0 | 1 alvo |  |
+| Amnesia | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | **Champions:** 20% chance to make the foe(s) flinch. |
+| Steel Wing | Aço | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Hydro Pump | Água | Especial | 110 | 80 | 8 | 0 | 1 alvo |  |
+| Surf | Água | Especial | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) |  |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

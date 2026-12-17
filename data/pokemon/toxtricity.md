@@ -1,6 +1,6 @@
 # Toxtricity (#849)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Toxtricity
 
@@ -19,78 +19,78 @@
 
 ## Golpes que aprende no Champions (68)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | Flings the user's item at the target. Power varies. |
-| Payback | Sombrio | Físico | 50 | 100 | 12 | 0 | 1 alvo | Power doubles if the user moves after the target. _[contato]_ |
-| Snarl | Sombrio | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Sp. Atk by 1. _[som]_ |
-| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Throat Chop | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | For 2 turns, the target cannot use sound moves. _[contato]_ |
-| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Target can't use status moves its next 3 turns. |
-| Charge Beam | Elétrico | Especial | 50 | 90 | 12 | 0 | 1 alvo | 70% chance to raise the user's Sp. Atk by 1. |
-| Discharge | Elétrico | Especial | 80 | 100 | 16 | 0 | todos ao redor (inclui aliado) | 30% chance to paralyze adjacent Pokemon. |
-| Electro Ball | Elétrico | Especial | — | 100 | 12 | 0 | 1 alvo | More power the faster the user is than the target. |
-| Electroweb | Elétrico | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Speed by 1. |
-| Nuzzle | Elétrico | Físico | 20 | 100 | 20 | 0 | 1 alvo | 100% chance to paralyze the target. _[contato]_ |
-| Overdrive | Elétrico | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits foe(s). _[som]_ |
-| Rising Voltage | Elétrico | Especial | 70 | 100 | 20 | 0 | 1 alvo | 2x power if target is grounded in Electric Terrain. |
-| Thunder | Elétrico | Especial | 110 | 70 | 12 | 0 | 1 alvo | 30% chance to paralyze. Can't miss in rain. |
-| Thunder Fang | Elétrico | Físico | 65 | 95 | 16 | 0 | 1 alvo | 10% chance to paralyze. 10% chance to flinch. _[contato, mordida]_ |
-| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. _[contato, soco]_ |
-| Thunderbolt | Elétrico | Especial | 90 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. |
-| Volt Switch | Elétrico | Especial | 70 | 100 | 20 | 0 | 1 alvo | User switches out after damaging the target. |
-| Wild Charge | Elétrico | Físico | 90 | 100 | 16 | 0 | 1 alvo | Has 1/4 recoil. _[contato]_ |
-| Zap Cannon | Elétrico | Especial | 120 | 50 | 8 | 0 | 1 alvo | 100% chance to paralyze the target. |
-| Charge | Elétrico | Status | — | — | 20 | 0 | si mesmo | +1 SpD, user's next Electric move 2x power. |
-| Eerie Impulse | Elétrico | Status | — | 100 | 16 | 0 | 1 alvo | Lowers the target's Sp. Atk by 2. |
-| Electric Terrain | Elétrico | Status | — | — | 12 | 0 | campo todo | 5 turns. Grounded: +Electric power, can't sleep. |
-| Thunder Wave | Elétrico | Status | — | 90 | 20 | 0 | 1 alvo | Paralyzes the target. |
-| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack by 2. |
-| Brick Break | Lutador | Físico | 75 | 100 | 16 | 0 | 1 alvo | Destroys screens, unless the target is immune. _[contato]_ |
-| Drain Punch | Lutador | Físico | 75 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. _[contato, soco]_ |
-| Fire Punch | Fogo | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to burn the target. _[contato, soco]_ |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Hex | Fantasma | Especial | 65 | 100 | 12 | 0 | 1 alvo | Power doubles if the target has a status ailment. |
-| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to raise the user's Speed by 1. _[contato]_ |
-| Boomburst | Normal | Especial | 140 | 100 | 12 | 0 | todos ao redor (inclui aliado) | No additional effect. Hits adjacent Pokemon. _[som]_ |
-| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | Lowers the target's HP to the user's HP. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Flail | Normal | Físico | — | 100 | 16 | 0 | 1 alvo | More power the less HP the user has left. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Hyper Voice | Normal | Especial | 90 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. _[som]_ |
-| Mega Kick | Normal | Físico | 120 | 75 | 8 | 0 | 1 alvo | No additional effect. _[contato]_ |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| Uproar | Normal | Especial | 90 | 100 | 12 | 0 | adversário aleatório | Lasts 3 turns. Active Pokemon cannot fall asleep. _[som]_ |
-| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo | Target repeats its last move for its next 3 turns. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
-| Noble Roar | Normal | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack and Sp. Atk by 1. _[som]_ |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Scary Face | Normal | Status | — | 100 | 12 | 0 | 1 alvo | Lowers the target's Speed by 2. |
-| Screech | Normal | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Defense by 2. _[som]_ |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Swagger | Normal | Status | — | 85 | 16 | 0 | 1 alvo | Raises the target's Attack by 2 and confuses it. |
-| Tearful Look | Normal | Status | — | — | 20 | 0 | 1 alvo | Lowers the target's Attack and Sp. Atk by 1. |
-| Acid Spray | Veneno | Especial | 40 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Sp. Def by 2. |
-| Belch | Veneno | Especial | 120 | 90 | 12 | 0 | 1 alvo | Fails unless the user has eaten a Berry. |
-| Gunk Shot | Veneno | Físico | 120 | 80 | 8 | 0 | 1 alvo | 30% chance to poison the target. |
-| Poison Jab | Veneno | Físico | 80 | 100 | 20 | 0 | 1 alvo | 30% chance to poison the target. _[contato]_ |
-| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo | 30% chance to poison the target. |
-| Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) | 10% chance to poison adjacent Pokemon. |
-| Venoshock | Veneno | Especial | 65 | 100 | 12 | 0 | 1 alvo | Power doubles if the target is poisoned. |
-| Toxic | Veneno | Status | — | 90 | 12 | 0 | 1 alvo | Badly poisons the target. Poison types can't miss. |
-| Toxic Spikes | Veneno | Status | — | — | 20 | 0 | lado adversário | Poisons grounded foes on switch-in. Max 2 layers. |
-| Psychic Noise | Psíquico | Especial | 75 | 100 | 12 | 0 | 1 alvo | For 2 turns, the target is prevented from healing. _[som]_ |
-| Stored Power | Psíquico | Especial | 20 | 100 | 12 | 0 | 1 alvo |  + 20 power for each of the user's stat boosts. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Metal Sound | Aço | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Sp. Def by 2. _[som]_ |
-| Shift Gear | Aço | Status | — | — | 12 | 0 | si mesmo | Raises the user's Speed by 2 and Attack by 1. |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo |  |
+| Payback | Sombrio | Físico | 50 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Snarl | Sombrio | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | _[som]_ |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Throat Chop | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Charge Beam | Elétrico | Especial | 50 | 90 | 12 | 0 | 1 alvo |  |
+| Discharge | Elétrico | Especial | 80 | 100 | 16 | 0 | todos ao redor (inclui aliado) |  |
+| Electro Ball | Elétrico | Especial | — | 100 | 12 | 0 | 1 alvo |  |
+| Electroweb | Elétrico | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) |  |
+| Nuzzle | Elétrico | Físico | 20 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Overdrive | Elétrico | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) | _[som]_ |
+| Rising Voltage | Elétrico | Especial | 70 | 100 | 20 | 0 | 1 alvo |  |
+| Thunder | Elétrico | Especial | 110 | 70 | 12 | 0 | 1 alvo |  |
+| Thunder Fang | Elétrico | Físico | 65 | 95 | 16 | 0 | 1 alvo | _[contato, mordida]_ |
+| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Thunderbolt | Elétrico | Especial | 90 | 100 | 16 | 0 | 1 alvo |  |
+| Volt Switch | Elétrico | Especial | 70 | 100 | 20 | 0 | 1 alvo |  |
+| Wild Charge | Elétrico | Físico | 90 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Zap Cannon | Elétrico | Especial | 120 | 50 | 8 | 0 | 1 alvo |  |
+| Charge | Elétrico | Status | — | — | 20 | 0 | si mesmo |  |
+| Eerie Impulse | Elétrico | Status | — | 100 | 16 | 0 | 1 alvo |  |
+| Electric Terrain | Elétrico | Status | — | — | 12 | 0 | campo todo |  |
+| Thunder Wave | Elétrico | Status | — | 90 | 20 | 0 | 1 alvo |  |
+| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Brick Break | Lutador | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Drain Punch | Lutador | Físico | 75 | 100 | 12 | 0 | 1 alvo | _[contato, soco]_ |
+| Fire Punch | Fogo | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Hex | Fantasma | Especial | 65 | 100 | 12 | 0 | 1 alvo |  |
+| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Boomburst | Normal | Especial | 140 | 100 | 12 | 0 | todos ao redor (inclui aliado) | _[som]_ |
+| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Flail | Normal | Físico | — | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Hyper Voice | Normal | Especial | 90 | 100 | 12 | 0 | 2 adversários (área) | _[som]_ |
+| Mega Kick | Normal | Físico | 120 | 75 | 8 | 0 | 1 alvo | _[contato]_ |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Uproar | Normal | Especial | 90 | 100 | 12 | 0 | adversário aleatório | _[som]_ |
+| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado |  |
+| Noble Roar | Normal | Status | — | 100 | 20 | 0 | 1 alvo | _[som]_ |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Scary Face | Normal | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Screech | Normal | Status | — | 100 | 20 | 0 | 1 alvo | _[som]_ |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Swagger | Normal | Status | — | 85 | 16 | 0 | 1 alvo |  |
+| Tearful Look | Normal | Status | — | — | 20 | 0 | 1 alvo |  |
+| Acid Spray | Veneno | Especial | 40 | 100 | 20 | 0 | 1 alvo |  |
+| Belch | Veneno | Especial | 120 | 90 | 12 | 0 | 1 alvo | **Champions:** Fails unless the user has eaten a Berry. |
+| Gunk Shot | Veneno | Físico | 120 | 80 | 8 | 0 | 1 alvo |  |
+| Poison Jab | Veneno | Físico | 80 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) |  |
+| Venoshock | Veneno | Especial | 65 | 100 | 12 | 0 | 1 alvo |  |
+| Toxic | Veneno | Status | — | 90 | 12 | 0 | 1 alvo |  |
+| Toxic Spikes | Veneno | Status | — | — | 20 | 0 | lado adversário |  |
+| Psychic Noise | Psíquico | Especial | 75 | 100 | 12 | 0 | 1 alvo | _[som]_ |
+| Stored Power | Psíquico | Especial | 20 | 100 | 12 | 0 | 1 alvo |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Metal Sound | Aço | Status | — | 100 | 20 | 0 | 1 alvo | _[som]_ |
+| Shift Gear | Aço | Status | — | — | 12 | 0 | si mesmo |  |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

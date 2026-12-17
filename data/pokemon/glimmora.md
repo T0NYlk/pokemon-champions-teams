@@ -1,6 +1,6 @@
 # Glimmora (#970)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Glimmora
 
@@ -33,56 +33,56 @@
 
 ## Golpes que aprende no Champions (46)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Memento | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo | Lowers target's Attack, Sp. Atk by 2. User faints. |
-| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Confuse Ray | Fantasma | Status | — | 100 | 12 | 0 | 1 alvo | Confuses the target. |
-| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo | Charges turn 1. Hits turn 2. No charge in sunlight. |
-| Spiky Shield | Grama | Status | — | — | 8 | +4 | si mesmo | Protects from moves. Contact: loses 1/8 max HP. |
-| Earth Power | Terra | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
-| Sand Tomb | Terra | Físico | 35 | 85 | 16 | 0 | 1 alvo | Traps and damages the target for 4-5 turns. |
-| Spikes | Terra | Status | — | — | 20 | 0 | lado adversário | Hurts grounded foes on switch-in. Max 3 layers. |
-| Explosion | Normal | Físico | 250 | 100 | 8 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. The user faints. |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Self-Destruct | Normal | Físico | 200 | 100 | 8 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. The user faints. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Acid Spray | Veneno | Especial | 40 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Sp. Def by 2. |
-| Gunk Shot | Veneno | Físico | 120 | 80 | 8 | 0 | 1 alvo | 30% chance to poison the target. |
-| Mortal Spin | Veneno | Físico | 30 | 100 | 16 | 0 | 2 adversários (área) | Poisons foes, frees user from hazards/bind/leech. _[contato]_ |
-| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo | 30% chance to poison the target. |
-| Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) | 10% chance to poison adjacent Pokemon. |
-| Venoshock | Veneno | Especial | 65 | 100 | 12 | 0 | 1 alvo | Power doubles if the target is poisoned. |
-| Acid Armor | Veneno | Status | — | — | 20 | 0 | si mesmo | Raises the user's Defense by 2. |
-| Toxic | Veneno | Status | — | 90 | 12 | 0 | 1 alvo | Badly poisons the target. Poison types can't miss. |
-| Toxic Spikes | Veneno | Status | — | — | 20 | 0 | lado adversário | Poisons grounded foes on switch-in. Max 2 layers. |
-| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, special damage to allies is halved. |
-| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, physical damage to allies is halved. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Ancient Power | Pedra | Especial | 60 | 100 | 8 | 0 | 1 alvo | 10% chance to raise all stats by 1 (not acc/eva). |
-| Meteor Beam | Pedra | Especial | 120 | 90 | 12 | 0 | 1 alvo | Raises user's Sp. Atk by 1 on turn 1. Hits turn 2. |
-| Power Gem | Pedra | Especial | 80 | 100 | 20 | 0 | 1 alvo | No additional effect. |
-| Rock Blast | Pedra | Físico | 25 | 90 | 12 | 0 | 1 alvo | Hits 2-5 times in one turn. |
-| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | 20% chance to make the foe(s) flinch. |
-| Rock Tomb | Pedra | Físico | 60 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
-| Smack Down | Pedra | Físico | 50 | 100 | 16 | 0 | 1 alvo | Removes the target's Ground immunity. |
-| Stone Edge | Pedra | Físico | 100 | 80 | 8 | 0 | 1 alvo | High critical hit ratio. |
-| Rock Polish | Pedra | Status | — | — | 20 | 0 | si mesmo | Raises the user's Speed by 2. |
-| Sandstorm | Pedra | Status | — | — | 8 | 0 | campo todo | For 5 turns, a sandstorm rages. Rock: 1.5x SpD. |
-| Stealth Rock | Pedra | Status | — | — | 20 | 0 | lado adversário | Hurts foes on switch-in. Factors Rock weakness. |
-| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo | Raises the user's Defense by 2. |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Memento | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) |  |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Confuse Ray | Fantasma | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo |  |
+| Spiky Shield | Grama | Status | — | — | 8 | +4 | si mesmo |  |
+| Earth Power | Terra | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo |  |
+| Sand Tomb | Terra | Físico | 35 | 85 | 16 | 0 | 1 alvo |  |
+| Spikes | Terra | Status | — | — | 20 | 0 | lado adversário |  |
+| Explosion | Normal | Físico | 250 | 100 | 8 | 0 | todos ao redor (inclui aliado) |  |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Self-Destruct | Normal | Físico | 200 | 100 | 8 | 0 | todos ao redor (inclui aliado) |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Acid Spray | Veneno | Especial | 40 | 100 | 20 | 0 | 1 alvo |  |
+| Gunk Shot | Veneno | Físico | 120 | 80 | 8 | 0 | 1 alvo |  |
+| Mortal Spin | Veneno | Físico | 30 | 100 | 16 | 0 | 2 adversários (área) | _[contato]_ |
+| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) |  |
+| Venoshock | Veneno | Especial | 65 | 100 | 12 | 0 | 1 alvo |  |
+| Acid Armor | Veneno | Status | — | — | 20 | 0 | si mesmo |  |
+| Toxic | Veneno | Status | — | 90 | 12 | 0 | 1 alvo |  |
+| Toxic Spikes | Veneno | Status | — | — | 20 | 0 | lado adversário |  |
+| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Ancient Power | Pedra | Especial | 60 | 100 | 8 | 0 | 1 alvo |  |
+| Meteor Beam | Pedra | Especial | 120 | 90 | 12 | 0 | 1 alvo |  |
+| Power Gem | Pedra | Especial | 80 | 100 | 20 | 0 | 1 alvo |  |
+| Rock Blast | Pedra | Físico | 25 | 90 | 12 | 0 | 1 alvo |  |
+| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | **Champions:** 20% chance to make the foe(s) flinch. |
+| Rock Tomb | Pedra | Físico | 60 | 95 | 16 | 0 | 1 alvo |  |
+| Smack Down | Pedra | Físico | 50 | 100 | 16 | 0 | 1 alvo |  |
+| Stone Edge | Pedra | Físico | 100 | 80 | 8 | 0 | 1 alvo |  |
+| Rock Polish | Pedra | Status | — | — | 20 | 0 | si mesmo |  |
+| Sandstorm | Pedra | Status | — | — | 8 | 0 | campo todo | **Champions:** For 5 turns, a sandstorm rages. Rock: 1.5x SpD. |
+| Stealth Rock | Pedra | Status | — | — | 20 | 0 | lado adversário |  |
+| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo |  |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

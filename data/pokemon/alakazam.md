@@ -1,6 +1,6 @@
 # Alakazam (#65)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Alakazam
 
@@ -30,71 +30,71 @@
 
 ## Golpes que aprende no Champions (61)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | Flings the user's item at the target. Power varies. |
-| Foul Play | Sombrio | Físico | 95 | 100 | 16 | 0 | 1 alvo | Uses target's Attack stat in damage calculation. _[contato]_ |
-| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk by 2. |
-| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Target can't use status moves its next 3 turns. |
-| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. _[contato, soco]_ |
-| Thunder Wave | Elétrico | Status | — | 90 | 20 | 0 | 1 alvo | Paralyzes the target. |
-| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. |
-| Drain Punch | Lutador | Físico | 75 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. _[contato, soco]_ |
-| Focus Blast | Lutador | Especial | 120 | 70 | 8 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Fire Punch | Fogo | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to burn the target. _[contato, soco]_ |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Sp. Def by 1. |
-| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. _[contato]_ |
-| Ice Punch | Gelo | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to freeze the target. _[contato, soco]_ |
-| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | 30% chance to paralyze the target. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Mega Kick | Normal | Físico | 120 | 75 | 8 | 0 | 1 alvo | No additional effect. _[contato]_ |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| Tri Attack | Normal | Especial | 80 | 100 | 12 | 0 | 1 alvo | 20% chance to paralyze or burn or freeze target. |
-| Attract | Normal | Status | — | 100 | 16 | 0 | 1 alvo | A target of the opposite gender gets infatuated. |
-| Disable | Normal | Status | — | 100 | 20 | 0 | 1 alvo | For 4 turns, disables the target's last move used. |
-| Double Team | Normal | Status | — | — | 16 | 0 | si mesmo | Raises the user's evasiveness by 1. |
-| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo | Target repeats its last move for its next 3 turns. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo | Copies the target's current stat stages. |
-| Recover | Normal | Status | — | — | 8 | 0 | si mesmo | Heals the user by 50% of its max HP. |
-| Safeguard | Normal | Status | — | — | 20 | 0 | seu lado | For 5 turns, protects user's party from status. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Expanding Force | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo | User on Psychic Terrain: 1.5x power, hits foes. |
-| Future Sight | Psíquico | Especial | 120 | 100 | 12 | 0 | 1 alvo | Hits two turns after being used. |
-| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Psycho Cut | Psíquico | Físico | 70 | 100 | 20 | 0 | 1 alvo | High critical hit ratio. _[corte]_ |
-| Psyshock | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo | Damages target based on Defense, not Sp. Def. |
-| Stored Power | Psíquico | Especial | 20 | 100 | 12 | 0 | 1 alvo |  + 20 power for each of the user's stat boosts. |
-| Zen Headbutt | Psíquico | Físico | 80 | 90 | 16 | 0 | 1 alvo | 20% chance to make the target flinch. _[contato]_ |
-| Ally Switch | Psíquico | Status | — | — | 16 | +2 | si mesmo | User and ally swap positions; using again can fail. |
-| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk and Sp. Def by 1. |
-| Guard Split | Psíquico | Status | — | — | 12 | 0 | 1 alvo | Averages Defense and Sp. Def stats with target. |
-| Guard Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo | Swaps Defense and Sp. Def changes with target. |
-| Imprison | Psíquico | Status | — | — | 12 | 0 | si mesmo | No foe can use any move known by the user. |
-| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, special damage to allies is halved. |
-| Magic Room | Psíquico | Status | — | — | 12 | 0 | campo todo | For 5 turns, all held items have no effect. |
-| Power Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo | Swaps Attack and Sp. Atk stat stages with target. |
-| Psychic Terrain | Psíquico | Status | — | — | 12 | 0 | campo todo | 5 turns. Grounded: +Psychic power, priority-safe. |
-| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, physical damage to allies is halved. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Role Play | Psíquico | Status | — | — | 12 | 0 | 1 alvo | User replaces its Ability with the target's. |
-| Skill Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo | The user and the target trade Abilities. |
-| Speed Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo | Swaps Speed stat with target. |
-| Trick | Psíquico | Status | — | 100 | 12 | 0 | 1 alvo | User switches its held item with the target's. |
-| Trick Room | Psíquico | Status | — | — | 8 | -7 | campo todo | Goes last. For 5 turns, turn order is reversed. |
-| Wonder Room | Psíquico | Status | — | — | 12 | 0 | campo todo | For 5 turns, all Defense and Sp. Def stats switch. |
-| Iron Tail | Aço | Físico | 100 | 75 | 16 | 0 | 1 alvo | 30% chance to lower the target's Defense by 1. _[contato]_ |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo |  |
+| Foul Play | Sombrio | Físico | 95 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo |  |
+| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Thunder Wave | Elétrico | Status | — | 90 | 20 | 0 | 1 alvo |  |
+| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) |  |
+| Drain Punch | Lutador | Físico | 75 | 100 | 12 | 0 | 1 alvo | _[contato, soco]_ |
+| Focus Blast | Lutador | Especial | 120 | 70 | 8 | 0 | 1 alvo |  |
+| Fire Punch | Fogo | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Ice Punch | Gelo | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Mega Kick | Normal | Físico | 120 | 75 | 8 | 0 | 1 alvo | _[contato]_ |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Tri Attack | Normal | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Attract | Normal | Status | — | 100 | 16 | 0 | 1 alvo |  |
+| Disable | Normal | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Double Team | Normal | Status | — | — | 16 | 0 | si mesmo |  |
+| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
+| Recover | Normal | Status | — | — | 8 | 0 | si mesmo |  |
+| Safeguard | Normal | Status | — | — | 20 | 0 | seu lado |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Expanding Force | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Future Sight | Psíquico | Especial | 120 | 100 | 12 | 0 | 1 alvo |  |
+| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Psycho Cut | Psíquico | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[corte]_ |
+| Psyshock | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Stored Power | Psíquico | Especial | 20 | 100 | 12 | 0 | 1 alvo |  |
+| Zen Headbutt | Psíquico | Físico | 80 | 90 | 16 | 0 | 1 alvo | _[contato]_ |
+| Ally Switch | Psíquico | Status | — | — | 16 | +2 | si mesmo |  |
+| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Guard Split | Psíquico | Status | — | — | 12 | 0 | 1 alvo |  |
+| Guard Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo |  |
+| Imprison | Psíquico | Status | — | — | 12 | 0 | si mesmo |  |
+| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Magic Room | Psíquico | Status | — | — | 12 | 0 | campo todo |  |
+| Power Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo |  |
+| Psychic Terrain | Psíquico | Status | — | — | 12 | 0 | campo todo |  |
+| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Role Play | Psíquico | Status | — | — | 12 | 0 | 1 alvo |  |
+| Skill Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo |  |
+| Speed Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo |  |
+| Trick | Psíquico | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Trick Room | Psíquico | Status | — | — | 8 | -7 | campo todo |  |
+| Wonder Room | Psíquico | Status | — | — | 12 | 0 | campo todo |  |
+| Iron Tail | Aço | Físico | 100 | 75 | 16 | 0 | 1 alvo | _[contato]_ |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

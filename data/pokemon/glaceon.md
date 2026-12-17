@@ -1,6 +1,6 @@
 # Glaceon (#471)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Glaceon
 
@@ -17,69 +17,69 @@
 
 ## Golpes que aprende no Champions (59)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Bite | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | 30% chance to make the target flinch. _[contato, mordida]_ |
-| Fake Tears | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Sp. Def by 2. |
-| Alluring Voice | Fada | Especial | 80 | 100 | 12 | 0 | 1 alvo | 100% confuse target that had a stat rise this turn. _[som]_ |
-| Play Rough | Fada | Físico | 90 | 90 | 12 | 0 | 1 alvo | 10% chance to lower the target's Attack by 1. _[contato]_ |
-| Baby-Doll Eyes | Fada | Status | — | 100 | 20 | +1 | 1 alvo | Lowers the target's Attack by 1. |
-| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack by 2. |
-| Detect | Lutador | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Sp. Def by 1. |
-| Curse | Fantasma | Status | — | — | 12 | 0 | 1 alvo | Curses if Ghost, else -1 Spe, +1 Atk, +1 Def. |
-| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to raise the user's Speed by 1. _[contato]_ |
-| Dig | Terra | Físico | 80 | 100 | 12 | 0 | 1 alvo | Digs underground turn 1, strikes turn 2. _[contato]_ |
-| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
-| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo | 100% chance to lower the target's accuracy by 1. |
-| Avalanche | Gelo | Físico | 60 | 100 | 12 | -4 | 1 alvo | Power doubles if user is damaged by the target. _[contato]_ |
-| Blizzard | Gelo | Especial | 110 | 70 | 8 | 0 | 2 adversários (área) | 10% chance to freeze foe(s). Can't miss in Snow. |
-| Freeze-Dry | Gelo | Especial | 70 | 100 | 20 | 0 | 1 alvo | Super effective on Water. |
-| Frost Breath | Gelo | Especial | 60 | 100 | 12 | 0 | 1 alvo | Always results in a critical hit. |
-| Ice Beam | Gelo | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to freeze the target. |
-| Ice Fang | Gelo | Físico | 65 | 95 | 16 | 0 | 1 alvo | 10% chance to freeze. 10% chance to flinch. _[contato, mordida]_ |
-| Ice Shard | Gelo | Físico | 40 | 100 | 20 | +1 | 1 alvo | Usually goes first. |
-| Icicle Spear | Gelo | Físico | 25 | 100 | 20 | 0 | 1 alvo | Hits 2-5 times in one turn. |
-| Icy Wind | Gelo | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Speed by 1. |
-| Triple Axel | Gelo | Físico | 20 | 90 | 12 | 0 | 1 alvo | Hits 3 times. Each hit can miss, but power rises. _[contato]_ |
-| Haze | Gelo | Status | — | — | 20 | 0 | campo todo | Eliminates all stat changes. |
-| Snowscape | Gelo | Status | — | — | 8 | 0 | campo todo | For 5 turns, snow falls. Ice: 1.5x Def. |
-| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | 30% chance to paralyze the target. _[contato]_ |
-| Covet | Normal | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | Has 33% recoil. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Flail | Normal | Físico | — | 100 | 16 | 0 | 1 alvo | More power the less HP the user has left. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Hyper Voice | Normal | Especial | 90 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. _[som]_ |
-| Last Resort | Normal | Físico | 140 | 100 | 8 | 0 | 1 alvo | Fails unless each known move has been used. _[contato]_ |
-| Quick Attack | Normal | Físico | 40 | 100 | 20 | +1 | 1 alvo | Usually goes first. _[contato]_ |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| Weather Ball | Normal | Especial | 50 | 100 | 12 | 0 | 1 alvo | Power doubles and type varies in each weather. |
-| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo | User switches, passing stat changes and more. |
-| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo | Uses the last move used in the battle. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Focus Energy | Normal | Status | — | — | 20 | 0 | si mesmo | Raises the user's critical hit ratio by 2. |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Roar | Normal | Status | — | — | 20 | -6 | 1 alvo | Forces the target to switch to a random ally. _[som]_ |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Tickle | Normal | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack and Defense by 1. |
-| Wish | Normal | Status | — | — | 8 | 0 | si mesmo | Next turn, 50% of the user's max HP is restored. |
-| Yawn | Normal | Status | — | — | 12 | 0 | 1 alvo | Puts the target to sleep after 1 turn. |
-| Mirror Coat | Psíquico | Especial | — | 100 | 20 | -5 | especial | If hit by special attack, returns double damage. |
-| Stored Power | Psíquico | Especial | 20 | 100 | 12 | 0 | 1 alvo |  + 20 power for each of the user's stat boosts. |
-| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk and Sp. Def by 1. |
-| Gravity | Psíquico | Status | — | — | 8 | 0 | campo todo | 5 turns: no Ground immunities, 1.67x accuracy. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Attack by 1. |
-| Water Pulse | Água | Especial | 60 | 100 | 20 | 0 | 1 alvo (qualquer) | 20% chance to confuse the target. |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Bite | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato, mordida]_ |
+| Fake Tears | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Alluring Voice | Fada | Especial | 80 | 100 | 12 | 0 | 1 alvo | _[som]_ |
+| Play Rough | Fada | Físico | 90 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Baby-Doll Eyes | Fada | Status | — | 100 | 20 | +1 | 1 alvo |  |
+| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Detect | Lutador | Status | — | — | 8 | +4 | si mesmo |  |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Curse | Fantasma | Status | — | — | 12 | 0 | 1 alvo | **Champions:** Curses if Ghost, else -1 Spe, +1 Atk, +1 Def. |
+| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Dig | Terra | Físico | 80 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo |  |
+| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo |  |
+| Avalanche | Gelo | Físico | 60 | 100 | 12 | -4 | 1 alvo | _[contato]_ |
+| Blizzard | Gelo | Especial | 110 | 70 | 8 | 0 | 2 adversários (área) |  |
+| Freeze-Dry | Gelo | Especial | 70 | 100 | 20 | 0 | 1 alvo | **Champions:** Super effective on Water. |
+| Frost Breath | Gelo | Especial | 60 | 100 | 12 | 0 | 1 alvo |  |
+| Ice Beam | Gelo | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Ice Fang | Gelo | Físico | 65 | 95 | 16 | 0 | 1 alvo | _[contato, mordida]_ |
+| Ice Shard | Gelo | Físico | 40 | 100 | 20 | +1 | 1 alvo |  |
+| Icicle Spear | Gelo | Físico | 25 | 100 | 20 | 0 | 1 alvo |  |
+| Icy Wind | Gelo | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) |  |
+| Triple Axel | Gelo | Físico | 20 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Haze | Gelo | Status | — | — | 20 | 0 | campo todo |  |
+| Snowscape | Gelo | Status | — | — | 8 | 0 | campo todo | **Champions:** For 5 turns, snow falls. Ice: 1.5x Def. |
+| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Covet | Normal | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Flail | Normal | Físico | — | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Hyper Voice | Normal | Especial | 90 | 100 | 12 | 0 | 2 adversários (área) | _[som]_ |
+| Last Resort | Normal | Físico | 140 | 100 | 8 | 0 | 1 alvo | **Champions:** Fails unless each known move has been used. _[contato]_ |
+| Quick Attack | Normal | Físico | 40 | 100 | 20 | +1 | 1 alvo | _[contato]_ |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Weather Ball | Normal | Especial | 50 | 100 | 12 | 0 | 1 alvo |  |
+| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Focus Energy | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Roar | Normal | Status | — | — | 20 | -6 | 1 alvo | _[som]_ |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Tickle | Normal | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Wish | Normal | Status | — | — | 8 | 0 | si mesmo |  |
+| Yawn | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
+| Mirror Coat | Psíquico | Especial | — | 100 | 20 | -5 | especial |  |
+| Stored Power | Psíquico | Especial | 20 | 100 | 12 | 0 | 1 alvo |  |
+| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Gravity | Psíquico | Status | — | — | 8 | 0 | campo todo |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo |  |
+| Water Pulse | Água | Especial | 60 | 100 | 20 | 0 | 1 alvo (qualquer) |  |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

@@ -1,6 +1,6 @@
 # Swalot (#317)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Swalot
 
@@ -18,72 +18,72 @@
 
 ## Golpes que aprende no Champions (62)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Skitter Smack | Inseto | Físico | 70 | 90 | 12 | 0 | 1 alvo | 100% chance to lower target's Sp. Atk by 1. _[contato]_ |
-| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | Flings the user's item at the target. Power varies. |
-| Knock Off | Sombrio | Físico | 65 | 100 | 20 | 0 | 1 alvo | 1.5x damage if foe holds an item. Removes item. _[contato]_ |
-| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. _[contato, soco]_ |
-| Thunder Wave | Elétrico | Status | — | 90 | 20 | 0 | 1 alvo | Paralyzes the target. |
-| Body Press | Lutador | Físico | 80 | 100 | 12 | 0 | 1 alvo | Uses user's Def stat as Atk in damage calculation. _[contato]_ |
-| Brick Break | Lutador | Físico | 75 | 100 | 16 | 0 | 1 alvo | Destroys screens, unless the target is immune. _[contato]_ |
-| Fire Punch | Fogo | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to burn the target. _[contato, soco]_ |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Sp. Def by 1. |
-| Curse | Fantasma | Status | — | — | 12 | 0 | 1 alvo | Curses if Ghost, else -1 Spe, +1 Atk, +1 Def. |
-| Destiny Bond | Fantasma | Status | — | — | 8 | 0 | si mesmo | If an opponent knocks out the user, it also faints. |
-| Bullet Seed | Grama | Físico | 25 | 100 | 20 | 0 | 1 alvo | Hits 2-5 times in one turn. |
-| Giga Drain | Grama | Especial | 75 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. |
-| Seed Bomb | Grama | Físico | 80 | 100 | 16 | 0 | 1 alvo | No additional effect. |
-| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo | Charges turn 1. Hits turn 2. No charge in sunlight. |
-| Bulldoze | Terra | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) | 100% chance lower adjacent Pkmn Speed by 1. |
-| Earthquake | Terra | Físico | 100 | 100 | 12 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. Double damage on Dig. |
-| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
-| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo | 100% chance to lower the target's accuracy by 1. |
-| Ice Beam | Gelo | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to freeze the target. |
-| Ice Punch | Gelo | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to freeze the target. _[contato, soco]_ |
-| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | 30% chance to paralyze the target. _[contato]_ |
-| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | Has 33% recoil. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Self-Destruct | Normal | Físico | 200 | 100 | 8 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. The user faints. |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| Spit Up | Normal | Especial | — | 100 | 12 | 0 | 1 alvo | More power with more uses of Stockpile. |
-| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo | Target repeats its last move for its next 3 turns. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
-| Pain Split | Normal | Status | — | — | 20 | 0 | 1 alvo | Shares HP of user and target equally. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Stockpile | Normal | Status | — | — | 20 | 0 | si mesmo | Raises user's Defense, Sp. Def by 1. Max 3 uses. |
-| Stuff Cheeks | Normal | Status | — | — | 12 | 0 | si mesmo | Fails unless a Berry is held. User eats Berry, Def +2. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Swallow | Normal | Status | — | — | 12 | 0 | si mesmo | Heals the user based on uses of Stockpile. |
-| Swords Dance | Normal | Status | — | — | 20 | 0 | si mesmo | Raises the user's Attack by 2. |
-| Yawn | Normal | Status | — | — | 12 | 0 | 1 alvo | Puts the target to sleep after 1 turn. |
-| Acid Spray | Veneno | Especial | 40 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Sp. Def by 2. |
-| Belch | Veneno | Especial | 120 | 90 | 12 | 0 | 1 alvo | Fails unless the user has eaten a Berry. |
-| Clear Smog | Veneno | Especial | 50 | — | 16 | 0 | 1 alvo | Resets all of the target's stat stages to 0. |
-| Gunk Shot | Veneno | Físico | 120 | 80 | 8 | 0 | 1 alvo | 30% chance to poison the target. |
-| Poison Jab | Veneno | Físico | 80 | 100 | 20 | 0 | 1 alvo | 30% chance to poison the target. _[contato]_ |
-| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo | 30% chance to poison the target. |
-| Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) | 10% chance to poison adjacent Pokemon. |
-| Venoshock | Veneno | Especial | 65 | 100 | 12 | 0 | 1 alvo | Power doubles if the target is poisoned. |
-| Acid Armor | Veneno | Status | — | — | 20 | 0 | si mesmo | Raises the user's Defense by 2. |
-| Corrosive Gas | Veneno | Status | — | 100 | 20 | 0 | todos ao redor (inclui aliado) | Removes adjacent Pokemon's held items. |
-| Gastro Acid | Veneno | Status | — | 100 | 12 | 0 | 1 alvo | Nullifies the target's Ability. |
-| Toxic | Veneno | Status | — | 90 | 12 | 0 | 1 alvo | Badly poisons the target. Poison types can't miss. |
-| Toxic Spikes | Veneno | Status | — | — | 20 | 0 | lado adversário | Poisons grounded foes on switch-in. Max 2 layers. |
-| Zen Headbutt | Psíquico | Físico | 80 | 90 | 16 | 0 | 1 alvo | 20% chance to make the target flinch. _[contato]_ |
-| Amnesia | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Def by 2. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Water Pulse | Água | Especial | 60 | 100 | 20 | 0 | 1 alvo (qualquer) | 20% chance to confuse the target. |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Skitter Smack | Inseto | Físico | 70 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo |  |
+| Knock Off | Sombrio | Físico | 65 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Thunder Wave | Elétrico | Status | — | 90 | 20 | 0 | 1 alvo |  |
+| Body Press | Lutador | Físico | 80 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Brick Break | Lutador | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Fire Punch | Fogo | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Curse | Fantasma | Status | — | — | 12 | 0 | 1 alvo | **Champions:** Curses if Ghost, else -1 Spe, +1 Atk, +1 Def. |
+| Destiny Bond | Fantasma | Status | — | — | 8 | 0 | si mesmo |  |
+| Bullet Seed | Grama | Físico | 25 | 100 | 20 | 0 | 1 alvo |  |
+| Giga Drain | Grama | Especial | 75 | 100 | 12 | 0 | 1 alvo |  |
+| Seed Bomb | Grama | Físico | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo |  |
+| Bulldoze | Terra | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) |  |
+| Earthquake | Terra | Físico | 100 | 100 | 12 | 0 | todos ao redor (inclui aliado) |  |
+| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo |  |
+| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo |  |
+| Ice Beam | Gelo | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Ice Punch | Gelo | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Self-Destruct | Normal | Físico | 200 | 100 | 8 | 0 | todos ao redor (inclui aliado) |  |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Spit Up | Normal | Especial | — | 100 | 12 | 0 | 1 alvo |  |
+| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado |  |
+| Pain Split | Normal | Status | — | — | 20 | 0 | 1 alvo |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Stockpile | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Stuff Cheeks | Normal | Status | — | — | 12 | 0 | si mesmo | **Champions:** Fails unless a Berry is held. User eats Berry, Def +2. |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Swallow | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Swords Dance | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Yawn | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
+| Acid Spray | Veneno | Especial | 40 | 100 | 20 | 0 | 1 alvo |  |
+| Belch | Veneno | Especial | 120 | 90 | 12 | 0 | 1 alvo | **Champions:** Fails unless the user has eaten a Berry. |
+| Clear Smog | Veneno | Especial | 50 | — | 16 | 0 | 1 alvo |  |
+| Gunk Shot | Veneno | Físico | 120 | 80 | 8 | 0 | 1 alvo |  |
+| Poison Jab | Veneno | Físico | 80 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) |  |
+| Venoshock | Veneno | Especial | 65 | 100 | 12 | 0 | 1 alvo |  |
+| Acid Armor | Veneno | Status | — | — | 20 | 0 | si mesmo |  |
+| Corrosive Gas | Veneno | Status | — | 100 | 20 | 0 | todos ao redor (inclui aliado) |  |
+| Gastro Acid | Veneno | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Toxic | Veneno | Status | — | 90 | 12 | 0 | 1 alvo |  |
+| Toxic Spikes | Veneno | Status | — | — | 20 | 0 | lado adversário |  |
+| Zen Headbutt | Psíquico | Físico | 80 | 90 | 16 | 0 | 1 alvo | _[contato]_ |
+| Amnesia | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Water Pulse | Água | Especial | 60 | 100 | 20 | 0 | 1 alvo (qualquer) |  |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

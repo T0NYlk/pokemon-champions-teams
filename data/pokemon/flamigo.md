@@ -1,6 +1,6 @@
 # Flamigo (#973)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 **Novo na Reg M-D.**
 
@@ -22,59 +22,59 @@
 
 ## Golpes que aprende no Champions (49)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Lunge | Inseto | Físico | 80 | 100 | 16 | 0 | 1 alvo | 100% chance to lower the target's Attack by 1. _[contato]_ |
-| Pounce | Inseto | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. _[contato]_ |
-| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | User switches out after damaging the target. _[contato]_ |
-| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | Flings the user's item at the target. Power varies. |
-| Payback | Sombrio | Físico | 50 | 100 | 12 | 0 | 1 alvo | Power doubles if the user moves after the target. _[contato]_ |
-| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Throat Chop | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | For 2 turns, the target cannot use sound moves. _[contato]_ |
-| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Target can't use status moves its next 3 turns. |
-| Close Combat | Lutador | Físico | 120 | 100 | 8 | 0 | 1 alvo | Lowers the user's Defense and Sp. Def by 1. _[contato]_ |
-| Low Kick | Lutador | Físico | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. _[contato]_ |
-| Low Sweep | Lutador | Físico | 65 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. _[contato]_ |
-| Reversal | Lutador | Físico | — | 100 | 16 | 0 | 1 alvo | More power the less HP the user has left. _[contato]_ |
-| Upper Hand | Lutador | Físico | 65 | 100 | 16 | +3 | 1 alvo | 100% flinch. Fails unless target using priority attack. _[contato]_ |
-| Bulk Up | Lutador | Status | — | — | 20 | 0 | si mesmo | Raises the user's Attack and Defense by 1. |
-| Detect | Lutador | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Quick Guard | Lutador | Status | — | — | 16 | +3 | seu lado | Protects allies from priority attacks this turn. |
-| Acrobatics | Voador | Físico | 55 | 100 | 16 | 0 | 1 alvo (qualquer) | Power doubles if the user has no held item. _[contato]_ |
-| Aerial Ace | Voador | Físico | 60 | — | 20 | 0 | 1 alvo (qualquer) | This move does not check accuracy. _[contato, corte]_ |
-| Air Cutter | Voador | Especial | 60 | 95 | 20 | 0 | 2 adversários (área) | High critical hit ratio. Hits adjacent foes. _[corte]_ |
-| Air Slash | Voador | Especial | 75 | 95 | 16 | 0 | 1 alvo (qualquer) | 30% chance to make the target flinch. _[corte]_ |
-| Brave Bird | Voador | Físico | 120 | 100 | 16 | 0 | 1 alvo (qualquer) | Has 33% recoil. _[contato]_ |
-| Dual Wingbeat | Voador | Físico | 40 | 90 | 12 | 0 | 1 alvo | Hits 2 times in one turn. _[contato]_ |
-| Fly | Voador | Físico | 90 | 95 | 16 | 0 | 1 alvo (qualquer) | Flies up on first turn, then strikes the next turn. _[contato]_ |
-| Hurricane | Voador | Especial | 110 | 70 | 12 | 0 | 1 alvo (qualquer) | 30% chance to confuse target. Can't miss in rain. |
-| Sky Attack | Voador | Físico | 140 | 90 | 8 | 0 | 1 alvo (qualquer) | Charges, then hits turn 2. 30% flinch. High crit. |
-| Feather Dance | Voador | Status | — | 100 | 16 | 0 | 1 alvo | Lowers the target's Attack by 2. |
-| Roost | Voador | Status | — | — | 8 | 0 | si mesmo | Heals 50% HP. Flying-type removed 'til turn ends. |
-| Tailwind | Voador | Status | — | — | 16 | 0 | seu lado | For 4 turns, allies' Speed is doubled. |
-| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | Lowers the target's HP to the user's HP. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Feint | Normal | Físico | 30 | 100 | 12 | +2 | 1 alvo | Nullifies Detect, Protect, and Quick/Wide Guard. |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Mega Kick | Normal | Físico | 120 | 75 | 8 | 0 | 1 alvo | No additional effect. _[contato]_ |
-| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo | Uses the last move used in the battle. |
-| Double Team | Normal | Status | — | — | 16 | 0 | si mesmo | Raises the user's evasiveness by 1. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Focus Energy | Normal | Status | — | — | 20 | 0 | si mesmo | Raises the user's critical hit ratio by 2. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo | Copies the target's current stat stages. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Swords Dance | Normal | Status | — | — | 20 | 0 | si mesmo | Raises the user's Attack by 2. |
-| Agility | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Speed by 2. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Wide Guard | Pedra | Status | — | — | 12 | +3 | seu lado | Protects allies from multi-target moves this turn. |
-| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Attack by 1. |
-| Liquidation | Água | Físico | 85 | 100 | 12 | 0 | 1 alvo | 20% chance to lower the target's Defense by 1. _[contato]_ |
-| Water Pulse | Água | Especial | 60 | 100 | 20 | 0 | 1 alvo (qualquer) | 20% chance to confuse the target. |
+| Lunge | Inseto | Físico | 80 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Pounce | Inseto | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo |  |
+| Payback | Sombrio | Físico | 50 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Throat Chop | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Close Combat | Lutador | Físico | 120 | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Low Kick | Lutador | Físico | — | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Low Sweep | Lutador | Físico | 65 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Reversal | Lutador | Físico | — | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Upper Hand | Lutador | Físico | 65 | 100 | 16 | +3 | 1 alvo | _[contato]_ |
+| Bulk Up | Lutador | Status | — | — | 20 | 0 | si mesmo |  |
+| Detect | Lutador | Status | — | — | 8 | +4 | si mesmo |  |
+| Quick Guard | Lutador | Status | — | — | 16 | +3 | seu lado |  |
+| Acrobatics | Voador | Físico | 55 | 100 | 16 | 0 | 1 alvo (qualquer) | _[contato]_ |
+| Aerial Ace | Voador | Físico | 60 | — | 20 | 0 | 1 alvo (qualquer) | _[contato, corte]_ |
+| Air Cutter | Voador | Especial | 60 | 95 | 20 | 0 | 2 adversários (área) | _[corte]_ |
+| Air Slash | Voador | Especial | 75 | 95 | 16 | 0 | 1 alvo (qualquer) | _[corte]_ |
+| Brave Bird | Voador | Físico | 120 | 100 | 16 | 0 | 1 alvo (qualquer) | _[contato]_ |
+| Dual Wingbeat | Voador | Físico | 40 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Fly | Voador | Físico | 90 | 95 | 16 | 0 | 1 alvo (qualquer) | _[contato]_ |
+| Hurricane | Voador | Especial | 110 | 70 | 12 | 0 | 1 alvo (qualquer) |  |
+| Sky Attack | Voador | Físico | 140 | 90 | 8 | 0 | 1 alvo (qualquer) |  |
+| Feather Dance | Voador | Status | — | 100 | 16 | 0 | 1 alvo |  |
+| Roost | Voador | Status | — | — | 8 | 0 | si mesmo |  |
+| Tailwind | Voador | Status | — | — | 16 | 0 | seu lado |  |
+| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Feint | Normal | Físico | 30 | 100 | 12 | +2 | 1 alvo |  |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Mega Kick | Normal | Físico | 120 | 75 | 8 | 0 | 1 alvo | _[contato]_ |
+| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Double Team | Normal | Status | — | — | 16 | 0 | si mesmo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Focus Energy | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Swords Dance | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Agility | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Wide Guard | Pedra | Status | — | — | 12 | +3 | seu lado |  |
+| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo |  |
+| Liquidation | Água | Físico | 85 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Water Pulse | Água | Especial | 60 | 100 | 20 | 0 | 1 alvo (qualquer) |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

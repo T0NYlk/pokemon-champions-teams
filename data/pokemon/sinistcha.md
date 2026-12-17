@@ -1,6 +1,6 @@
 # Sinistcha (#1013)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Sinistcha
 
@@ -18,45 +18,45 @@
 
 ## Golpes que aprende no Champions (35)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Rage Powder | Inseto | Status | — | — | 20 | +2 | si mesmo | The foes' moves target the user on the turn used. |
-| Foul Play | Sombrio | Físico | 95 | 100 | 16 | 0 | 1 alvo | Uses target's Attack stat in damage calculation. _[contato]_ |
-| Memento | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo | Lowers target's Attack, Sp. Atk by 2. User faints. |
-| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk by 2. |
-| Hex | Fantasma | Especial | 65 | 100 | 12 | 0 | 1 alvo | Power doubles if the target has a status ailment. |
-| Night Shade | Fantasma | Especial | — | 100 | 16 | 0 | 1 alvo | Does damage equal to the user's level. |
-| Phantom Force | Fantasma | Físico | 90 | 100 | 12 | 0 | 1 alvo | Disappears turn 1. Hits turn 2. Breaks protection. _[contato]_ |
-| Poltergeist | Fantasma | Físico | 110 | 90 | 8 | 0 | 1 alvo | Fails if the target has no held item. |
-| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Sp. Def by 1. |
-| Curse | Fantasma | Status | — | — | 12 | 0 | 1 alvo | Curses if Ghost, else -1 Spe, +1 Atk, +1 Def. |
-| Spite | Fantasma | Status | — | 100 | 12 | 0 | 1 alvo | Lowers the PP of the target's last move by 4. |
-| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Giga Drain | Grama | Especial | 75 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. |
-| Leaf Storm | Grama | Especial | 130 | 90 | 8 | 0 | 1 alvo | Lowers the user's Sp. Atk by 2. |
-| Matcha Gotcha | Grama | Especial | 80 | 90 | 16 | 0 | 2 adversários (área) | 20% burn. Recovers 50% dmg dealt. Thaws foe(s). |
-| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo | Charges turn 1. Hits turn 2. No charge in sunlight. |
-| Grassy Terrain | Grama | Status | — | — | 12 | 0 | campo todo | 5 turns. Grounded: +Grass power, +1/16 max HP. |
-| Strength Sap | Grama | Status | — | 100 | 8 | 0 | 1 alvo | User heals HP=target's Atk stat. Lowers Atk by 1. |
-| Stun Spore | Grama | Status | — | 75 | 20 | 0 | 1 alvo | Paralyzes the target. |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Uproar | Normal | Especial | 90 | 100 | 12 | 0 | adversário aleatório | Lasts 3 turns. Active Pokemon cannot fall asleep. _[som]_ |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Pain Split | Normal | Status | — | — | 20 | 0 | 1 alvo | Shares HP of user and target equally. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo | Copies the target's current stat stages. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk and Sp. Def by 1. |
-| Imprison | Psíquico | Status | — | — | 12 | 0 | si mesmo | No foe can use any move known by the user. |
-| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, physical damage to allies is halved. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Trick Room | Psíquico | Status | — | — | 8 | -7 | campo todo | Goes last. For 5 turns, turn order is reversed. |
-| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo | Raises the user's Defense by 2. |
-| Scald | Água | Especial | 80 | 100 | 16 | 0 | 1 alvo | 30% chance to burn the target. Thaws target. |
-| Life Dew | Água | Status | — | — | 12 | 0 | seu time | Heals the user and its allies by 1/4 their max HP. |
+| Rage Powder | Inseto | Status | — | — | 20 | +2 | si mesmo |  |
+| Foul Play | Sombrio | Físico | 95 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Memento | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo |  |
+| Hex | Fantasma | Especial | 65 | 100 | 12 | 0 | 1 alvo |  |
+| Night Shade | Fantasma | Especial | — | 100 | 16 | 0 | 1 alvo |  |
+| Phantom Force | Fantasma | Físico | 90 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Poltergeist | Fantasma | Físico | 110 | 90 | 8 | 0 | 1 alvo |  |
+| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Curse | Fantasma | Status | — | — | 12 | 0 | 1 alvo | **Champions:** Curses if Ghost, else -1 Spe, +1 Atk, +1 Def. |
+| Spite | Fantasma | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Giga Drain | Grama | Especial | 75 | 100 | 12 | 0 | 1 alvo |  |
+| Leaf Storm | Grama | Especial | 130 | 90 | 8 | 0 | 1 alvo |  |
+| Matcha Gotcha | Grama | Especial | 80 | 90 | 16 | 0 | 2 adversários (área) |  |
+| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo |  |
+| Grassy Terrain | Grama | Status | — | — | 12 | 0 | campo todo |  |
+| Strength Sap | Grama | Status | — | 100 | 8 | 0 | 1 alvo |  |
+| Stun Spore | Grama | Status | — | 75 | 20 | 0 | 1 alvo |  |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Uproar | Normal | Especial | 90 | 100 | 12 | 0 | adversário aleatório | _[som]_ |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Pain Split | Normal | Status | — | — | 20 | 0 | 1 alvo |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Imprison | Psíquico | Status | — | — | 12 | 0 | si mesmo |  |
+| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Trick Room | Psíquico | Status | — | — | 8 | -7 | campo todo |  |
+| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo |  |
+| Scald | Água | Especial | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Life Dew | Água | Status | — | — | 12 | 0 | seu time |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

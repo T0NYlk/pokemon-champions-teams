@@ -1,6 +1,6 @@
 # Vivillon (#666)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Vivillon
 
@@ -21,53 +21,53 @@
 
 ## Golpes que aprende no Champions (43)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Bug Bite | Inseto | Físico | 60 | 100 | 20 | 0 | 1 alvo | User steals and eats the target's Berry. _[contato]_ |
-| Bug Buzz | Inseto | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. _[som]_ |
-| Pollen Puff | Inseto | Especial | 90 | 100 | 16 | 0 | 1 alvo | If the target is an ally, heals 50% of its max HP. |
-| Pounce | Inseto | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. _[contato]_ |
-| Skitter Smack | Inseto | Físico | 70 | 90 | 12 | 0 | 1 alvo | 100% chance to lower target's Sp. Atk by 1. _[contato]_ |
-| Struggle Bug | Inseto | Especial | 50 | 100 | 20 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Sp. Atk by 1. |
-| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | User switches out after damaging the target. _[contato]_ |
-| Quiver Dance | Inseto | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk, Sp. Def, Speed by 1. |
-| Rage Powder | Inseto | Status | — | — | 20 | +2 | si mesmo | The foes' moves target the user on the turn used. |
-| String Shot | Inseto | Status | — | 95 | 20 | 0 | 2 adversários (área) | Lowers the foe(s) Speed by 2. |
-| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Draining Kiss | Fada | Especial | 50 | 100 | 12 | 0 | 1 alvo | User recovers 75% of the damage dealt. _[contato]_ |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Acrobatics | Voador | Físico | 55 | 100 | 16 | 0 | 1 alvo (qualquer) | Power doubles if the user has no held item. _[contato]_ |
-| Air Cutter | Voador | Especial | 60 | 95 | 20 | 0 | 2 adversários (área) | High critical hit ratio. Hits adjacent foes. _[corte]_ |
-| Air Slash | Voador | Especial | 75 | 95 | 16 | 0 | 1 alvo (qualquer) | 30% chance to make the target flinch. _[corte]_ |
-| Hurricane | Voador | Especial | 110 | 70 | 12 | 0 | 1 alvo (qualquer) | 30% chance to confuse target. Can't miss in rain. |
-| Tailwind | Voador | Status | — | — | 16 | 0 | seu lado | For 4 turns, allies' Speed is doubled. |
-| Confuse Ray | Fantasma | Status | — | 100 | 12 | 0 | 1 alvo | Confuses the target. |
-| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Giga Drain | Grama | Especial | 75 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. |
-| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo | Charges turn 1. Hits turn 2. No charge in sunlight. |
-| Sleep Powder | Grama | Status | — | 75 | 16 | 0 | 1 alvo | Causes the target to fall asleep. |
-| Stun Spore | Grama | Status | — | 75 | 20 | 0 | 1 alvo | Paralyzes the target. |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| Weather Ball | Normal | Especial | 50 | 100 | 12 | 0 | 1 alvo | Power doubles and type varies in each weather. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Safeguard | Normal | Status | — | — | 20 | 0 | seu lado | For 5 turns, protects user's party from status. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Whirlwind | Normal | Status | — | — | 20 | -6 | 1 alvo | Forces the target to switch to a random ally. |
-| Poison Powder | Veneno | Status | — | 75 | 20 | 0 | 1 alvo | Poisons the target. |
-| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk and Sp. Def by 1. |
-| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, special damage to allies is halved. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo | Raises the user's Defense by 2. |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Bug Bite | Inseto | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Bug Buzz | Inseto | Especial | 90 | 100 | 12 | 0 | 1 alvo | _[som]_ |
+| Pollen Puff | Inseto | Especial | 90 | 100 | 16 | 0 | 1 alvo |  |
+| Pounce | Inseto | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Skitter Smack | Inseto | Físico | 70 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Struggle Bug | Inseto | Especial | 50 | 100 | 20 | 0 | 2 adversários (área) |  |
+| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Quiver Dance | Inseto | Status | — | — | 20 | 0 | si mesmo |  |
+| Rage Powder | Inseto | Status | — | — | 20 | +2 | si mesmo |  |
+| String Shot | Inseto | Status | — | 95 | 20 | 0 | 2 adversários (área) |  |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Draining Kiss | Fada | Especial | 50 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Acrobatics | Voador | Físico | 55 | 100 | 16 | 0 | 1 alvo (qualquer) | _[contato]_ |
+| Air Cutter | Voador | Especial | 60 | 95 | 20 | 0 | 2 adversários (área) | _[corte]_ |
+| Air Slash | Voador | Especial | 75 | 95 | 16 | 0 | 1 alvo (qualquer) | _[corte]_ |
+| Hurricane | Voador | Especial | 110 | 70 | 12 | 0 | 1 alvo (qualquer) |  |
+| Tailwind | Voador | Status | — | — | 16 | 0 | seu lado |  |
+| Confuse Ray | Fantasma | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Giga Drain | Grama | Especial | 75 | 100 | 12 | 0 | 1 alvo |  |
+| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo |  |
+| Sleep Powder | Grama | Status | — | 75 | 16 | 0 | 1 alvo |  |
+| Stun Spore | Grama | Status | — | 75 | 20 | 0 | 1 alvo |  |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Weather Ball | Normal | Especial | 50 | 100 | 12 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Safeguard | Normal | Status | — | — | 20 | 0 | seu lado |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Whirlwind | Normal | Status | — | — | 20 | -6 | 1 alvo |  |
+| Poison Powder | Veneno | Status | — | 75 | 20 | 0 | 1 alvo |  |
+| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo |  |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

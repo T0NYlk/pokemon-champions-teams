@@ -1,6 +1,6 @@
 # Torkoal (#324)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Torkoal
 
@@ -18,67 +18,67 @@
 
 ## Golpes que aprende no Champions (57)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Body Press | Lutador | Físico | 80 | 100 | 12 | 0 | 1 alvo | Uses user's Def stat as Atk in damage calculation. _[contato]_ |
-| Superpower | Lutador | Físico | 120 | 100 | 8 | 0 | 1 alvo | Lowers the user's Attack and Defense by 1. _[contato]_ |
-| Burning Jealousy | Fogo | Especial | 70 | 100 | 8 | 0 | 2 adversários (área) | 100% burns a target that had a stat rise this turn. |
-| Eruption | Fogo | Especial | 150 | 100 | 8 | 0 | 2 adversários (área) | Less power as user's HP decreases. Hits foe(s). |
-| Fire Blast | Fogo | Especial | 110 | 85 | 8 | 0 | 1 alvo | 10% chance to burn the target. |
-| Fire Spin | Fogo | Especial | 35 | 85 | 16 | 0 | 1 alvo | Traps and damages the target for 4-5 turns. |
-| Flame Charge | Fogo | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to raise the user's Speed by 1. _[contato]_ |
-| Flamethrower | Fogo | Especial | 90 | 100 | 16 | 0 | 1 alvo | 10% chance to burn the target. |
-| Flare Blitz | Fogo | Físico | 120 | 100 | 16 | 0 | 1 alvo | Has 33% recoil. 10% chance to burn. Thaws user. _[contato]_ |
-| Heat Crash | Fogo | Físico | — | 100 | 12 | 0 | 1 alvo | More power the heavier the user than the target. _[contato]_ |
-| Heat Wave | Fogo | Especial | 95 | 90 | 12 | 0 | 2 adversários (área) | 10% chance to burn the foe(s). |
-| Inferno | Fogo | Especial | 100 | 50 | 8 | 0 | 1 alvo | 100% chance to burn the target. |
-| Lava Plume | Fogo | Especial | 80 | 100 | 16 | 0 | todos ao redor (inclui aliado) | 30% chance to burn adjacent Pokemon. |
-| Overheat | Fogo | Especial | 130 | 90 | 8 | 0 | 1 alvo | Lowers the user's Sp. Atk by 2. |
-| Temper Flare | Fogo | Físico | 75 | 100 | 12 | 0 | 1 alvo | Power doubles if the user's last move failed. _[contato]_ |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Will-O-Wisp | Fogo | Status | — | 85 | 16 | 0 | 1 alvo | Burns the target. |
-| Curse | Fantasma | Status | — | — | 12 | 0 | 1 alvo | Curses if Ghost, else -1 Spe, +1 Atk, +1 Def. |
-| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo | Charges turn 1. Hits turn 2. No charge in sunlight. |
-| Bulldoze | Terra | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) | 100% chance lower adjacent Pkmn Speed by 1. |
-| Earth Power | Terra | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Earthquake | Terra | Físico | 100 | 100 | 12 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. Double damage on Dig. |
-| Fissure | Terra | Físico | — | 30 | 8 | 0 | 1 alvo | OHKOs the target. Fails if user is a lower level. |
-| Scorching Sands | Terra | Especial | 70 | 100 | 12 | 0 | 1 alvo | 30% chance to burn the target. Thaws target. |
-| Stomping Tantrum | Terra | Físico | 75 | 100 | 12 | 0 | 1 alvo | Power doubles if the user's last move failed. _[contato]_ |
-| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | 30% chance to paralyze the target. _[contato]_ |
-| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | Has 33% recoil. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Flail | Normal | Físico | — | 100 | 16 | 0 | 1 alvo | More power the less HP the user has left. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Rapid Spin | Normal | Físico | 50 | 100 | 20 | 0 | 1 alvo | Free user from hazards/bind/Leech Seed; +1 Spe. _[contato]_ |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Self-Destruct | Normal | Físico | 200 | 100 | 8 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. The user faints. |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| Weather Ball | Normal | Especial | 50 | 100 | 12 | 0 | 1 alvo | Power doubles and type varies in each weather. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Shell Smash | Normal | Status | — | — | 16 | 0 | si mesmo | Lowers Def, SpD by 1; raises Atk, SpA, Spe by 2. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Yawn | Normal | Status | — | — | 12 | 0 | 1 alvo | Puts the target to sleep after 1 turn. |
-| Clear Smog | Veneno | Especial | 50 | — | 16 | 0 | 1 alvo | Resets all of the target's stat stages to 0. |
-| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo | 30% chance to poison the target. |
-| Zen Headbutt | Psíquico | Físico | 80 | 90 | 16 | 0 | 1 alvo | 20% chance to make the target flinch. _[contato]_ |
-| Amnesia | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Def by 2. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Ancient Power | Pedra | Especial | 60 | 100 | 8 | 0 | 1 alvo | 10% chance to raise all stats by 1 (not acc/eva). |
-| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | 20% chance to make the foe(s) flinch. |
-| Rock Tomb | Pedra | Físico | 60 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
-| Stone Edge | Pedra | Físico | 100 | 80 | 8 | 0 | 1 alvo | High critical hit ratio. |
-| Sandstorm | Pedra | Status | — | — | 8 | 0 | campo todo | For 5 turns, a sandstorm rages. Rock: 1.5x SpD. |
-| Stealth Rock | Pedra | Status | — | — | 20 | 0 | lado adversário | Hurts foes on switch-in. Factors Rock weakness. |
-| Gyro Ball | Aço | Físico | — | 100 | 8 | 0 | 1 alvo | More power the slower the user than the target. _[contato]_ |
-| Heavy Slam | Aço | Físico | — | 100 | 12 | 0 | 1 alvo | More power the heavier the user than the target. _[contato]_ |
-| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo | Raises the user's Defense by 2. |
+| Body Press | Lutador | Físico | 80 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Superpower | Lutador | Físico | 120 | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Burning Jealousy | Fogo | Especial | 70 | 100 | 8 | 0 | 2 adversários (área) |  |
+| Eruption | Fogo | Especial | 150 | 100 | 8 | 0 | 2 adversários (área) |  |
+| Fire Blast | Fogo | Especial | 110 | 85 | 8 | 0 | 1 alvo |  |
+| Fire Spin | Fogo | Especial | 35 | 85 | 16 | 0 | 1 alvo |  |
+| Flame Charge | Fogo | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Flamethrower | Fogo | Especial | 90 | 100 | 16 | 0 | 1 alvo |  |
+| Flare Blitz | Fogo | Físico | 120 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Heat Crash | Fogo | Físico | — | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Heat Wave | Fogo | Especial | 95 | 90 | 12 | 0 | 2 adversários (área) |  |
+| Inferno | Fogo | Especial | 100 | 50 | 8 | 0 | 1 alvo |  |
+| Lava Plume | Fogo | Especial | 80 | 100 | 16 | 0 | todos ao redor (inclui aliado) |  |
+| Overheat | Fogo | Especial | 130 | 90 | 8 | 0 | 1 alvo |  |
+| Temper Flare | Fogo | Físico | 75 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Will-O-Wisp | Fogo | Status | — | 85 | 16 | 0 | 1 alvo |  |
+| Curse | Fantasma | Status | — | — | 12 | 0 | 1 alvo | **Champions:** Curses if Ghost, else -1 Spe, +1 Atk, +1 Def. |
+| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo |  |
+| Bulldoze | Terra | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) |  |
+| Earth Power | Terra | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Earthquake | Terra | Físico | 100 | 100 | 12 | 0 | todos ao redor (inclui aliado) |  |
+| Fissure | Terra | Físico | — | 30 | 8 | 0 | 1 alvo |  |
+| Scorching Sands | Terra | Especial | 70 | 100 | 12 | 0 | 1 alvo |  |
+| Stomping Tantrum | Terra | Físico | 75 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Flail | Normal | Físico | — | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Rapid Spin | Normal | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Self-Destruct | Normal | Físico | 200 | 100 | 8 | 0 | todos ao redor (inclui aliado) |  |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Weather Ball | Normal | Especial | 50 | 100 | 12 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Shell Smash | Normal | Status | — | — | 16 | 0 | si mesmo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Yawn | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
+| Clear Smog | Veneno | Especial | 50 | — | 16 | 0 | 1 alvo |  |
+| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Zen Headbutt | Psíquico | Físico | 80 | 90 | 16 | 0 | 1 alvo | _[contato]_ |
+| Amnesia | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Ancient Power | Pedra | Especial | 60 | 100 | 8 | 0 | 1 alvo |  |
+| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | **Champions:** 20% chance to make the foe(s) flinch. |
+| Rock Tomb | Pedra | Físico | 60 | 95 | 16 | 0 | 1 alvo |  |
+| Stone Edge | Pedra | Físico | 100 | 80 | 8 | 0 | 1 alvo |  |
+| Sandstorm | Pedra | Status | — | — | 8 | 0 | campo todo | **Champions:** For 5 turns, a sandstorm rages. Rock: 1.5x SpD. |
+| Stealth Rock | Pedra | Status | — | — | 20 | 0 | lado adversário |  |
+| Gyro Ball | Aço | Físico | — | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Heavy Slam | Aço | Físico | — | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

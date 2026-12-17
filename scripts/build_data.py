@@ -382,16 +382,31 @@ def eff_block(eff):
     return "\n".join(lines)
 
 
+_EFEITO_MUDOU = None
+
+
+def efeito_mudou(name):
+    """Golpes cujo efeito (texto) é diferente de Scarlet/Violet: esses mantêm o texto na ficha."""
+    global _EFEITO_MUDOU
+    if _EFEITO_MUDOU is None:
+        _EFEITO_MUDOU = {c["move"] for c in move_changes()
+                         if c["description_champions"] != c["description_sv"]
+                         or any("efeito alterado" in d for d in c["changes"])}
+    return name in _EFEITO_MUDOU
+
+
 def move_table(mids):
+    # Ficha enxuta: sem o texto de efeito de cada golpe (ele está em data/moves.md), exceto quando o
+    # efeito mudou no Champions. Economiza ~1/4 dos tokens a cada ficha lida.
     rows = [move_row(m) for m in mids]
     rows.sort(key=lambda r: (r["type"], r["category"] == "Status", r["name"]))
-    out = ["| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |", "|---|---|---|---|---|---|---|---|---|"]
+    out = ["| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |", "|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         flags = [x for x, on in (("contato", r["contact"]), ("som", r["sound"]), ("soco", r["punch"]),
                                  ("corte", r["slicing"]), ("mordida", r["bite"])) if on]
-        eff = r["description"].replace("|", "/")
+        eff = f"**Champions:** {r['description'].replace('|', '/')}" if efeito_mudou(r["name"]) else ""
         if flags:
-            eff += f" _[{', '.join(flags)}]_"
+            eff = (eff + " " if eff else "") + f"_[{', '.join(flags)}]_"
         pr = f"+{r['priority']}" if r["priority"] > 0 else str(r["priority"])
         out.append(f"| {r['name']} | {TYPE_PT[r['type']]} | {CAT_PT[r['category']]} | {r['power'] or '—'} | "
                    f"{r['accuracy']} | {r['pp']} | {pr} | {TARGET_PT.get(r['target'], r['target'])} | {eff} |")
@@ -436,7 +451,8 @@ for base, rec in sorted(records.items(), key=lambda kv: kv[1]["num"]):
     L.append("")
     if any(f["learnset"] != lset for f in rec["forms"][1:] if not f["is_mega"]):
         L.append("_Algumas formas têm listas diferentes; veja abaixo._\n")
-    L.append("Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**\n")
+    L.append("Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** "
+             "O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.\n")
     L.append(move_table(lset))
     L.append("")
     for f in rec["forms"][1:]:

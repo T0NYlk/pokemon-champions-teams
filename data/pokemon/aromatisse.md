@@ -1,6 +1,6 @@
 # Aromatisse (#683)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Aromatisse
 
@@ -18,58 +18,58 @@
 
 ## Golpes que aprende no Champions (48)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Fake Tears | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Sp. Def by 2. |
-| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk by 2. |
-| Thunder | Elétrico | Especial | 110 | 70 | 12 | 0 | 1 alvo | 30% chance to paralyze. Can't miss in rain. |
-| Thunderbolt | Elétrico | Especial | 90 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. |
-| Alluring Voice | Fada | Especial | 80 | 100 | 12 | 0 | 1 alvo | 100% confuse target that had a stat rise this turn. _[som]_ |
-| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. |
-| Draining Kiss | Fada | Especial | 50 | 100 | 12 | 0 | 1 alvo | User recovers 75% of the damage dealt. _[contato]_ |
-| Misty Explosion | Fada | Especial | 100 | 100 | 8 | 0 | todos ao redor (inclui aliado) | User faints. User on Misty Terrain: 1.5x power. |
-| Moonblast | Fada | Especial | 95 | 100 | 16 | 0 | 1 alvo | 10% chance to lower the target's Sp. Atk by 1. |
-| Aromatic Mist | Fada | Status | — | — | 20 | 0 | aliado | Raises an ally's Sp. Def by 1. |
-| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack by 2. |
-| Misty Terrain | Fada | Status | — | — | 12 | 0 | campo todo | 5 turns. Can't status,-Dragon power vs grounded. |
-| Sweet Kiss | Fada | Status | — | 75 | 12 | 0 | 1 alvo | Causes the target to become confused. |
-| Drain Punch | Lutador | Físico | 75 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. _[contato, soco]_ |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Flail | Normal | Físico | — | 100 | 16 | 0 | 1 alvo | More power the less HP the user has left. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| After You | Normal | Status | — | — | 16 | 0 | 1 alvo | The target makes its move right after the user. |
-| Attract | Normal | Status | — | 100 | 16 | 0 | 1 alvo | A target of the opposite gender gets infatuated. |
-| Disable | Normal | Status | — | 100 | 20 | 0 | 1 alvo | For 4 turns, disables the target's last move used. |
-| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo | Target repeats its last move for its next 3 turns. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo | Copies the target's current stat stages. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Sweet Scent | Normal | Status | — | 100 | 20 | 0 | 2 adversários (área) | Lowers the foe(s) evasiveness by 2. |
-| Wish | Normal | Status | — | — | 8 | 0 | si mesmo | Next turn, 50% of the user's max HP is restored. |
-| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Psyshock | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo | Damages target based on Defense, not Sp. Def. |
-| Ally Switch | Psíquico | Status | — | — | 16 | +2 | si mesmo | User and ally swap positions; using again can fail. |
-| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk and Sp. Def by 1. |
-| Heal Pulse | Psíquico | Status | — | — | 12 | 0 | 1 alvo (qualquer) | Heals the target by 50% of its max HP. |
-| Hypnosis | Psíquico | Status | — | 60 | 20 | 0 | 1 alvo | Causes the target to fall asleep. |
-| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, special damage to allies is halved. |
-| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, physical damage to allies is halved. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Skill Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo | The user and the target trade Abilities. |
-| Trick Room | Psíquico | Status | — | — | 8 | -7 | campo todo | Goes last. For 5 turns, turn order is reversed. |
-| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Gyro Ball | Aço | Físico | — | 100 | 8 | 0 | 1 alvo | More power the slower the user than the target. _[contato]_ |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Fake Tears | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo |  |
+| Thunder | Elétrico | Especial | 110 | 70 | 12 | 0 | 1 alvo |  |
+| Thunderbolt | Elétrico | Especial | 90 | 100 | 16 | 0 | 1 alvo |  |
+| Alluring Voice | Fada | Especial | 80 | 100 | 12 | 0 | 1 alvo | _[som]_ |
+| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) |  |
+| Draining Kiss | Fada | Especial | 50 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Misty Explosion | Fada | Especial | 100 | 100 | 8 | 0 | todos ao redor (inclui aliado) |  |
+| Moonblast | Fada | Especial | 95 | 100 | 16 | 0 | 1 alvo | **Champions:** 10% chance to lower the target's Sp. Atk by 1. |
+| Aromatic Mist | Fada | Status | — | — | 20 | 0 | aliado |  |
+| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Misty Terrain | Fada | Status | — | — | 12 | 0 | campo todo |  |
+| Sweet Kiss | Fada | Status | — | 75 | 12 | 0 | 1 alvo |  |
+| Drain Punch | Lutador | Físico | 75 | 100 | 12 | 0 | 1 alvo | _[contato, soco]_ |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Flail | Normal | Físico | — | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| After You | Normal | Status | — | — | 16 | 0 | 1 alvo |  |
+| Attract | Normal | Status | — | 100 | 16 | 0 | 1 alvo |  |
+| Disable | Normal | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Sweet Scent | Normal | Status | — | 100 | 20 | 0 | 2 adversários (área) |  |
+| Wish | Normal | Status | — | — | 8 | 0 | si mesmo |  |
+| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Psyshock | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Ally Switch | Psíquico | Status | — | — | 16 | +2 | si mesmo |  |
+| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Heal Pulse | Psíquico | Status | — | — | 12 | 0 | 1 alvo (qualquer) |  |
+| Hypnosis | Psíquico | Status | — | 60 | 20 | 0 | 1 alvo |  |
+| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Skill Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo |  |
+| Trick Room | Psíquico | Status | — | — | 8 | -7 | campo todo |  |
+| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Gyro Ball | Aço | Físico | — | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

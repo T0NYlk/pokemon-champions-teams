@@ -1,6 +1,6 @@
 # Maushold (#925)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Maushold
 
@@ -18,60 +18,60 @@
 
 ## Golpes que aprende no Champions (50)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | User switches out after damaging the target. _[contato]_ |
-| Beat Up | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | All healthy allies aid in damaging the target. |
-| Bite | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | 30% chance to make the target flinch. _[contato, mordida]_ |
-| Crunch | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Defense by 1. _[contato, mordida]_ |
-| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Fake Tears | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Sp. Def by 2. |
-| Switcheroo | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo | User switches its held item with the target's. |
-| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Target can't use status moves its next 3 turns. |
-| Thunder Wave | Elétrico | Status | — | 90 | 20 | 0 | 1 alvo | Paralyzes the target. |
-| Play Rough | Fada | Físico | 90 | 90 | 12 | 0 | 1 alvo | 10% chance to lower the target's Attack by 1. _[contato]_ |
-| Baby-Doll Eyes | Fada | Status | — | 100 | 20 | +1 | 1 alvo | Lowers the target's Attack by 1. |
-| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack by 2. |
-| Low Kick | Lutador | Físico | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. _[contato]_ |
-| Low Sweep | Lutador | Físico | 65 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. _[contato]_ |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Aerial Ace | Voador | Físico | 60 | — | 20 | 0 | 1 alvo (qualquer) | This move does not check accuracy. _[contato, corte]_ |
-| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | High critical hit ratio. _[contato, corte]_ |
-| Bullet Seed | Grama | Físico | 25 | 100 | 20 | 0 | 1 alvo | Hits 2-5 times in one turn. |
-| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. _[contato]_ |
-| Seed Bomb | Grama | Físico | 80 | 100 | 16 | 0 | 1 alvo | No additional effect. |
-| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to raise the user's Speed by 1. _[contato]_ |
-| Dig | Terra | Físico | 80 | 100 | 12 | 0 | 1 alvo | Digs underground turn 1, strikes turn 2. _[contato]_ |
-| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
-| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo | 100% chance to lower the target's accuracy by 1. |
-| Double Hit | Normal | Físico | 35 | 90 | 12 | 0 | 1 alvo | Hits 2 times in one turn. _[contato]_ |
-| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | Has 33% recoil. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Feint | Normal | Físico | 30 | 100 | 12 | +2 | 1 alvo | Nullifies Detect, Protect, and Quick/Wide Guard. |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Hyper Voice | Normal | Especial | 90 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. _[som]_ |
-| Population Bomb | Normal | Físico | 20 | 90 | 12 | 0 | 1 alvo | Hits 10 times. Each hit can miss. _[contato, corte]_ |
-| Super Fang | Normal | Físico | — | 90 | 12 | 0 | 1 alvo | Does damage equal to 1/2 target's current HP. _[contato]_ |
-| After You | Normal | Status | — | — | 16 | 0 | 1 alvo | The target makes its move right after the user. |
-| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo | User switches, passing stat changes and more. |
-| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo | Uses the last move used in the battle. |
-| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo | Target repeats its last move for its next 3 turns. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Follow Me | Normal | Status | — | — | 20 | +2 | si mesmo | The foes' moves target the user on the turn used. |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Tickle | Normal | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack and Defense by 1. |
-| Tidy Up | Normal | Status | — | — | 12 | 0 | si mesmo | User +1 Atk, Spe. Clears all substitutes/hazards. |
-| Agility | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Speed by 2. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Attack by 1. |
-| Water Pulse | Água | Especial | 60 | 100 | 20 | 0 | 1 alvo (qualquer) | 20% chance to confuse the target. |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Beat Up | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo |  |
+| Bite | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato, mordida]_ |
+| Crunch | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | _[contato, mordida]_ |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Fake Tears | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Switcheroo | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Thunder Wave | Elétrico | Status | — | 90 | 20 | 0 | 1 alvo |  |
+| Play Rough | Fada | Físico | 90 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Baby-Doll Eyes | Fada | Status | — | 100 | 20 | +1 | 1 alvo |  |
+| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Low Kick | Lutador | Físico | — | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Low Sweep | Lutador | Físico | 65 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Aerial Ace | Voador | Físico | 60 | — | 20 | 0 | 1 alvo (qualquer) | _[contato, corte]_ |
+| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | _[contato, corte]_ |
+| Bullet Seed | Grama | Físico | 25 | 100 | 20 | 0 | 1 alvo |  |
+| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Seed Bomb | Grama | Físico | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Dig | Terra | Físico | 80 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo |  |
+| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo |  |
+| Double Hit | Normal | Físico | 35 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Feint | Normal | Físico | 30 | 100 | 12 | +2 | 1 alvo |  |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Hyper Voice | Normal | Especial | 90 | 100 | 12 | 0 | 2 adversários (área) | _[som]_ |
+| Population Bomb | Normal | Físico | 20 | 90 | 12 | 0 | 1 alvo | _[contato, corte]_ |
+| Super Fang | Normal | Físico | — | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| After You | Normal | Status | — | — | 16 | 0 | 1 alvo |  |
+| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Encore | Normal | Status | — | 100 | 8 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Follow Me | Normal | Status | — | — | 20 | +2 | si mesmo |  |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Tickle | Normal | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Tidy Up | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Agility | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo |  |
+| Water Pulse | Água | Especial | 60 | 100 | 20 | 0 | 1 alvo (qualquer) |  |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

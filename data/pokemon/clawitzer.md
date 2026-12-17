@@ -1,6 +1,6 @@
 # Clawitzer (#693)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Clawitzer
 
@@ -16,62 +16,62 @@
 
 ## Golpes que aprende no Champions (52)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Pounce | Inseto | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. _[contato]_ |
-| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | User switches out after damaging the target. _[contato]_ |
-| Dark Pulse | Sombrio | Especial | 80 | 100 | 16 | 0 | 1 alvo (qualquer) | 20% chance to make the target flinch. |
-| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Dragon Pulse | Dragão | Especial | 85 | 100 | 12 | 0 | 1 alvo (qualquer) | No additional effect. |
-| Aura Sphere | Lutador | Especial | 80 | — | 20 | 0 | 1 alvo (qualquer) | This move does not check accuracy. |
-| Focus Blast | Lutador | Especial | 120 | 70 | 8 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Bounce | Voador | Físico | 85 | 85 | 8 | 0 | 1 alvo (qualquer) | Bounces turn 1. Hits turn 2. 30% paralyze. _[contato]_ |
-| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Sp. Def by 1. |
-| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
-| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo | 100% chance to lower the target's accuracy by 1. |
-| Blizzard | Gelo | Especial | 110 | 70 | 8 | 0 | 2 adversários (área) | 10% chance to freeze foe(s). Can't miss in Snow. |
-| Ice Beam | Gelo | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to freeze the target. |
-| Icy Wind | Gelo | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Speed by 1. |
-| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | 30% chance to paralyze the target. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Flail | Normal | Físico | — | 100 | 16 | 0 | 1 alvo | More power the less HP the user has left. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| Terrain Pulse | Normal | Especial | 50 | 100 | 12 | 0 | 1 alvo | User on terrain: power doubles, type varies. |
-| Weather Ball | Normal | Especial | 50 | 100 | 12 | 0 | 1 alvo | Power doubles and type varies in each weather. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Entrainment | Normal | Status | — | 100 | 16 | 0 | 1 alvo | The target's Ability changes to match the user's. |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Scary Face | Normal | Status | — | 100 | 12 | 0 | 1 alvo | Lowers the target's Speed by 2. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Swords Dance | Normal | Status | — | — | 20 | 0 | si mesmo | Raises the user's Attack by 2. |
-| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo | 30% chance to poison the target. |
-| Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) | 10% chance to poison adjacent Pokemon. |
-| Venoshock | Veneno | Especial | 65 | 100 | 12 | 0 | 1 alvo | Power doubles if the target is poisoned. |
-| Heal Pulse | Psíquico | Status | — | — | 12 | 0 | 1 alvo (qualquer) | Heals the target by 50% of its max HP. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | 20% chance to make the foe(s) flinch. |
-| Smack Down | Pedra | Físico | 50 | 100 | 16 | 0 | 1 alvo | Removes the target's Ground immunity. |
-| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Aqua Jet | Água | Físico | 40 | 100 | 20 | +1 | 1 alvo | Usually goes first. _[contato]_ |
-| Aqua Tail | Água | Físico | 90 | 90 | 12 | 0 | 1 alvo | No additional effect. _[contato]_ |
-| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Attack by 1. |
-| Crabhammer | Água | Físico | 100 | 95 | 12 | 0 | 1 alvo | High critical hit ratio. _[contato]_ |
-| Dive | Água | Físico | 80 | 100 | 12 | 0 | 1 alvo | Dives underwater turn 1, strikes turn 2. _[contato]_ |
-| Flip Turn | Água | Físico | 60 | 100 | 20 | 0 | 1 alvo | User switches out after damaging the target. _[contato]_ |
-| Hydro Pump | Água | Especial | 110 | 80 | 8 | 0 | 1 alvo | No additional effect. |
-| Liquidation | Água | Físico | 85 | 100 | 12 | 0 | 1 alvo | 20% chance to lower the target's Defense by 1. _[contato]_ |
-| Muddy Water | Água | Especial | 90 | 85 | 12 | 0 | 2 adversários (área) | 30% chance to lower the foe(s) accuracy by 1. |
-| Surf | Água | Especial | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. Double damage on Dive. |
-| Water Pulse | Água | Especial | 60 | 100 | 20 | 0 | 1 alvo (qualquer) | 20% chance to confuse the target. |
-| Waterfall | Água | Físico | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to make the target flinch. _[contato]_ |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Pounce | Inseto | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Dark Pulse | Sombrio | Especial | 80 | 100 | 16 | 0 | 1 alvo (qualquer) |  |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Dragon Pulse | Dragão | Especial | 85 | 100 | 12 | 0 | 1 alvo (qualquer) |  |
+| Aura Sphere | Lutador | Especial | 80 | — | 20 | 0 | 1 alvo (qualquer) |  |
+| Focus Blast | Lutador | Especial | 120 | 70 | 8 | 0 | 1 alvo |  |
+| Bounce | Voador | Físico | 85 | 85 | 8 | 0 | 1 alvo (qualquer) | _[contato]_ |
+| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo |  |
+| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo |  |
+| Blizzard | Gelo | Especial | 110 | 70 | 8 | 0 | 2 adversários (área) |  |
+| Ice Beam | Gelo | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Icy Wind | Gelo | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) |  |
+| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Flail | Normal | Físico | — | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Terrain Pulse | Normal | Especial | 50 | 100 | 12 | 0 | 1 alvo |  |
+| Weather Ball | Normal | Especial | 50 | 100 | 12 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Entrainment | Normal | Status | — | 100 | 16 | 0 | 1 alvo |  |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Scary Face | Normal | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Swords Dance | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Sludge Wave | Veneno | Especial | 95 | 100 | 12 | 0 | todos ao redor (inclui aliado) |  |
+| Venoshock | Veneno | Especial | 65 | 100 | 12 | 0 | 1 alvo |  |
+| Heal Pulse | Psíquico | Status | — | — | 12 | 0 | 1 alvo (qualquer) |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | **Champions:** 20% chance to make the foe(s) flinch. |
+| Smack Down | Pedra | Físico | 50 | 100 | 16 | 0 | 1 alvo |  |
+| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Aqua Jet | Água | Físico | 40 | 100 | 20 | +1 | 1 alvo | _[contato]_ |
+| Aqua Tail | Água | Físico | 90 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo |  |
+| Crabhammer | Água | Físico | 100 | 95 | 12 | 0 | 1 alvo | _[contato]_ |
+| Dive | Água | Físico | 80 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Flip Turn | Água | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Hydro Pump | Água | Especial | 110 | 80 | 8 | 0 | 1 alvo |  |
+| Liquidation | Água | Físico | 85 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Muddy Water | Água | Especial | 90 | 85 | 12 | 0 | 2 adversários (área) |  |
+| Surf | Água | Especial | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) |  |
+| Water Pulse | Água | Especial | 60 | 100 | 20 | 0 | 1 alvo (qualquer) |  |
+| Waterfall | Água | Físico | 80 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

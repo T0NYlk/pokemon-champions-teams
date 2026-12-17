@@ -1,6 +1,6 @@
 # Floette-Mega (#670)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Floette-Mega — Mega (item: Floettite)
 
@@ -17,51 +17,51 @@
 
 ## Golpes que aprende no Champions (41)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Pollen Puff | Inseto | Especial | 90 | 100 | 16 | 0 | 1 alvo | If the target is an ally, heals 50% of its max HP. |
-| Alluring Voice | Fada | Especial | 80 | 100 | 12 | 0 | 1 alvo | 100% confuse target that had a stat rise this turn. _[som]_ |
-| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. |
-| Draining Kiss | Fada | Especial | 50 | 100 | 12 | 0 | 1 alvo | User recovers 75% of the damage dealt. _[contato]_ |
-| Light of Ruin | Fada | Especial | 140 | 90 | 8 | 0 | 1 alvo | Has 1/2 recoil. |
-| Moonblast | Fada | Especial | 95 | 100 | 16 | 0 | 1 alvo | 10% chance to lower the target's Sp. Atk by 1. |
-| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Attack by 2. |
-| Misty Terrain | Fada | Status | — | — | 12 | 0 | campo todo | 5 turns. Can't status,-Dragon power vs grounded. |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Giga Drain | Grama | Especial | 75 | 100 | 12 | 0 | 1 alvo | User recovers 50% of the damage dealt. |
-| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. _[contato]_ |
-| Petal Blizzard | Grama | Físico | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) | No additional effect. Hits adjacent Pokemon. |
-| Petal Dance | Grama | Especial | 120 | 100 | 12 | 0 | adversário aleatório | Lasts 2-3 turns. Confuses the user afterwards. _[contato]_ |
-| Seed Bomb | Grama | Físico | 80 | 100 | 16 | 0 | 1 alvo | No additional effect. |
-| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo | Charges turn 1. Hits turn 2. No charge in sunlight. |
-| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to raise the user's Speed by 1. _[contato]_ |
-| Grassy Terrain | Grama | Status | — | — | 12 | 0 | campo todo | 5 turns. Grounded: +Grass power, +1/16 max HP. |
-| Synthesis | Grama | Status | — | — | 8 | 0 | si mesmo | Heals the user by a weather-dependent amount. |
-| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | Lowers the target's HP to the user's HP. _[contato]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo | User switches, passing stat changes and more. |
-| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo | Uses the last move used in the battle. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado | One adjacent ally's move power is 1.5x this turn. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Safeguard | Normal | Status | — | — | 20 | 0 | seu lado | For 5 turns, protects user's party from status. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Tearful Look | Normal | Status | — | — | 20 | 0 | 1 alvo | Lowers the target's Attack and Sp. Atk by 1. |
-| Wish | Normal | Status | — | — | 8 | 0 | si mesmo | Next turn, 50% of the user's max HP is restored. |
-| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Stored Power | Psíquico | Especial | 20 | 100 | 12 | 0 | 1 alvo |  + 20 power for each of the user's stat boosts. |
-| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk and Sp. Def by 1. |
-| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, special damage to allies is halved. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Skill Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo | The user and the target trade Abilities. |
-| Trick | Psíquico | Status | — | 100 | 12 | 0 | 1 alvo | User switches its held item with the target's. |
-| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Attack by 1. |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Pollen Puff | Inseto | Especial | 90 | 100 | 16 | 0 | 1 alvo |  |
+| Alluring Voice | Fada | Especial | 80 | 100 | 12 | 0 | 1 alvo | _[som]_ |
+| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) |  |
+| Draining Kiss | Fada | Especial | 50 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Light of Ruin | Fada | Especial | 140 | 90 | 8 | 0 | 1 alvo |  |
+| Moonblast | Fada | Especial | 95 | 100 | 16 | 0 | 1 alvo | **Champions:** 10% chance to lower the target's Sp. Atk by 1. |
+| Charm | Fada | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Misty Terrain | Fada | Status | — | — | 12 | 0 | campo todo |  |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Energy Ball | Grama | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Giga Drain | Grama | Especial | 75 | 100 | 12 | 0 | 1 alvo |  |
+| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Petal Blizzard | Grama | Físico | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) |  |
+| Petal Dance | Grama | Especial | 120 | 100 | 12 | 0 | adversário aleatório | _[contato]_ |
+| Seed Bomb | Grama | Físico | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Solar Beam | Grama | Especial | 120 | 100 | 12 | 0 | 1 alvo |  |
+| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Grassy Terrain | Grama | Status | — | — | 12 | 0 | campo todo |  |
+| Synthesis | Grama | Status | — | — | 8 | 0 | si mesmo |  |
+| Endeavor | Normal | Físico | — | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Copycat | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Helping Hand | Normal | Status | — | — | 20 | +5 | aliado |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Safeguard | Normal | Status | — | — | 20 | 0 | seu lado |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Tearful Look | Normal | Status | — | — | 20 | 0 | 1 alvo |  |
+| Wish | Normal | Status | — | — | 8 | 0 | si mesmo |  |
+| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Stored Power | Psíquico | Especial | 20 | 100 | 12 | 0 | 1 alvo |  |
+| Calm Mind | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Skill Swap | Psíquico | Status | — | — | 12 | 0 | 1 alvo |  |
+| Trick | Psíquico | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Chilling Water | Água | Especial | 50 | 100 | 20 | 0 | 1 alvo |  |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

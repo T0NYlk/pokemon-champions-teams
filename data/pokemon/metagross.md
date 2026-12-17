@@ -1,6 +1,6 @@
 # Metagross (#376)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Metagross
 
@@ -33,78 +33,78 @@
 
 ## Golpes que aprende no Champions (68)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Brutal Swing | Sombrio | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) | No additional effect. Hits adjacent Pokemon. _[contato]_ |
-| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. _[contato, soco]_ |
-| Magnet Rise | Elétrico | Status | — | — | 12 | 0 | si mesmo | For 5 turns, the user has immunity to Ground. |
-| Body Press | Lutador | Físico | 80 | 100 | 12 | 0 | 1 alvo | Uses user's Def stat as Atk in damage calculation. _[contato]_ |
-| Brick Break | Lutador | Físico | 75 | 100 | 16 | 0 | 1 alvo | Destroys screens, unless the target is immune. _[contato]_ |
-| Focus Punch | Lutador | Físico | 150 | 100 | 20 | -3 | 1 alvo | Fails if the user takes damage before it hits. _[contato, soco]_ |
-| Hammer Arm | Lutador | Físico | 100 | 90 | 12 | 0 | 1 alvo | Lowers the user's Speed by 1. _[contato, soco]_ |
-| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo | For 5 turns, intense sunlight powers Fire moves. |
-| Aerial Ace | Voador | Físico | 60 | — | 20 | 0 | 1 alvo (qualquer) | This move does not check accuracy. _[contato, corte]_ |
-| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Sp. Def by 1. |
-| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | High critical hit ratio. _[contato, corte]_ |
-| Shadow Punch | Fantasma | Físico | 60 | — | 20 | 0 | 1 alvo | This move does not check accuracy. _[contato, soco]_ |
-| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. _[contato]_ |
-| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to raise the user's Speed by 1. _[contato]_ |
-| Bulldoze | Terra | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) | 100% chance lower adjacent Pkmn Speed by 1. |
-| Earthquake | Terra | Físico | 100 | 100 | 12 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. Double damage on Dig. |
-| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo | 100% chance to lower the target's accuracy by 1. |
-| Stomping Tantrum | Terra | Físico | 75 | 100 | 12 | 0 | 1 alvo | Power doubles if the user's last move failed. _[contato]_ |
-| Ice Punch | Gelo | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to freeze the target. _[contato, soco]_ |
-| Icy Wind | Gelo | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Speed by 1. |
-| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | 30% chance to paralyze the target. _[contato]_ |
-| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | Has 33% recoil. _[contato]_ |
-| Explosion | Normal | Físico | 250 | 100 | 8 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. The user faints. |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Self-Destruct | Normal | Físico | 200 | 100 | 8 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. The user faints. |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo | Copies the target's current stat stages. |
-| Scary Face | Normal | Status | — | 100 | 12 | 0 | 1 alvo | Lowers the target's Speed by 2. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Swagger | Normal | Status | — | 85 | 16 | 0 | 1 alvo | Raises the target's Attack by 2 and confuses it. |
-| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo | 30% chance to poison the target. |
-| Expanding Force | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo | User on Psychic Terrain: 1.5x power, hits foes. |
-| Future Sight | Psíquico | Especial | 120 | 100 | 12 | 0 | 1 alvo | Hits two turns after being used. |
-| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Psychic Fangs | Psíquico | Físico | 85 | 100 | 12 | 0 | 1 alvo | Destroys screens, unless the target is immune. _[contato, mordida]_ |
-| Psychic Noise | Psíquico | Especial | 75 | 100 | 12 | 0 | 1 alvo | For 2 turns, the target is prevented from healing. _[som]_ |
-| Psycho Cut | Psíquico | Físico | 70 | 100 | 20 | 0 | 1 alvo | High critical hit ratio. _[corte]_ |
-| Psyshock | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo | Damages target based on Defense, not Sp. Def. |
-| Zen Headbutt | Psíquico | Físico | 80 | 90 | 16 | 0 | 1 alvo | 20% chance to make the target flinch. _[contato]_ |
-| Agility | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Speed by 2. |
-| Cosmic Power | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Defense and Sp. Def by 1. |
-| Gravity | Psíquico | Status | — | — | 8 | 0 | campo todo | 5 turns: no Ground immunities, 1.67x accuracy. |
-| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, special damage to allies is halved. |
-| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, physical damage to allies is halved. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Trick | Psíquico | Status | — | 100 | 12 | 0 | 1 alvo | User switches its held item with the target's. |
-| Meteor Beam | Pedra | Especial | 120 | 90 | 12 | 0 | 1 alvo | Raises user's Sp. Atk by 1 on turn 1. Hits turn 2. |
-| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | 20% chance to make the foe(s) flinch. |
-| Rock Tomb | Pedra | Físico | 60 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
-| Stone Edge | Pedra | Físico | 100 | 80 | 8 | 0 | 1 alvo | High critical hit ratio. |
-| Sandstorm | Pedra | Status | — | — | 8 | 0 | campo todo | For 5 turns, a sandstorm rages. Rock: 1.5x SpD. |
-| Stealth Rock | Pedra | Status | — | — | 20 | 0 | lado adversário | Hurts foes on switch-in. Factors Rock weakness. |
-| Bullet Punch | Aço | Físico | 40 | 100 | 20 | +1 | 1 alvo | Usually goes first. _[contato, soco]_ |
-| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Gyro Ball | Aço | Físico | — | 100 | 8 | 0 | 1 alvo | More power the slower the user than the target. _[contato]_ |
-| Hard Press | Aço | Físico | — | 100 | 12 | 0 | 1 alvo | More power the more HP the target has left. _[contato]_ |
-| Iron Head | Aço | Físico | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to make the target flinch. _[contato]_ |
-| Meteor Mash | Aço | Físico | 90 | 90 | 12 | 0 | 1 alvo | 20% chance to raise the user's Attack by 1. _[contato, soco]_ |
-| Steel Beam | Aço | Especial | 140 | 95 | 8 | 0 | 1 alvo | User loses 50% max HP. |
-| Steel Roller | Aço | Físico | 130 | 100 | 8 | 0 | 1 alvo | Fails if there is no terrain active. Ends the terrain. _[contato]_ |
-| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo | Raises the user's Defense by 2. |
-| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo | For 5 turns, heavy rain powers Water moves. |
+| Brutal Swing | Sombrio | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) | _[contato]_ |
+| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Magnet Rise | Elétrico | Status | — | — | 12 | 0 | si mesmo |  |
+| Body Press | Lutador | Físico | 80 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Brick Break | Lutador | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Focus Punch | Lutador | Físico | 150 | 100 | 20 | -3 | 1 alvo | _[contato, soco]_ |
+| Hammer Arm | Lutador | Físico | 100 | 90 | 12 | 0 | 1 alvo | _[contato, soco]_ |
+| Sunny Day | Fogo | Status | — | — | 8 | 0 | campo todo |  |
+| Aerial Ace | Voador | Físico | 60 | — | 20 | 0 | 1 alvo (qualquer) | _[contato, corte]_ |
+| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | _[contato, corte]_ |
+| Shadow Punch | Fantasma | Físico | 60 | — | 20 | 0 | 1 alvo | _[contato, soco]_ |
+| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Bulldoze | Terra | Físico | 60 | 100 | 20 | 0 | todos ao redor (inclui aliado) |  |
+| Earthquake | Terra | Físico | 100 | 100 | 12 | 0 | todos ao redor (inclui aliado) |  |
+| Mud-Slap | Terra | Especial | 20 | 100 | 12 | 0 | 1 alvo |  |
+| Stomping Tantrum | Terra | Físico | 75 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Ice Punch | Gelo | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Icy Wind | Gelo | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) |  |
+| Body Slam | Normal | Físico | 85 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Double-Edge | Normal | Físico | 120 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Explosion | Normal | Físico | 250 | 100 | 8 | 0 | todos ao redor (inclui aliado) |  |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Self-Destruct | Normal | Físico | 200 | 100 | 8 | 0 | todos ao redor (inclui aliado) |  |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Psych Up | Normal | Status | — | — | 12 | 0 | 1 alvo |  |
+| Scary Face | Normal | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Swagger | Normal | Status | — | 85 | 16 | 0 | 1 alvo |  |
+| Sludge Bomb | Veneno | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Expanding Force | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Future Sight | Psíquico | Especial | 120 | 100 | 12 | 0 | 1 alvo |  |
+| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Psychic Fangs | Psíquico | Físico | 85 | 100 | 12 | 0 | 1 alvo | _[contato, mordida]_ |
+| Psychic Noise | Psíquico | Especial | 75 | 100 | 12 | 0 | 1 alvo | _[som]_ |
+| Psycho Cut | Psíquico | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[corte]_ |
+| Psyshock | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Zen Headbutt | Psíquico | Físico | 80 | 90 | 16 | 0 | 1 alvo | _[contato]_ |
+| Agility | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Cosmic Power | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Gravity | Psíquico | Status | — | — | 8 | 0 | campo todo |  |
+| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Trick | Psíquico | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Meteor Beam | Pedra | Especial | 120 | 90 | 12 | 0 | 1 alvo |  |
+| Rock Slide | Pedra | Físico | 75 | 95 | 12 | 0 | 2 adversários (área) | **Champions:** 20% chance to make the foe(s) flinch. |
+| Rock Tomb | Pedra | Físico | 60 | 95 | 16 | 0 | 1 alvo |  |
+| Stone Edge | Pedra | Físico | 100 | 80 | 8 | 0 | 1 alvo |  |
+| Sandstorm | Pedra | Status | — | — | 8 | 0 | campo todo | **Champions:** For 5 turns, a sandstorm rages. Rock: 1.5x SpD. |
+| Stealth Rock | Pedra | Status | — | — | 20 | 0 | lado adversário |  |
+| Bullet Punch | Aço | Físico | 40 | 100 | 20 | +1 | 1 alvo | _[contato, soco]_ |
+| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Gyro Ball | Aço | Físico | — | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hard Press | Aço | Físico | — | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Iron Head | Aço | Físico | 80 | 100 | 16 | 0 | 1 alvo | **Champions:** 20% chance to make the target flinch. _[contato]_ |
+| Meteor Mash | Aço | Físico | 90 | 90 | 12 | 0 | 1 alvo | _[contato, soco]_ |
+| Steel Beam | Aço | Especial | 140 | 95 | 8 | 0 | 1 alvo |  |
+| Steel Roller | Aço | Físico | 130 | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Iron Defense | Aço | Status | — | — | 16 | 0 | si mesmo |  |
+| Rain Dance | Água | Status | — | — | 8 | 0 | campo todo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

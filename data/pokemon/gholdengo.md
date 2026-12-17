@@ -1,6 +1,6 @@
 # Gholdengo (#1000)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Gholdengo
 
@@ -18,52 +18,52 @@
 
 ## Golpes que aprende no Champions (42)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | Flings the user's item at the target. Power varies. |
-| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Memento | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo | Lowers target's Attack, Sp. Atk by 2. User faints. |
-| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk by 2. |
-| Charge Beam | Elétrico | Especial | 50 | 90 | 12 | 0 | 1 alvo | 70% chance to raise the user's Sp. Atk by 1. |
-| Electro Ball | Elétrico | Especial | — | 100 | 12 | 0 | 1 alvo | More power the faster the user is than the target. |
-| Thunder | Elétrico | Especial | 110 | 70 | 12 | 0 | 1 alvo | 30% chance to paralyze. Can't miss in rain. |
-| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. _[contato, soco]_ |
-| Thunderbolt | Elétrico | Especial | 90 | 100 | 16 | 0 | 1 alvo | 10% chance to paralyze the target. |
-| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) | No additional effect. Hits adjacent foes. |
-| Focus Blast | Lutador | Especial | 120 | 70 | 8 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Focus Punch | Lutador | Físico | 150 | 100 | 20 | -3 | 1 alvo | Fails if the user takes damage before it hits. _[contato, soco]_ |
-| Low Kick | Lutador | Físico | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. _[contato]_ |
-| Low Sweep | Lutador | Físico | 65 | 100 | 20 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. _[contato]_ |
-| Hex | Fantasma | Especial | 65 | 100 | 12 | 0 | 1 alvo | Power doubles if the target has a status ailment. |
-| Night Shade | Fantasma | Especial | — | 100 | 16 | 0 | 1 alvo | Does damage equal to the user's level. |
-| Poltergeist | Fantasma | Físico | 110 | 90 | 8 | 0 | 1 alvo | Fails if the target has no held item. |
-| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Sp. Def by 1. |
-| Shadow Punch | Fantasma | Físico | 60 | — | 20 | 0 | 1 alvo | This move does not check accuracy. _[contato, soco]_ |
-| Confuse Ray | Fantasma | Status | — | 100 | 12 | 0 | 1 alvo | Confuses the target. |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Recover | Normal | Status | — | — | 8 | 0 | si mesmo | Heals the user by 50% of its max HP. |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Psyshock | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo | Damages target based on Defense, not Sp. Def. |
-| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, special damage to allies is halved. |
-| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado | For 5 turns, physical damage to allies is halved. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
-| Trick | Psíquico | Status | — | 100 | 12 | 0 | 1 alvo | User switches its held item with the target's. |
-| Power Gem | Pedra | Especial | 80 | 100 | 20 | 0 | 1 alvo | No additional effect. |
-| Sandstorm | Pedra | Status | — | — | 8 | 0 | campo todo | For 5 turns, a sandstorm rages. Rock: 1.5x SpD. |
-| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Heavy Slam | Aço | Físico | — | 100 | 12 | 0 | 1 alvo | More power the heavier the user than the target. _[contato]_ |
-| Iron Head | Aço | Físico | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to make the target flinch. _[contato]_ |
-| Make It Rain | Aço | Especial | 120 | 95 | 8 | 0 | 2 adversários (área) | Lowers the user's Sp. Atk by 2. Hits foe(s). |
-| Steel Beam | Aço | Especial | 140 | 95 | 8 | 0 | 1 alvo | User loses 50% max HP. |
-| Metal Sound | Aço | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Sp. Def by 2. _[som]_ |
-| Surf | Água | Especial | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) | Hits adjacent Pokemon. Double damage on Dive. |
+| Fling | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo |  |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Memento | Sombrio | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo |  |
+| Charge Beam | Elétrico | Especial | 50 | 90 | 12 | 0 | 1 alvo |  |
+| Electro Ball | Elétrico | Especial | — | 100 | 12 | 0 | 1 alvo |  |
+| Thunder | Elétrico | Especial | 110 | 70 | 12 | 0 | 1 alvo |  |
+| Thunder Punch | Elétrico | Físico | 75 | 100 | 16 | 0 | 1 alvo | _[contato, soco]_ |
+| Thunderbolt | Elétrico | Especial | 90 | 100 | 16 | 0 | 1 alvo |  |
+| Dazzling Gleam | Fada | Especial | 80 | 100 | 12 | 0 | 2 adversários (área) |  |
+| Focus Blast | Lutador | Especial | 120 | 70 | 8 | 0 | 1 alvo |  |
+| Focus Punch | Lutador | Físico | 150 | 100 | 20 | -3 | 1 alvo | _[contato, soco]_ |
+| Low Kick | Lutador | Físico | — | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Low Sweep | Lutador | Físico | 65 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Hex | Fantasma | Especial | 65 | 100 | 12 | 0 | 1 alvo |  |
+| Night Shade | Fantasma | Especial | — | 100 | 16 | 0 | 1 alvo |  |
+| Poltergeist | Fantasma | Físico | 110 | 90 | 8 | 0 | 1 alvo |  |
+| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Shadow Punch | Fantasma | Físico | 60 | — | 20 | 0 | 1 alvo | _[contato, soco]_ |
+| Confuse Ray | Fantasma | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Recover | Normal | Status | — | — | 8 | 0 | si mesmo |  |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Psyshock | Psíquico | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Light Screen | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Reflect | Psíquico | Status | — | — | 20 | 0 | seu lado |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
+| Trick | Psíquico | Status | — | 100 | 12 | 0 | 1 alvo |  |
+| Power Gem | Pedra | Especial | 80 | 100 | 20 | 0 | 1 alvo |  |
+| Sandstorm | Pedra | Status | — | — | 8 | 0 | campo todo | **Champions:** For 5 turns, a sandstorm rages. Rock: 1.5x SpD. |
+| Flash Cannon | Aço | Especial | 80 | 100 | 12 | 0 | 1 alvo |  |
+| Heavy Slam | Aço | Físico | — | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Iron Head | Aço | Físico | 80 | 100 | 16 | 0 | 1 alvo | **Champions:** 20% chance to make the target flinch. _[contato]_ |
+| Make It Rain | Aço | Especial | 120 | 95 | 8 | 0 | 2 adversários (área) | **Champions:** Lowers the user's Sp. Atk by 2. Hits foe(s). |
+| Steel Beam | Aço | Especial | 140 | 95 | 8 | 0 | 1 alvo |  |
+| Metal Sound | Aço | Status | — | 100 | 20 | 0 | 1 alvo | _[som]_ |
+| Surf | Água | Especial | 90 | 100 | 16 | 0 | todos ao redor (inclui aliado) |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 

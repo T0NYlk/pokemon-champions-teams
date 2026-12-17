@@ -1,6 +1,6 @@
 # Thievul (#828)
 
-> Gerado automaticamente em 2026-12-17 13:21 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
+> Gerado automaticamente em 2026-12-17 13:23 UTC a partir do Pokémon Showdown (mod `champions`, commit `a458f9d8c3`). Regulação atual: **Reg M-D**. Não edite à mão: rode o workflow de atualização.
 
 ## Thievul
 
@@ -19,61 +19,61 @@
 
 ## Golpes que aprende no Champions (51)
 
-Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.**
+Megas usam os mesmos golpes da forma base. Esta lista é completa: **se um golpe não está aqui, este Pokémon NÃO aprende no Champions.** O efeito de cada golpe está em `data/moves.md`; aqui só aparece quando mudou no Champions.
 
-| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Efeito |
+| Golpe | Tipo | Cat. | Poder | Prec. | PP | Prior. | Alvo | Notas |
 |---|---|---|---|---|---|---|---|---|
-| First Impression | Inseto | Físico | 100 | 100 | 12 | +2 | 1 alvo | Nearly always goes first. First turn out only. _[contato]_ |
-| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | User switches out after damaging the target. _[contato]_ |
-| Assurance | Sombrio | Físico | 60 | 100 | 12 | 0 | 1 alvo | Power doubles if target was damaged this turn. _[contato]_ |
-| Beat Up | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo | All healthy allies aid in damaging the target. |
-| Crunch | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Defense by 1. _[contato, mordida]_ |
-| Dark Pulse | Sombrio | Especial | 80 | 100 | 16 | 0 | 1 alvo (qualquer) | 20% chance to make the target flinch. |
-| Foul Play | Sombrio | Físico | 95 | 100 | 16 | 0 | 1 alvo | Uses target's Attack stat in damage calculation. _[contato]_ |
-| Knock Off | Sombrio | Físico | 65 | 100 | 20 | 0 | 1 alvo | 1.5x damage if foe holds an item. Removes item. _[contato]_ |
-| Lash Out | Sombrio | Físico | 75 | 100 | 8 | 0 | 1 alvo | 2x power if the user had a stat lowered this turn. _[contato]_ |
-| Night Slash | Sombrio | Físico | 70 | 100 | 20 | 0 | 1 alvo | High critical hit ratio. _[contato, corte]_ |
-| Snarl | Sombrio | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | 100% chance to lower the foe(s) Sp. Atk by 1. _[som]_ |
-| Sucker Punch | Sombrio | Físico | 70 | 100 | 8 | +1 | 1 alvo | Usually goes first. Fails if target is not attacking. _[contato]_ |
-| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | If the user has no item, it steals the target's. _[contato]_ |
-| Fake Tears | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Sp. Def by 2. |
-| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo | Raises the user's Sp. Atk by 2. |
-| Parting Shot | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Lowers target's Atk, Sp. Atk by 1. User switches. _[som]_ |
-| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | Target can't use status moves its next 3 turns. |
-| Torment | Sombrio | Status | — | 100 | 16 | 0 | 1 alvo | Target can't select the same move twice in a row. |
-| Thunder Fang | Elétrico | Físico | 65 | 95 | 16 | 0 | 1 alvo | 10% chance to paralyze. 10% chance to flinch. _[contato, mordida]_ |
-| Play Rough | Fada | Físico | 90 | 90 | 12 | 0 | 1 alvo | 10% chance to lower the target's Attack by 1. _[contato]_ |
-| Quick Guard | Lutador | Status | — | — | 16 | +3 | seu lado | Protects allies from priority attacks this turn. |
-| Burning Jealousy | Fogo | Especial | 70 | 100 | 8 | 0 | 2 adversários (área) | 100% burns a target that had a stat rise this turn. |
-| Fire Fang | Fogo | Físico | 65 | 95 | 16 | 0 | 1 alvo | 10% chance to burn. 10% chance to flinch. _[contato, mordida]_ |
-| Acrobatics | Voador | Físico | 55 | 100 | 16 | 0 | 1 alvo (qualquer) | Power doubles if the user has no held item. _[contato]_ |
-| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo | 20% chance to lower the target's Sp. Def by 1. |
-| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | High critical hit ratio. _[contato, corte]_ |
-| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | More power the heavier the target. _[contato]_ |
-| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | 100% chance to raise the user's Speed by 1. _[contato]_ |
-| Dig | Terra | Físico | 80 | 100 | 12 | 0 | 1 alvo | Digs underground turn 1, strikes turn 2. _[contato]_ |
-| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo | 100% chance to lower the target's Speed by 1. |
-| Ice Fang | Gelo | Físico | 65 | 95 | 16 | 0 | 1 alvo | 10% chance to freeze. 10% chance to flinch. _[contato, mordida]_ |
-| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | Power doubles if user is burn/poison/paralyzed. _[contato]_ |
-| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. _[contato]_ |
-| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo | User cannot move next turn. |
-| Quick Attack | Normal | Físico | 40 | 100 | 20 | +1 | 1 alvo | Usually goes first. _[contato]_ |
-| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | Power doubles if others used Round this turn. _[som]_ |
-| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | User must be asleep. 30% chance to flinch target. _[som]_ |
-| Tail Slap | Normal | Físico | 25 | 85 | 12 | 0 | 1 alvo | Hits 2-5 times in one turn. _[contato]_ |
-| Attract | Normal | Status | — | 100 | 16 | 0 | 1 alvo | A target of the opposite gender gets infatuated. |
-| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo | User switches, passing stat changes and more. |
-| Double Team | Normal | Status | — | — | 16 | 0 | si mesmo | Raises the user's evasiveness by 1. |
-| Endure | Normal | Status | — | — | 12 | +4 | si mesmo | User survives attacks this turn with at least 1 HP. |
-| Howl | Normal | Status | — | — | 20 | 0 | seu time | Raises the user's and ally's Attack by 1. _[som]_ |
-| Protect | Normal | Status | — | — | 8 | +4 | si mesmo | Prevents moves from affecting the user this turn. |
-| Roar | Normal | Status | — | — | 20 | -6 | 1 alvo | Forces the target to switch to a random ally. _[som]_ |
-| Screech | Normal | Status | — | 100 | 20 | 0 | 1 alvo | Lowers the target's Defense by 2. _[som]_ |
-| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo | User must be asleep. Uses another known move. |
-| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo | User takes 1/4 its max HP to put in a substitute. |
-| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo | 10% chance to lower the target's Sp. Def by 1. |
-| Agility | Psíquico | Status | — | — | 20 | 0 | si mesmo | Raises the user's Speed by 2. |
-| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo | User sleeps 2 turns and restores HP and status. |
+| First Impression | Inseto | Físico | 100 | 100 | 12 | +2 | 1 alvo | **Champions:** Nearly always goes first. First turn out only. _[contato]_ |
+| U-turn | Inseto | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Assurance | Sombrio | Físico | 60 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Beat Up | Sombrio | Físico | — | 100 | 12 | 0 | 1 alvo |  |
+| Crunch | Sombrio | Físico | 80 | 100 | 16 | 0 | 1 alvo | _[contato, mordida]_ |
+| Dark Pulse | Sombrio | Especial | 80 | 100 | 16 | 0 | 1 alvo (qualquer) |  |
+| Foul Play | Sombrio | Físico | 95 | 100 | 16 | 0 | 1 alvo | _[contato]_ |
+| Knock Off | Sombrio | Físico | 65 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Lash Out | Sombrio | Físico | 75 | 100 | 8 | 0 | 1 alvo | _[contato]_ |
+| Night Slash | Sombrio | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato, corte]_ |
+| Snarl | Sombrio | Especial | 55 | 95 | 16 | 0 | 2 adversários (área) | _[som]_ |
+| Sucker Punch | Sombrio | Físico | 70 | 100 | 8 | +1 | 1 alvo | _[contato]_ |
+| Thief | Sombrio | Físico | 60 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Fake Tears | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Nasty Plot | Sombrio | Status | — | — | 20 | 0 | si mesmo |  |
+| Parting Shot | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo | _[som]_ |
+| Taunt | Sombrio | Status | — | 100 | 20 | 0 | 1 alvo |  |
+| Torment | Sombrio | Status | — | 100 | 16 | 0 | 1 alvo |  |
+| Thunder Fang | Elétrico | Físico | 65 | 95 | 16 | 0 | 1 alvo | _[contato, mordida]_ |
+| Play Rough | Fada | Físico | 90 | 90 | 12 | 0 | 1 alvo | _[contato]_ |
+| Quick Guard | Lutador | Status | — | — | 16 | +3 | seu lado |  |
+| Burning Jealousy | Fogo | Especial | 70 | 100 | 8 | 0 | 2 adversários (área) |  |
+| Fire Fang | Fogo | Físico | 65 | 95 | 16 | 0 | 1 alvo | _[contato, mordida]_ |
+| Acrobatics | Voador | Físico | 55 | 100 | 16 | 0 | 1 alvo (qualquer) | _[contato]_ |
+| Shadow Ball | Fantasma | Especial | 80 | 100 | 16 | 0 | 1 alvo |  |
+| Shadow Claw | Fantasma | Físico | 70 | 100 | 16 | 0 | 1 alvo | _[contato, corte]_ |
+| Grass Knot | Grama | Especial | — | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Trailblaze | Grama | Físico | 50 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Dig | Terra | Físico | 80 | 100 | 12 | 0 | 1 alvo | _[contato]_ |
+| Mud Shot | Terra | Especial | 55 | 95 | 16 | 0 | 1 alvo |  |
+| Ice Fang | Gelo | Físico | 65 | 95 | 16 | 0 | 1 alvo | _[contato, mordida]_ |
+| Facade | Normal | Físico | 70 | 100 | 20 | 0 | 1 alvo | _[contato]_ |
+| Giga Impact | Normal | Físico | 150 | 90 | 8 | 0 | 1 alvo | _[contato]_ |
+| Hyper Beam | Normal | Especial | 150 | 90 | 8 | 0 | 1 alvo |  |
+| Quick Attack | Normal | Físico | 40 | 100 | 20 | +1 | 1 alvo | _[contato]_ |
+| Round | Normal | Especial | 60 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Snore | Normal | Especial | 50 | 100 | 16 | 0 | 1 alvo | _[som]_ |
+| Tail Slap | Normal | Físico | 25 | 85 | 12 | 0 | 1 alvo | _[contato]_ |
+| Attract | Normal | Status | — | 100 | 16 | 0 | 1 alvo |  |
+| Baton Pass | Normal | Status | — | — | 20 | 0 | si mesmo |  |
+| Double Team | Normal | Status | — | — | 16 | 0 | si mesmo |  |
+| Endure | Normal | Status | — | — | 12 | +4 | si mesmo |  |
+| Howl | Normal | Status | — | — | 20 | 0 | seu time | _[som]_ |
+| Protect | Normal | Status | — | — | 8 | +4 | si mesmo |  |
+| Roar | Normal | Status | — | — | 20 | -6 | 1 alvo | _[som]_ |
+| Screech | Normal | Status | — | 100 | 20 | 0 | 1 alvo | _[som]_ |
+| Sleep Talk | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Substitute | Normal | Status | — | — | 12 | 0 | si mesmo |  |
+| Psychic | Psíquico | Especial | 90 | 100 | 12 | 0 | 1 alvo |  |
+| Agility | Psíquico | Status | — | — | 20 | 0 | si mesmo |  |
+| Rest | Psíquico | Status | — | — | 8 | 0 | si mesmo |  |
 
 ## Golpes comuns em Doubles que ele NÃO aprende
 
