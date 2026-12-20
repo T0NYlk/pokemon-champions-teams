@@ -1,11 +1,12 @@
 # Meta atual — análise (Reg M-D)
 
-> Escrito pelo Claude. Última revisão: **2026-12-17** (Reg M-D começou em 02/12/2026; dados de 2 semanas).
+> Escrito pelo Claude. Última revisão: **2026-12-20** (Reg M-D começou em 02/12/2026; dados de 2 semanas).
 > Revisado todo mês pela tarefa automática e quando sai patch ou regulação nova.
 > Números de uso completos e automáticos: `meta/uso-showdown.md`. Para o meta da semana, consulte o Pikalytics na hora.
 
 ## Situação
 
+- **Revisão de 20/12/2026:** sem mudanças desde 17/12 (Serebii segue na 1.3.0, nenhuma regulação ou patch novo; busca na web só confirmou a M-D e o patch de 02/12). Números e leitura do meta abaixo mantidos.
 - **Revisão de 17/12/2026:** Pikalytics e Serebii acessados; o Serebii não lista patch posterior ao 1.3.0 e nenhuma regulação nova foi anunciada (a M-D vai até 03/03/2027). Wisp Coach: só a descrição da página era acessível (ranking é pago), então a seção do Wisp segue a de 07/12. Oakalytics: o guia M-D mais novo é o de 07/12 (sem números novos). `data/` (Showdown de 17/12) segue na M-D.
 
 - **Regulação:** M-D, de 02/12/2026 (02:00 UTC) a 03/03/2027 (01:59 UTC). Temporada ranked M-9 vai de 02/12/2026 a 06/01/2027.
