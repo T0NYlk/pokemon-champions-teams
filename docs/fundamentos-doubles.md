@@ -21,7 +21,7 @@ Checklist que todo time precisa passar antes de ser entregue.
 - **Intimidate** é punido por Defiant (Kingambit), Competitive, Contrary, Mirror Herb e Adrenaline Orb, e ignorado por Oblivious, Own Tempo, Inner Focus e Scrappy.
 - **Focus Sash** é quebrada por Fake Out, golpes multi-hit, clima e Rocky Helmet.
 - **Choice Scarf/Band/Specs** prendem no golpe até trocar. Bons em quem troca bastante. Ruins em suporte.
-- **Ranked sem Open Team Sheet:** o adversário não sabe itens nem golpes. Scarf inesperado, golpes de cobertura e duas Megas no time são armas reais.
+- **Ranked sem Open Team Sheet:** o adversário não sabe itens nem golpes. Scarf inesperado, golpes de cobertura e duas Megas no time são armas reais. Com lista aberta (torneios), item e golpe escondidos deixam de contar; duas Megas continuam valendo, porque a escolha é na hora.
 - **Duas Mega Stones** no mesmo time são permitidas (só uma evolui por partida). Aumenta a flexibilidade na prévia.
 
 ## 3. Arquétipos mais comuns
@@ -50,4 +50,5 @@ Checklist que todo time precisa passar antes de ser entregue.
 - [ ] Prévia: para cada arquétipo comum (Trick Room, Tailwind, Sol, Chuva) existe uma escolha de 4 definida.
 - [ ] Há pelo menos uma forma de trocar com vantagem (Parting Shot, U-turn, Volt Switch, Eject Button ou Fake Out + troca).
 - [ ] Há resposta para o clima do adversário (seu próprio clima, habilidade ou golpe que não depende dele).
+- [ ] O time funciona em MD3 com lista aberta: há um segundo lead, a surpresa vale mesmo revelada e os matchups ruins estão assumidos.
 - [ ] Usou as mudanças do Champions (`data/champions-changes.md`) e não os valores de SV.

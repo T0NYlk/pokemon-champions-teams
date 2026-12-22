@@ -17,6 +17,8 @@ Base de dados completa e sempre atualizada do **Pokémon Champions** (regulaçã
 | `data/speed-tiers.md` | Velocidades no nível 50 | Automático |
 | `meta/uso-showdown.md` | Uso, itens, golpes, spreads e parceiros mais comuns no Showdown | Automático, mensal |
 | `meta/meta-atual.md`, `meta/patches.md` | Análise do meta e histórico de patches | Claude, mensal |
+| `meta/torneios-limitless.md` | Uso e vitória em torneios online MD3 (`scripts/meta_limitless.py`) | Claude, antes de torneio |
+| `torneios/` | Filtros, matriz de avaliação de torneio e plano | Claude, quando algo muda |
 | `times/` | Um documento completo (estilo Cybertron) para cada time finalizado | Claude, quando o time fica pronto |
 | `calc/` | Calculadora de dano, otimizador de spread e conferência de set (`checar`: o Pokémon aprende o golpe? aceita o time colado do Showdown ou PokéSynergy), counters do meta (`respostas`), com o motor oficial do Smogon/Showdown em modo Champions | Automático, toda segunda |
 | `docs/` | Regras, mecânicas, modelo de apresentação de time, tipos de pedido, fundamentos | Manual |
