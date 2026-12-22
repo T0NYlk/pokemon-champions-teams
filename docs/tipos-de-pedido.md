@@ -10,6 +10,7 @@ O usuário pede times de estilos diferentes. Identifique o estilo (ou pergunte s
 | **Anti-meta** | Ganhar especificamente do que está no topo agora | Ler os top 10 do uso e escolher respostas diretas (ex.: muitos Heatran → Terra especial e Lutador). | `meta/uso-showdown.md` (sets, parceiros) |
 | **Em volta de um Pokémon ou Mega** | Construir ao redor de uma peça escolhida | Começar pelo que a peça precisa (controle de velocidade, proteção, cobertura das fraquezas) e completar. | `data/pokemon/<nome>.md` |
 | **Melhorar o meu time** | Ajustar um time dado pelo usuário | Diagnóstico primeiro (fraquezas, velocidade, função de cada um), mudanças mínimas, e explicar o que cada troca resolve. | tudo |
+| **Torneio** (usuário traz um torneio ou pede time para um) | Decidir se vale entrar e chegar preparado | Passar pela ficha e pela matriz; depois avaliar o time atual, o ajuste e o treino até o prazo da lista | `torneios/ficha.md`, `torneios/matriz.md`, `meta/torneios-limitless.md` |
 | **Para iniciantes / fácil de jogar** | Jogável sem decisões difíceis | Planos simples (Tailwind + atacantes, Trick Room direto), poucos Pokémon dependentes de leitura do adversário. | `docs/fundamentos-doubles.md` |
 
 ## Meta + anti-meta (pedido frequente)
@@ -28,9 +29,9 @@ Se o pedido for claro, não pergunte: monte e ofereça ajustes no fim.
 ## Preferências do usuário que já se sabe
 
 - Gosta de times com surpresa e combos que usam mecânicas novas, mas sempre jogáveis.
-- Acha Tailwind comum demais. Pode usar quando for a melhor opção, mas explique o porquê.
+- Tailwind sem restrição (acha que vence mais com times que usam).
 - Não gosta de Mega Abomasnow.
 - Gosta de H-Zoroark (Illusion), que encaixa em times diferentes.
-- Não gosta de golpes de baixa precisão (ex.: Hurricane errando demais).
-- Joga o ranked do jogo: o adversário não vê golpes nem itens.
+- Precisão abaixo de 100 não é problema por si só; Thunder e Hurricane (70) só quando o time sustenta a chuva.
+- Joga o ranked (o adversário não vê golpes nem itens) e torneios online, muitas vezes com lista aberta: a surpresa precisa valer mesmo revelada.
 - Quer explicações detalhadas como as do Cybertron (`docs/apresentacao-de-time.md`).

@@ -61,6 +61,12 @@ Jolly Nature
 - Knock Off
 ```
 
+Entregue **dois** pastes, gerados por `python scripts/paste_time.py times/<nome>.json` (com o time ainda em conversa, escreva os dois à mão):
+- **Completo:** com os SP. É só do usuário, para importar e para a lista fechada dos juízes.
+- **Aberto (open team sheet):** sem os SP. É o que o adversário vê: Pokémon, item, habilidade, natureza e golpes. É o que se cola no torneio de lista aberta.
+
+**Código de importação no jogo:** só o jogo gera, depois que o usuário monta o time. Peça e registre; se ainda não existe, escreva "a gerar no jogo".
+
 ## 4. Checklist de montagem no jogo
 
 Tabela com o que o jogador precisa fazer no Champions: habilidade oculta a trocar, naturezas, golpes a ensinar, itens a comprar e custo aproximado em VP.
@@ -85,7 +91,7 @@ Para a abertura principal: 2 planos seus x 2 ou 3 respostas do adversário (ex.:
 | Tipo de adversário | Leve estes 4 | Abertura |
 |---|---|---|
 
-Cubra no mínimo: ofensivo padrão, Trick Room, Tailwind, Commander, chuva, sol, times com muitas Fadas e o espelho do arquétipo.
+Cubra no mínimo: ofensivo padrão, Trick Room, Tailwind, Commander, chuva, sol, times com muitas Fadas e o espelho do arquétipo. **Chuva, sol, Trick Room e Tailwind** levam também uma frase de plano: o que fazer no turno 1 e quem fecha o jogo.
 
 ## 8. Matchups contra o meta
 
@@ -117,10 +123,30 @@ Lista curta do que o time faz melhor que os times comuns.
 - 3 a 5 erros que um jogador novo com o time cometeria.
 - Trocas possíveis: "se você enfrenta muito X, troque Y por Z" (sempre com golpes já conferidos).
 
+## 14. MD3 com open team sheet
+
+Obrigatória em todo time, mesmo para MD1.
+
+| | O que o adversário já sabe | Seu lead e plano | O que muda se ele se adaptar |
+|---|---|---|---|
+| **Jogo 1** | A lista (sem SP) | Lead principal | |
+| **Jogo 2** | Seu lead, seus 4 e seu ritmo | Depois de vencer / depois de perder | |
+| **Jogo 3** | Tudo, menos os SP | A linha mais segura | |
+
+- **Surpresa que funciona revelada:** diga qual é e por que continua boa com a lista na mão do adversário (ele precisa gastar turno, mudar o lead ou deixar alguém no banco). Se só funciona escondida (Scarf inesperado, Illusion que a lista entrega), não é o plano do time.
+- **O que ainda fica escondido:** SP e velocidade exata. Diga qual número pega o adversário de surpresa.
+- **Matchups ruins assumidos:** 1 a 3, com o plano de menor dano e quando aceitar a derrota do jogo 1 para guardar informação.
+
+## 15. O que testar antes do torneio
+
+Lista curta (3 a 5), em ordem de prioridade: a matchup ou decisão, como testar e o resultado que faz mudar o time.
+
+No PDF, as seções 14 e 15 entram em `secoes_extra`.
+
 ---
 
 ## Quando usar este modelo
 
-- **Durante a montagem** (propostas, ajustes, dúvidas): responda na conversa, de forma enxuta (seções 0, 1, 2 resumida, 6 e 10), sem criar documento.
+- **Durante a montagem** (propostas, ajustes, dúvidas): responda na conversa, de forma enxuta (seções 0, 1, 2 resumida, 3, 6, 7, 10, 14 e 15, as quatro últimas em poucas linhas), sem criar documento.
 - **Quando o time estiver 100% montado** (o usuário confirmou a versão final): gere o **PDF** do time com todas as seções acima, seguindo `docs/pdf-do-time.md` (JSON + `scripts/gerar_pdf_time.py`, salvo em `/mnt/project-files` para aparecer na aba Contexto).
 - **Se o time mudar depois:** edite o mesmo JSON, anote em `historico` e gere o PDF de novo com o mesmo nome.

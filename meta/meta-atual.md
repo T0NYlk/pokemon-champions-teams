@@ -13,6 +13,17 @@
 - **O que entrou:** 24 Pokémon (Grumpig, Flygon, Zangoose, Seviper, Kecleon, Regirock, Regice, Registeel, Latias, Latios, Porygon-Z, Heatran, Regigigas, Cryogonal, Cobalion, Terrakion, Virizion, Greninja-Bond, Regieleki, Regidrago, Grafaiai, Flamigo, Dondozo, Tatsugiri), 4 Megas (Latias, Latios, Heatran, Tatsugiri) e 8 itens (Choice Band, Choice Specs, Assault Vest, Weakness Policy, Mirror Herb, Flame Orb, Toxic Orb, Adrenaline Orb).
 - **Amostra:** 2 semanas de formato. Ainda é tendência, não meta consolidado.
 
+## Torneios online do Limitless, 08 a 21/12/2026 (lido em 22/12)
+
+Fonte: listas públicas do [Limitless](https://play.limitlesstcg.com/), só MD3 com 33+ jogadores. Semana de 08 a 14/12: 34 torneios, 2.357 listas. Semana de 15 a 21/12: 22 torneios, 1.874 listas ([tabela completa](torneios-limitless.md)). A vitória é por rodada de quem inscreveu o Pokémon, e a média geral é 48,3%: compare com ela, não com 50%.
+
+- **Caíram:** Heatran (37,8% para 24,8% de uso), Froslass (16,8% para 10,9%), Regieleki (17,1% para 11,2%), Rillaboom (59,6% para 53,7%), Regidrago (19,9% para 15,9%).
+- **Subiram:** Incineroar (18,2% para 25,9%), Basculegion (21,3% para 26,7%), Mega Floette (8,8% para 14,2%, com 55,2% de vitória), Kingambit (14,9% para 18,2%).
+- **Núcleo a respeitar:** Mega Salamence + Kingambit + Basculegion + Sneasler + Rillaboom, 61,6% de vitória em 30 listas (amostra pequena). Ganhou três torneios de 139, 157 e 192 jogadores entre 19 e 21/12, com Froslass, Regieleki ou Heatran na sexta vaga.
+- **Floette + Basculegion:** 55,5% em 280 listas.
+- **Froslass + Regieleki:** 46,7% em 336 listas, abaixo da média.
+- **Chuva com Mega Golisopod** (Pelipper, Archaludon, Golisopod): 55,2% em 66 listas com Basculegion macho e 49% em 21 listas com a fêmea (amostra pequena).
+
 ## Primeiros números da M-D (histórico; Pikalytics, 05/12/2026, 9.056 jogos no Showdown)
 
 Ordem de uso (do mais usado ao menos), com taxa de vitória:

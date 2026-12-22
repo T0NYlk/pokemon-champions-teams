@@ -14,8 +14,9 @@ Todo time finalizado vira um **PDF** bem explicado, com sprites, tipos coloridos
    ```
 3. Se o gerador recusar (golpe que o Pokémon não aprende, item repetido, SP inválido, cálculo inválido), **corrija o time** e gere de novo. Nunca contorne a validação.
 4. Atualize `times/README.md`, faça commit (`time: <nome>`) com o `.json` e o `.pdf` e dê push.
-5. Na resposta, anexe o PDF (em `post_message`, use `attached_outputs` com `kind: "file"` e o caminho em `/mnt/project-files`) e diga que ele está na aba Contexto.
-6. Se o time mudar depois, edite o mesmo JSON, acrescente uma linha em `historico` e gere o PDF de novo **com o mesmo nome** (substitui o antigo).
+5. Rode `python scripts/paste_time.py times/<nome-do-time>.json` e mande o paste completo e o aberto na resposta.
+6. Anexe o PDF (em `post_message`, use `attached_outputs` com `kind: "file"` e o caminho em `/mnt/project-files`) e diga que ele está na aba Contexto.
+7. Se o time mudar depois, edite o mesmo JSON, acrescente uma linha em `historico` e gere o PDF de novo **com o mesmo nome** (substitui o antigo).
 
 ## O que escrever (qualidade)
 
@@ -37,6 +38,7 @@ O PDF é para alguém ler e entender o time **sem ter visto a conversa**. Então
 | `arquetipo`, `dificuldade` | sim | Ex.: "Commander + Aurora Veil", "Média" |
 | `resumo_rapido` | sim | O plano em uma frase |
 | `secoes_extra` | não | Seções a mais depois do resumo: lista de `{"titulo", "paragrafos", "tabela": {"cabecalho", "linhas"}}`, por exemplo "Por que este time serve para o torneio X" |
+| `secoes_extra` para torneio | sim, em time novo | Duas seções: "MD3 com lista aberta" (tabela jogo 1/2/3, surpresa que vale revelada, matchups ruins) e "O que testar antes do torneio". Veja as seções 14 e 15 de `apresentacao-de-time.md` |
 | `ideia` | sim | Lista de parágrafos: o plano e por que funciona no meta |
 | `como_nasceu`, `como_vence` | sim | Parágrafos |
 | `pokemon` | sim | 6 objetos (abaixo) |
