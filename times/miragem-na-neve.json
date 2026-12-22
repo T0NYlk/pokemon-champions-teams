@@ -1,0 +1,681 @@
+{
+ "nome": "Miragem na Neve",
+ "tipo": "Criativo (ranked e Global Challenge)",
+ "arquetipo": "Neve + Aurora Veil com Glaceon evasiva (Snow Cloak + Bright Powder) e banco de Fake Out",
+ "dificuldade": "Média",
+ "resumo_rapido": "Mega Froslass põe a neve e a Aurora Veil; a Glaceon, que desvia de 28% dos golpes e tem 1,5x de Defesa na neve, despeja Blizzards; Sneasler, Rillaboom, Heatran e Primarina viram a partida quando o lead adversário countera.",
+ "ideia": [
+  "O time gira em torno de um lead só: **Mega Froslass + Glaceon**. A Froslass Mega Evolui no turno 1, a neve cai, a Aurora Veil sobe antes de quase tudo (179 de Velocidade) e a Glaceon fica com Snow Cloak ativa. Na neve, com Bright Powder, um golpe de 100% acerta a Glaceon só 72% das vezes, e ela ainda recebe metade do dano pela Veil e 1,5x de Defesa pela neve.",
+  "As duas atacam com Blizzard, que na neve não erra. Rillaboom, Garchomp, Mega Salamence, Whimsicott e Regidrago (com as duas Blizzards) caem rápido. E o lead não liga para Intimidate (as duas são especiais) nem para Fake Out na Froslass (ela é Fantasma).",
+  "O banco existe para virar o jogo quando o lead adversário é ruim para nós: Sneasler e Rillaboom têm Fake Out e matam Heatran; o Sneasler segura o Kingambit; o Heatran cobre Aço e Fada; a Primarina cobre Regidrago e Heatran e dá Icy Wind."
+ ],
+ "como_nasceu": [
+  "Pedido do Tony: refazer o combo Mega Froslass + Glaceon de Bright Powder que ele viu num vídeo (Cybertron) na regulação anterior, para usar o mesmo lead na maioria das partidas da M-D. O Pikalytics de 18/12/2026 mostra a Glaceon com Bright Powder em 87,5% dos sets de BO3 da M-D (amostra pequena: 56 jogos, 28-28) e um time quase igual a este (Froslass-Mega, Glaceon, Incineroar, Rillaboom, Sneasler, Primarina, do byte_v24) com 9-2 num torneio do Limitless.",
+  "Troquei o Incineroar pelo Heatran porque o time já tem dois Fake Out (Sneasler e Rillaboom) e precisava de resposta a Aço e Fada, que batem forte na dupla de Gelo. O Mud Shot entrou na Glaceon no lugar do Calm Mind e do Ice Shard: é a única forma de a dupla do lead derrubar o Heatran sozinha."
+ ],
+ "como_vence": [
+  "Turno 1: Veil + Blizzard. Turnos 2 a 4: Blizzards na neve, com a Glaceon desviando e a Veil segurando. Quando a neve ou a Veil acabam, o banco (Sneasler, Rillaboom) limpa com Fake Out, Close Combat e Grassy Glide. Se a Glaceon sobreviver ao fim do jogo, ela costuma vencer sozinha contra quem não tem golpe que ignora a esquiva."
+ ],
+ "pokemon": [
+  {
+   "species": "Froslass",
+   "item": "Froslassite",
+   "ability": "Cursed Body",
+   "nature": "Timid",
+   "sp": "3/0/0/17/23/23",
+   "moves": [
+    "Blizzard",
+    "Shadow Ball",
+    "Aurora Veil",
+    "Protect"
+   ],
+   "funcao": "A Mega do time: traz a neve (que liga a esquiva da Glaceon), levanta a Aurora Veil no turno 1 sem medo de Fake Out e bate com 140 de Atq. Esp.",
+   "golpes_explicacao": {
+    "Blizzard": "Gelo 110 em área que **não erra na neve**: Rillaboom (88,4–105,5%), Regidrago (74,3–87,9%), Garchomp (168,6–201,1%).",
+    "Shadow Ball": "Fantasma 80: Basculegion (85,3–101,5%), a Froslass adversária (75,7–89,3%) e o Heatran (31,8–37,9%), que somado ao Mud Shot da Glaceon passa de 98%.",
+    "Aurora Veil": "Corta pela metade o dano físico e especial do seu lado por 5 turnos. Só funciona na neve, e a Mega já traz a neve.",
+    "Protect": "Para o turno em que Kingambit, Heatran ou Basculegion miram nela."
+   },
+   "item_motivo": "Froslassite: a Mega ganha Snow Warning (neve ao Mega Evoluir), 140 de Atq. Esp. e 120 de Velocidade. Sem neve, a Glaceon perde a Snow Cloak e o Blizzard volta a ter 70% de precisão.",
+   "spread_motivo": "Timid 3/0/0/17/23/23 (o mesmo do Véu do Dragão). **23 de Vel. = 179**: passa o Sneasler mais comum (Adamant 32 Vel., 172), a Mega Salamence de set comum (172) e a Froslass base máxima (178), então a Veil sobe antes do Close Combat. **23 de Def. Esp.**: com Veil e neve, aguenta Dragon Energy de Regidrago Specs (75–88,5%) e Make It Rain de Gholdengo Life Orb (84,5–99,3%). O resto foi para Atq. Esp.",
+   "dicas": "É imune a Fake Out (Normal) e a Close Combat (Lutador): contra Sneasler e Rillaboom ela é intocável no turno 1. Contra Mega Charizard Y, **segure a Mega até o turno 2**: as Megas evoluem por ordem de velocidade e a mais lenta decide o clima, então no turno 1 o sol venceria."
+  },
+  {
+   "species": "Glaceon",
+   "item": "Bright Powder",
+   "ability": "Snow Cloak",
+   "nature": "Modest",
+   "sp": "32/0/1/32/1/0",
+   "moves": [
+    "Blizzard",
+    "Freeze-Dry",
+    "Mud Shot",
+    "Protect"
+   ],
+   "funcao": "A atacante evasiva: na neve, com Snow Cloak e Bright Powder, os golpes de 100% acertam só 72% das vezes, e a neve ainda dá 1,5x de Defesa a ela.",
+   "golpes_explicacao": {
+    "Blizzard": "Gelo 110 em área com 100% de precisão na neve: derruba Rillaboom (99,5–117,6%, 15 de 16 rolagens matam), Mega Salamence (195,3–232,6%), Garchomp e Whimsicott; Regidrago 84–99,7% (com a Blizzard da Froslass, cai).",
+    "Freeze-Dry": "Gelo 70 que é super efetivo em Água: Basculegion (85,3–100,5%), Pelipper (OHKO), Primarina (62–73,8%). Também é o golpe de alvo único contra Rillaboom em Protect do parceiro.",
+    "Mud Shot": "Terra 55, 95% de precisão: **Heatran 66,7–78,8%** e baixa a Velocidade dele. Com o Shadow Ball da Froslass, o Heatran (30% dos times) cai quase sempre. Não use no Kingambit: o Defiant dá +2 de Ataque.",
+    "Protect": "Contra Fake Out + ataque duplo, ou para esperar a neve voltar a ficar segura."
+   },
+   "item_motivo": "Bright Powder: mais 10% de esquiva (precisão x0,9), que se soma à Snow Cloak (x0,8): **72% de acerto** contra ela, conferido no código do Showdown. Contra dois golpes no mesmo turno, há 48% de chance de desviar de pelo menos um. Alternativa: Choice Specs (mais dano, sem esquiva extra), que o byte_v24 usou num 9-2.",
+   "spread_motivo": "Modest 32/0/1/32/1/0, metas do otimizador: aguentar Dragon Energy de Regidrago Specs com Veil (80,2–94,8%), Heat Wave de Heatran com Veil (53,5–63,4%), Close Combat de Sneasler só na neve, sem Veil (80,2–95,3%) e dois Kowtow Cleave de Kingambit (28,5–33,7% cada, graças à Defesa 1,5x da neve). O resto foi para Atq. Esp. (200). Um spread Bold aguentaria até Make It Rain com Veil, mas perderia o OHKO de Blizzard no Rillaboom; preferi o dano. Velocidade 0 (85): ela é lenta de qualquer jeito.",
+   "dicas": "Sem neve ela é só uma Glaceon com 10% de esquiva: conte os turnos da neve (5) e da Veil (5). Os golpes que **ignoram** a esquiva: Kowtow Cleave, Blizzard adversária na neve, Zap Cannon da Mega Raichu Y (No Guard), Aura Sphere, Smart Strike e Mold Breaker. Ice Shard foi testado e descartado: com 72 de Ataque, tira no máximo 34,5–41% de uma Garchomp."
+  },
+  {
+   "species": "Sneasler",
+   "item": "White Herb",
+   "ability": "Unburden",
+   "nature": "Jolly",
+   "sp": "11/32/0/0/5/18",
+   "moves": [
+    "Fake Out",
+    "Close Combat",
+    "Dire Claw",
+    "Protect"
+   ],
+   "funcao": "O plano de virada: Fake Out, Close Combat contra Kingambit e Heatran, e o parceiro padrão da Froslass quando o lead com a Glaceon é ruim.",
+   "golpes_explicacao": {
+    "Fake Out": "Impede o alvo de agir no turno em que entra. Abre espaço para a Froslass pôr a Veil ou para a Glaceon atacar.",
+    "Close Combat": "Lutador 120: Heatran (100–118,2%), Incineroar (105–124,8%), Kingambit (81,2–95,7%).",
+    "Dire Claw": "Veneno 80 com 50% de chance de envenenar, paralisar ou adormecer: Whimsicott (230,7–274,5%), Primarina (70,6–83,4%), Mega Floette.",
+    "Protect": "Para o turno do Earthquake ou do golpe de Água/Psíquico mirado nele."
+   },
+   "item_motivo": "White Herb: depois do Close Combat, desfaz a queda de Defesa e ativa o Unburden (Velocidade x2). Também anula o Intimidate recebido.",
+   "spread_motivo": "Jolly 11/32/0/0/5/18: **18 de Vel. = 173**, que passa o Sneasler mais comum (172). Com 166 PV, aguenta Heat Wave de Heatran (45,7–54,8%), Moonblast de Primarina (49,3–58,4%) e Zap Cannon de Mega Raichu Y (70,4–83,1%). O resto foi para Ataque.",
+   "dicas": "Entra no lugar da Glaceon quando o lead adversário tem Kingambit ou Heatran: recebe o Kowtow Cleave com resistência (35,5–42,1%) e ameaça Close Combat no turno seguinte."
+  },
+  {
+   "species": "Rillaboom",
+   "item": "Assault Vest",
+   "ability": "Grassy Surge",
+   "nature": "Adamant",
+   "sp": "22/32/4/0/1/7",
+   "moves": [
+    "Fake Out",
+    "Grassy Glide",
+    "Wood Hammer",
+    "High Horsepower"
+   ],
+   "funcao": "Fake Out do banco, terreno que cura e a resposta mais segura ao Heatran (High Horsepower) e ao Sneasler adversários.",
+   "golpes_explicacao": {
+    "Fake Out": "O mesmo controle do Incineroar. Com 112 de Velocidade, ganha o espelho contra o Rillaboom mais comum (111).",
+    "Grassy Glide": "Grama 55 com prioridade +1 no Grassy Terrain. Termina Basculegion (94,4–112,7%) e Primarina.",
+    "Wood Hammer": "Grama 120: dano forte em Água, Terra e Commander (Dondozo).",
+    "High Horsepower": "Terra 95: **mata o Heatran mais comum (Leftovers) com 113,1–133,3%** no Grassy Terrain e o Sneasler adversário (110,8–131,2%)."
+   },
+   "item_motivo": "Assault Vest (1,5x Def. Esp.): ele só usa golpes de ataque, e o meta é cheio de ataque especial (Regidrago, Heatran).",
+   "spread_motivo": "Adamant 22/32/4/0/1/7: **7 de Vel. = 112**, que passa o Rillaboom mais comum (111). No Grassy Terrain aguenta Dire Claw de Sneasler sem Intimidate (80,2–95,4%), Draco Meteor de Regidrago Life Orb (81,2–95,4%) e Heat Wave de Heatran (58,9–71,1%). O resto foi para Ataque.",
+   "dicas": "Contra Basculegion, Grassy Glide termina antes do Aqua Jet. Deixe o Rillaboom no banco se o adversário tiver Flamigo, Talonflame ou Mega Staraptor."
+  },
+  {
+   "species": "Heatran",
+   "item": "Shuca Berry",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "sp": "13/0/18/32/0/3",
+   "moves": [
+    "Heat Wave",
+    "Earth Power",
+    "Flash Cannon",
+    "Protect"
+   ],
+   "funcao": "Resposta do banco a Aço e Fada (Gholdengo, Mega Floette, Kingambit) e ao Fogo adversário: resiste a tudo o que machuca a dupla de Gelo e é imune a Fogo.",
+   "golpes_explicacao": {
+    "Heat Wave": "Fogo em área: Rillaboom AV (58,3–69,3%), Froslass Mega (75,7–89,3%), Whimsicott, Kingambit.",
+    "Earth Power": "Terra contra o Heatran adversário (54,5–64,6% com a Shuca dele), Regieleki, Raichu e Gholdengo.",
+    "Flash Cannon": "Aço contra Fadas e Gelo (Primarina, Floette, Froslass, Whimsicott).",
+    "Protect": "Para fugir de Sneasler, Basculegion e Earth Power enquanto o parceiro resolve."
+   },
+   "item_motivo": "Shuca Berry (corta pela metade o primeiro golpe de Terra super efetivo): o meta inteiro usa Earth Power, e é o item mais usado no Heatran (42,5%).",
+   "spread_motivo": "Modest 13/0/18/32/0/3: **3 de Vel. = 100**, que passa o Heatran mais comum (99). Com a Shuca, aguenta Earth Power de Regidrago Life Orb (59,7–70,9%), High Horsepower de Rillaboom (54,7–64,8%) e Stomping Tantrum de Garchomp Life Orb (78,2–92,7%). Sem a Shuca, aguenta Close Combat de Sneasler em −1 (70,3–83,7%).",
+   "dicas": "Entra no lugar da Froslass ou da Glaceon quando o adversário mira Fogo nelas: o Flash Fire absorve e fortalece o Heat Wave. Ele não é Mega: a Mega do time é a Froslass. Cuidado com o Heat Wave dele: acerta os adversários, não o parceiro, então pode usar ao lado da Glaceon."
+  },
+  {
+   "species": "Primarina",
+   "item": "Mystic Water",
+   "ability": "Liquid Voice",
+   "nature": "Calm",
+   "sp": "20/0/0/19/27/0",
+   "moves": [
+    "Hyper Voice",
+    "Moonblast",
+    "Icy Wind",
+    "Protect"
+   ],
+   "funcao": "Água e Fada no banco: responde Regidrago, Garchomp, Heatran e Incineroar, e dá o controle de velocidade que falta ao time (Icy Wind).",
+   "golpes_explicacao": {
+    "Hyper Voice": "Com Liquid Voice vira Água em área: Heatran (60,6–72,7%) e Incineroar (60,4–72,3%).",
+    "Moonblast": "Fada 95: Regidrago (91,7–108,3%) e Garchomp (90,8–108,1%).",
+    "Icy Wind": "Gelo em área, 95% de precisão, baixa a Velocidade dos dois adversários. É o controle de velocidade do time contra Tailwind.",
+    "Protect": "Para esperar o Sneasler ou o Rillaboom saírem de cena."
+   },
+   "item_motivo": "Mystic Water (1,2x em golpes de Água, inclusive o Hyper Voice com Liquid Voice): como o spread é defensivo, o item devolve o dano. Alternativa: Leftovers.",
+   "spread_motivo": "Calm 20/0/0/19/27/0: aguenta Thunderbolt de Regieleki Timid Life Orb (84,6–99,4%) e Dire Claw de Sneasler em −1 (73,1–86,9%). É imune a Dragon Energy. O resto foi para Atq. Esp.",
+   "dicas": "Icy Wind no turno em que o adversário usa Tailwind; cuidado, porque baixa a Velocidade e ativa o Defiant do Kingambit. Nunca deixe a Primarina na frente de um Rillaboom (Wood Hammer mata)."
+  }
+ ],
+ "montagem": [
+  {
+   "pokemon": "Froslass",
+   "passos": "Natureza Timid, ensinar Aurora Veil e Blizzard. Equipar Froslassite (a Mega ganha Snow Warning sozinha).",
+   "custo": "cerca de 500 VP (natureza) + 250 VP por golpe trocado + SP"
+  },
+  {
+   "pokemon": "Glaceon",
+   "passos": "Habilidade Snow Cloak (é a normal, não a oculta). Natureza Modest. Ensinar Blizzard, Freeze-Dry, Mud Shot e Protect. Comprar Bright Powder.",
+   "custo": "cerca de 500 VP (natureza) + 250 VP por golpe + Bright Powder"
+  },
+  {
+   "pokemon": "Sneasler",
+   "passos": "Natureza Jolly, habilidade Unburden, White Herb.",
+   "custo": "cerca de 500 VP + SP"
+  },
+  {
+   "pokemon": "Rillaboom, Heatran, Primarina",
+   "passos": "Mesmos sets do Guarda Alta: se você já montou, não há custo.",
+   "custo": "0 se já montados"
+  }
+ ],
+ "velocidade_referencias": [
+  "Regieleki",
+  "Raichu-Mega-Y",
+  "Sneasler",
+  "Whimsicott",
+  "Garchomp",
+  "Basculegion",
+  "Rillaboom",
+  "Kingambit",
+  "Heatran",
+  "Incineroar",
+  "Regidrago"
+ ],
+ "velocidade_texto": "Froslass (179) passa o Sneasler mais comum (172), mas não o de Velocidade máxima (189), a Mega Raichu Y (até 200) nem o Regieleki. A Glaceon (85) é mais lenta que quase tudo: ela não depende de agir primeiro, depende de não ser acertada. Sem Tailwind, o controle de velocidade é Fake Out, Icy Wind da Primarina e o Mud Shot.",
+ "aberturas": [
+  {
+   "dupla": "Froslass + Glaceon (padrão)",
+   "banco": "Sneasler + Rillaboom (ou Heatran/Primarina conforme a prévia)",
+   "turno1": "Mega + Aurora Veil; Glaceon Blizzard (ou Mud Shot no Heatran)",
+   "turno2": "Blizzard dupla; Protect na Glaceon se houver dois ataques nela",
+   "quando": "Quase sempre."
+  },
+  {
+   "dupla": "Froslass + Glaceon contra Heatran + Kingambit",
+   "banco": "Sneasler + Rillaboom",
+   "turno1": "Aurora Veil; Glaceon troca para o Sneasler",
+   "turno2": "Close Combat no Kingambit ou no Heatran; Froslass Blizzard ou Protect",
+   "quando": "Quando os dois piores adversários da dupla aparecem juntos."
+  },
+  {
+   "dupla": "Froslass + Sneasler",
+   "banco": "Glaceon + Rillaboom/Heatran",
+   "turno1": "Mega + Veil; Fake Out no maior ameaçador",
+   "turno2": "Close Combat; Blizzard",
+   "quando": "Prévia com Kingambit, Heatran e Gholdengo juntos, ou com Mega Raichu Y (Zap Cannon não erra na Glaceon). A Glaceon entra depois, com a neve ainda ativa."
+  }
+ ],
+ "matriz_turno1": {
+  "abertura": "Froslass + Glaceon",
+  "planos": [
+   {
+    "nome": "Plano Véu",
+    "acao": "Aurora Veil + Blizzard da Glaceon"
+   },
+   {
+    "nome": "Plano Heatran",
+    "acao": "Shadow Ball + Mud Shot no Heatran"
+   }
+  ],
+  "respostas": [
+   "Fake Out + ataque na Glaceon (Rillaboom/Sneasler)",
+   "Atacam a Froslass (Kingambit, Heatran, Basculegion)",
+   "Protect ou trocam"
+  ],
+  "resultados": [
+   [
+    "A Veil sobe antes do Close Combat do Sneasler comum. O Fake Out acerta só 72%; o Close Combat faz 53,5–63,4% na Glaceon com Veil. Se ela agir, a Blizzard mata o Rillaboom (99,5–117,6%, 15 de 16 rolagens matam).",
+    "Com a Veil, a Froslass aguenta Kowtow Cleave (62,8–75,7%) e Heat Wave (51,4–60,1%).",
+    "Veil de graça por 5 turnos."
+   ],
+   [
+    "Sem Veil, a Glaceon toma Close Combat cheio (80,2–95,3%) e só desvia em 28% das vezes. Risco alto.",
+    "O Heatran cai quase sempre (Shadow Ball 31,8–37,9% + Mud Shot 66,7–78,8%), mas a Froslass fica sem Veil contra o parceiro dele.",
+    "Se o Heatran usar Protect, você perdeu o turno e ficou sem Veil."
+   ]
+  ],
+  "como_misturar": "Padrão: Plano Véu. Use o Plano Heatran só quando o Heatran estiver no lead sem Fake Out ao lado e sem Kingambit (que mataria a Froslass sem Veil). Se o adversário já mostrou Protect no Heatran, volte para o Véu."
+ },
+ "respostas_nucleos": [
+  {
+   "nucleo": "Rillaboom",
+   "uso": "52,5%",
+   "vitoria": "50%",
+   "fonte": "Pikalytics 18/12",
+   "resposta": "Glaceon Blizzard 99,5–117,6%, 15 de 16 rolagens matam e Froslass Blizzard 88,4–105,5%. Fake Out dele na Froslass não funciona (Fantasma)."
+  },
+  {
+   "nucleo": "Sneasler",
+   "uso": "41,2%",
+   "vitoria": "50,6%",
+   "fonte": "Pikalytics 18/12",
+   "resposta": "A Froslass é imune ao Close Combat e resiste ao Dire Claw. No banco, High Horsepower do Rillaboom 110,8–131,2% e Earth Power do Heatran 86,6–103,2%."
+  },
+  {
+   "nucleo": "Regidrago",
+   "uso": "21,9%",
+   "vitoria": "54,1%",
+   "fonte": "Pikalytics 18/12",
+   "resposta": "Blizzard da Glaceon 84–99,7% + Blizzard da Froslass 74,3–87,9% no mesmo turno; Moonblast da Primarina 80,1–94,5%. A Glaceon aguenta Dragon Energy Specs com Veil (79,1–93,6%)."
+  },
+  {
+   "nucleo": "Heatran + Rillaboom",
+   "uso": "25,8%",
+   "vitoria": "42,6%",
+   "fonte": "Oakalytics 07/12",
+   "resposta": "Blizzard da Glaceon no Rillaboom; Shadow Ball + Mud Shot no Heatran. No banco, High Horsepower do Rillaboom mata o Heatran (113,1–133,3%)."
+  },
+  {
+   "nucleo": "Kingambit + Sneasler",
+   "uso": "11,6%",
+   "vitoria": "55,2%",
+   "fonte": "Oakalytics 07/12",
+   "resposta": "Veil primeiro (Kowtow com Veil: 62,8–75,7% na Froslass). Close Combat do nosso Sneasler no Kingambit 81,2–95,7%; Heat Wave do Heatran 73,4–87,9%. Não use Mud Shot nem Icy Wind no Kingambit (Defiant)."
+  },
+  {
+   "nucleo": "Kingambit + Salamence",
+   "uso": "lead",
+   "vitoria": "66,7% (273 jogos)",
+   "fonte": "Pikalytics",
+   "resposta": "Blizzard da Glaceon mata a Mega Salamence (195,3–232,6%); o Intimidate dela não afeta a dupla. O Kingambit fica para o Sneasler do banco."
+  },
+  {
+   "nucleo": "Froslass + Kingambit",
+   "uso": "lead",
+   "vitoria": "64,5% (327 jogos)",
+   "fonte": "Pikalytics 18/12",
+   "resposta": "A Blizzard da Froslass adversária sempre acerta a Glaceon na neve, mas Gelo é pouco efetivo nela. Nosso Shadow Ball faz 75,7–89,3% na Froslass adversária; o Kingambit fica para o Sneasler."
+  }
+ ],
+ "exemplos": [
+  {
+   "titulo": "Contra Rillaboom + Sneasler (o lead mais comum)",
+   "situacao": "O adversário abre com Rillaboom e Sneasler, Heatran e Incineroar atrás.",
+   "turnos": [
+    "Turno 1: a Froslass Mega Evolui (neve) e põe a Veil antes do Sneasler. O Rillaboom dá Fake Out na Glaceon: 28% de chance de errar. Se a Glaceon agir, Blizzard mata o Rillaboom e tira 59,2–69,4% do Sneasler.",
+    "Turno 2: o Sneasler usa Close Combat na Glaceon (53,5–63,4% com Veil, se acertar). Froslass + Glaceon de Blizzard derrubam o Sneasler.",
+    "Turno 3: entra o Heatran deles. Shadow Ball + Mud Shot nele, ou Glaceon em Protect e troca da Froslass para o Rillaboom."
+   ],
+   "licao": "Contra Fake Out, a Veil sempre sobe porque a Froslass é imune. A esquiva transforma cada golpe deles numa aposta."
+  },
+  {
+   "titulo": "Virando um lead ruim: Heatran + Kingambit",
+   "situacao": "O adversário abre com os dois que mais punem a dupla de Gelo.",
+   "turnos": [
+    "Turno 1: Froslass põe a Veil (ela é mais rápida que os dois). A Glaceon troca para o Sneasler, que recebe o Kowtow Cleave com resistência (35,5–42,1%) ou o Heat Wave (45,7–54,8%).",
+    "Turno 2: Close Combat do Sneasler no Kingambit (81,2–95,7%) ou no Heatran (100–118,2%); a Froslass usa Protect ou Blizzard.",
+    "Turno 3: o Rillaboom entra para matar o Heatran com High Horsepower, e a Glaceon volta com a neve ainda ativa para fechar."
+   ],
+   "licao": "Começar com o lead errado não perde o jogo: a Veil do turno 1 compra o tempo para o banco entrar."
+  },
+  {
+   "titulo": "Contra Mega Charizard Y",
+   "situacao": "Charizard Y e Whimsicott com Tailwind.",
+   "turnos": [
+    "Turno 1: não Mega Evolua a Froslass. A Charizard faz o sol. A Froslass usa Protect e a Glaceon troca para a Primarina.",
+    "Turno 2: a Froslass Mega Evolui agora: a neve substitui o sol. Aurora Veil; a Primarina usa Hyper Voice (Água) na Charizard.",
+    "Turno 3: a Glaceon volta com Snow Cloak ativa."
+   ],
+   "licao": "O clima fica com quem Mega Evolui por último. Segurar a Mega um turno vale a neve."
+  }
+ ],
+ "previa": [
+  {
+   "adversario": "Rillaboom + Sneasler / balance comum",
+   "leve": "Froslass, Glaceon, Sneasler, Rillaboom",
+   "abertura": "Froslass + Glaceon"
+  },
+  {
+   "adversario": "Heatran + Kingambit + Gholdengo",
+   "leve": "Froslass, Glaceon, Sneasler, Rillaboom",
+   "abertura": "Froslass + Sneasler"
+  },
+  {
+   "adversario": "Regidrago + Tailwind",
+   "leve": "Froslass, Glaceon, Primarina, Sneasler",
+   "abertura": "Froslass + Glaceon"
+  },
+  {
+   "adversario": "Charizard Y (sol)",
+   "leve": "Froslass, Glaceon, Primarina, Rillaboom",
+   "abertura": "Froslass + Glaceon, Mega no turno 2"
+  },
+  {
+   "adversario": "Chuva (Pelipper + Basculegion)",
+   "leve": "Froslass, Glaceon, Rillaboom, Heatran",
+   "abertura": "Froslass + Glaceon (a neve substitui a chuva no turno 1)"
+  }
+ ],
+ "matchups": [
+  {
+   "ameaca": "Kingambit",
+   "perigo": "Kowtow Cleave ignora a esquiva e mata a Froslass sem Veil (94,6–113,5% só na neve).",
+   "como": "Veil no turno 1; Sneasler Close Combat (81,2–95,7%) e Heat Wave do Heatran. Nada de golpe que baixa atributo nele."
+  },
+  {
+   "ameaca": "Heatran",
+   "perigo": "Heat Wave e Magma Storm acertam as duas; sem Veil, Magma Storm mata as duas.",
+   "como": "Shadow Ball + Mud Shot; Rillaboom High Horsepower (113,1–133,3%); Sneasler Close Combat."
+  },
+  {
+   "ameaca": "Gholdengo",
+   "perigo": "Make It Rain com Veil: 89–105,8% na Glaceon (mas acerta 68%).",
+   "como": "Heatran Heat Wave (89–106,1%) e Sneasler Close Combat. Shadow Ball da Froslass."
+  },
+  {
+   "ameaca": "Mega Raichu Y",
+   "perigo": "No Guard: Zap Cannon sempre acerta e paralisa a Glaceon.",
+   "como": "Lead Froslass + Sneasler; Rillaboom High Horsepower (97–115%)."
+  },
+  {
+   "ameaca": "Mega Charizard Y",
+   "perigo": "Tira a neve e mata a Glaceon com Heat Wave no sol (93,6–111,6% com Veil).",
+   "como": "Mega da Froslass no turno 2; Primarina e Heatran (Flash Fire) no banco."
+  },
+  {
+   "ameaca": "Basculegion",
+   "perigo": "Last Respects tira 60,8–73% da Froslass com Veil.",
+   "como": "Freeze-Dry 85,3–100,5%; Rillaboom Wood Hammer."
+  },
+  {
+   "ameaca": "Regidrago",
+   "perigo": "Dragon Energy Specs em área nas duas.",
+   "como": "As duas Blizzards juntas; Primarina Moonblast."
+  }
+ ],
+ "calculos": [
+  {
+   "titulo": "Blizzard da Glaceon no Rillaboom",
+   "entrada": {
+    "atacante": {
+     "species": "Glaceon",
+     "item": "Bright Powder",
+     "ability": "Snow Cloak",
+     "nature": "Modest",
+     "sp": "32/0/1/32/1/0"
+    },
+    "defensor": {
+     "species": "Rillaboom",
+     "nature": "Adamant",
+     "sp": "24/32/0/0/4/6",
+     "item": "Miracle Seed",
+     "ability": "Grassy Surge"
+    },
+    "golpe": "Blizzard",
+    "campo": {
+     "weather": "neve"
+    }
+   },
+   "comentario": "A Glaceon sozinha derruba o Pokémon mais usado do formato em 15 de 16 rolagens; com qualquer dano antes no mesmo turno, cai sempre."
+  },
+  {
+   "titulo": "Mud Shot da Glaceon no Heatran",
+   "entrada": {
+    "atacante": {
+     "species": "Glaceon",
+     "item": "Bright Powder",
+     "ability": "Snow Cloak",
+     "nature": "Modest",
+     "sp": "32/0/1/32/1/0"
+    },
+    "defensor": {
+     "species": "Heatran",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0",
+     "item": "Leftovers",
+     "ability": "Flash Fire"
+    },
+    "golpe": "Mud Shot",
+    "campo": {
+     "weather": "neve"
+    }
+   },
+   "comentario": "Com o Shadow Ball da Froslass (próximo cálculo), a soma passa de 98%: o Heatran cai no turno 1."
+  },
+  {
+   "titulo": "Shadow Ball da Froslass no Heatran",
+   "entrada": {
+    "atacante": {
+     "species": "Froslass-Mega",
+     "item": "Froslassite",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "sp": "3/0/0/17/23/23"
+    },
+    "defensor": {
+     "species": "Heatran",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0",
+     "item": "Leftovers",
+     "ability": "Flash Fire"
+    },
+    "golpe": "Shadow Ball",
+    "campo": {
+     "weather": "neve"
+    }
+   },
+   "comentario": "Sozinho é pouco, mas fecha a conta do Mud Shot."
+  },
+  {
+   "titulo": "Close Combat do Sneasler na Glaceon, com Veil",
+   "entrada": {
+    "atacante": {
+     "species": "Sneasler",
+     "nature": "Adamant",
+     "sp": "2/32/0/0/0/32",
+     "item": "White Herb",
+     "ability": "Unburden"
+    },
+    "defensor": {
+     "species": "Glaceon",
+     "item": "Bright Powder",
+     "ability": "Snow Cloak",
+     "nature": "Modest",
+     "sp": "32/0/1/32/1/0"
+    },
+    "golpe": "Close Combat",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "Com Veil ela aguenta dois, e cada um acerta só 72% das vezes."
+  },
+  {
+   "titulo": "Kowtow Cleave do Kingambit na Glaceon, só neve",
+   "entrada": {
+    "atacante": {
+     "species": "Kingambit",
+     "nature": "Adamant",
+     "sp": "32/25/9/0/0/0",
+     "item": "Chople Berry",
+     "ability": "Defiant"
+    },
+    "defensor": {
+     "species": "Glaceon",
+     "item": "Bright Powder",
+     "ability": "Snow Cloak",
+     "nature": "Modest",
+     "sp": "32/0/1/32/1/0"
+    },
+    "golpe": "Kowtow Cleave",
+    "campo": {
+     "weather": "neve"
+    }
+   },
+   "comentario": "O golpe que ignora a esquiva quase não machuca a Glaceon: a neve dá 1,5x de Defesa ao tipo Gelo."
+  },
+  {
+   "titulo": "Kowtow Cleave do Kingambit na Froslass, com Veil",
+   "entrada": {
+    "atacante": {
+     "species": "Kingambit",
+     "nature": "Adamant",
+     "sp": "32/25/9/0/0/0",
+     "item": "Chople Berry",
+     "ability": "Defiant"
+    },
+    "defensor": {
+     "species": "Froslass-Mega",
+     "item": "Froslassite",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "sp": "3/0/0/17/23/23"
+    },
+    "golpe": "Kowtow Cleave",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "Sem Veil ele mata. Por isso a Veil vem antes de tudo contra Kingambit (a Froslass é mais rápida)."
+  },
+  {
+   "titulo": "Dragon Energy do Regidrago Specs na Glaceon, com Veil",
+   "entrada": {
+    "atacante": {
+     "species": "Regidrago",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw"
+    },
+    "defensor": {
+     "species": "Glaceon",
+     "item": "Bright Powder",
+     "ability": "Snow Cloak",
+     "nature": "Modest",
+     "sp": "32/0/1/32/1/0"
+    },
+    "golpe": "Dragon Energy",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "Ela aguenta com o PV cheio e devolve a Blizzard."
+  },
+  {
+   "titulo": "Blizzard da Glaceon no Regidrago",
+   "entrada": {
+    "atacante": {
+     "species": "Glaceon",
+     "item": "Bright Powder",
+     "ability": "Snow Cloak",
+     "nature": "Modest",
+     "sp": "32/0/1/32/1/0"
+    },
+    "defensor": {
+     "species": "Regidrago",
+     "nature": "Modest",
+     "sp": "32/0/0/32/2/0",
+     "item": "Choice Specs",
+     "ability": "Dragon's Maw"
+    },
+    "golpe": "Blizzard",
+    "campo": {
+     "weather": "neve"
+    }
+   },
+   "comentario": "Com a Blizzard da Froslass (74,3–87,9%), o Regidrago cai no mesmo turno."
+  },
+  {
+   "titulo": "Make It Rain do Gholdengo Life Orb na Glaceon, com Veil",
+   "entrada": {
+    "atacante": {
+     "species": "Gholdengo",
+     "nature": "Modest",
+     "sp": "2/0/0/32/0/32",
+     "item": "Life Orb",
+     "ability": "Good as Gold"
+    },
+    "defensor": {
+     "species": "Glaceon",
+     "item": "Bright Powder",
+     "ability": "Snow Cloak",
+     "nature": "Modest",
+     "sp": "32/0/1/32/1/0"
+    },
+    "golpe": "Make It Rain",
+    "campo": {
+     "weather": "neve",
+     "defenderSide": {
+      "auroraVeil": true
+     }
+    }
+   },
+   "comentario": "O pior golpe comum contra ela: pode matar, mas acerta só 68% (95% x 0,72)."
+  },
+  {
+   "titulo": "Close Combat do Sneasler no Kingambit",
+   "entrada": {
+    "atacante": {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Jolly",
+     "sp": "11/32/0/0/5/18"
+    },
+    "defensor": {
+     "species": "Kingambit",
+     "nature": "Adamant",
+     "sp": "32/25/9/0/0/0",
+     "item": "Chople Berry",
+     "ability": "Defiant"
+    },
+    "golpe": "Close Combat",
+    "campo": {
+     "weather": "neve"
+    }
+   },
+   "comentario": "A resposta do banco ao Kingambit; com qualquer dano antes, ele cai."
+  }
+ ],
+ "fraquezas_estrategicas": [
+  "Clima: sol, chuva ou areia adversários desligam a Snow Cloak e a Veil. Contra Charizard Y, segure a Mega.",
+  "Golpes que ignoram a esquiva (Kowtow Cleave, No Guard, Blizzard adversária na neve, Mold Breaker).",
+  "Sorte: a esquiva é 28%, não 100%. Não jogue como se a Glaceon fosse desviar.",
+  "Sem Tailwind: contra times muito rápidos, o controle é só Veil, Fake Out e Icy Wind."
+ ],
+ "vantagens": [
+  "Intimidate não faz nada no lead (as duas são especiais).",
+  "Fake Out e Close Combat não acertam a Froslass: a Veil quase sempre sobe.",
+  "Blizzard em área sem errar na neve, com duas atacantes.",
+  "Banco que mata Heatran e segura Kingambit, os dois que mais punem a dupla."
+ ],
+ "plano": {
+  "inicio": "Mega, neve, Veil e Blizzard. Contra Heatran, Shadow Ball + Mud Shot quando não houver Kingambit.",
+  "meio": "Conte 5 turnos de neve e de Veil. Use Protect na Glaceon quando os dois adversários puderem mirar nela; troque para Sneasler/Rillaboom quando Aço, Fogo ou Sombrio dominarem o campo.",
+  "fim": "O banco limpa com Fake Out, Close Combat e Grassy Glide. Se a Glaceon sobra no fim com neve, ela costuma ganhar o 1x1."
+ },
+ "erros_comuns": [
+  "Mega Evoluir a Froslass no turno 1 contra Mega Charizard Y.",
+  "Usar Mud Shot ou Icy Wind no Kingambit (Defiant +2).",
+  "Ficar com a Glaceon no campo depois que a neve acaba sem Protect nem troca.",
+  "Contar com a esquiva contra Kowtow Cleave ou Zap Cannon da Raichu Y."
+ ],
+ "ajustes": [
+  "Calm Mind no lugar do Mud Shot (como no vídeo): com +1 a Blizzard mata Regidrago sozinha (125,7–148,5%), mas o Heatran fica sem resposta no lead.",
+  "Ice Shard: testado e descartado (no máximo 34,5–41% numa Garchomp).",
+  "Incineroar no lugar do Heatran (versão do byte_v24, 9-2) se você quiser Intimidate e mais um Fake Out."
+ ],
+ "historico": [
+  "**2026-12-22:** time criado a pedido do Tony (combo Mega Froslass + Glaceon Bright Powder do vídeo do Cybertron). Meta de referência: Pikalytics M-D de 18/12/2026 (59.517 jogos) e Oakalytics de 07/12/2026. Mud Shot escolhido no lugar de Calm Mind e Ice Shard."
+ ]
+}
